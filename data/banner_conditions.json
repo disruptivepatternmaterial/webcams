@@ -1,12 +1,12 @@
 {
-  "event_id": "fddbacee-39f9-5b85-9005-7e398c8c13a5",
-  "last_updated": "2026-11-28T23:00:00Z",
+  "event_id": "f7d753cb-e7be-5df2-a0a0-d3568317f981",
+  "last_updated": "2026-11-28T23:12:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-11-28T22:01:34.877661Z",
+      "as_of": "2026-11-28T23:01:47.608215Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -28,24 +28,20 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        37
+        41
       ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-11-28T22:47:35.619109Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "31.6 F disagrees with another sensor here (spread 7.4 F, over 6.7 F) and is furthest from the other locations: 4.9 F off their median of 36.5 F, 12 locations adjusted to 4888 ft at 2.77 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-11-28T23:07:35.260210Z",
+      "dropped": [],
       "elev_ft": [
         4642,
         4721,
-        4764
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -61,8 +57,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 0,
-          "mph": 0
+          "dir_deg": 259,
+          "mph": 3
         }
       ]
     },
@@ -70,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-28T22:37:58.027683Z",
+      "as_of": "2026-11-28T23:07:58.022427Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -85,17 +81,17 @@
       ],
       "stale": false,
       "temp_f": [
-        34
+        33
       ],
       "wind": [
         {
-          "dir_deg": 167,
-          "mph": 3
+          "dir_deg": 165,
+          "mph": 2
         }
       ]
     },
     {
-      "as_of": "2026-11-28T22:28:09.868089Z",
+      "as_of": "2026-11-28T22:58:09.618219Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -108,7 +104,7 @@
       ]
     },
     {
-      "as_of": "2026-11-28T22:49:31.949394Z",
+      "as_of": "2026-11-28T23:09:41.438629Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -124,7 +120,7 @@
       ],
       "stale": false,
       "temp_f": [
-        45
+        42
       ],
       "wind": [
         {
@@ -137,7 +133,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-28T22:33:18.687227Z",
+      "as_of": "2026-11-28T23:01:19.795807Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -152,17 +148,17 @@
       ],
       "stale": false,
       "temp_f": [
-        39
+        38
       ],
       "wind": [
         {
-          "dir_deg": 143,
+          "dir_deg": 263,
           "mph": 2
         }
       ]
     },
     {
-      "as_of": "2026-11-28T22:48:00.638508Z",
+      "as_of": "2026-11-28T23:09:18.269335Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -174,24 +170,24 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        36
+        35
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-11-28T22:33:18.687227Z",
+      "observed_at": "2026-11-28T22:53:18.424752Z",
       "snow_in": 0.0
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-28T22:37:58.027683Z",
+      "observed_at": "2026-11-28T23:07:58.022427Z",
       "snow_in": 0.6
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-28T22:47:35.619109Z",
+      "observed_at": "2026-11-28T23:07:35.260210Z",
       "snow_in": 2.8
     }
   ],
