@@ -1,6 +1,6 @@
 {
-  "event_id": "af98c9e8-efa8-5a3d-8d7d-237b3e176fb3",
-  "last_updated": "2026-11-28T20:42:00Z",
+  "event_id": "6a6dc47f-99f2-5da7-9a7a-055295e519f3",
+  "last_updated": "2026-11-28T20:54:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,17 +35,13 @@
       "aqi": [
         "fog"
       ],
-      "as_of": "2026-11-28T20:32:33.345064Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "31.3 F disagrees with another sensor here (spread 7.4 F, over 6.7 F) and is furthest from the other locations: 6.3 F off their median of 37.6 F, 12 locations adjusted to 4888 ft at 2.27 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-11-28T20:47:37.179032Z",
+      "dropped": [],
       "elev_ft": [
         4642,
         4721,
-        4764
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -57,7 +53,7 @@
       ],
       "stale": false,
       "temp_f": [
-        37
+        35
       ],
       "wind": [
         {
@@ -108,7 +104,7 @@
       ]
     },
     {
-      "as_of": "2026-11-28T20:31:15Z",
+      "as_of": "2026-11-28T20:48:33.927756Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -124,11 +120,11 @@
       ],
       "stale": false,
       "temp_f": [
-        41
+        39
       ],
       "wind": [
         {
-          "dir_deg": 1,
+          "dir_deg": 91,
           "mph": 2
         }
       ]
@@ -162,7 +158,7 @@
       ]
     },
     {
-      "as_of": "2026-11-28T20:34:02.025962Z",
+      "as_of": "2026-11-28T20:48:01.618276Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -174,7 +170,7 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        33
+        35
       ]
     }
   ],
@@ -191,7 +187,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-28T20:27:37.479838Z",
+      "observed_at": "2026-11-28T20:47:37.179032Z",
       "snow_in": 2.8
     }
   ],
