@@ -1,12 +1,12 @@
 {
-  "event_id": "f905e23c-4c2e-5a8b-81a4-3d7f66ce2635",
-  "last_updated": "2026-11-29T19:08:00Z",
+  "event_id": "920c2756-af4a-56fc-866f-a399768f8f4e",
+  "last_updated": "2026-11-29T19:20:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T18:00:56Z",
+      "as_of": "2026-11-29T19:01:51.360974Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -28,14 +28,14 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        40
+        42
       ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T18:57:48.129880Z",
+      "as_of": "2026-11-29T19:07:20.016910Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -57,8 +57,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 197,
-          "mph": 11
+          "dir_deg": 252,
+          "mph": 8
         }
       ]
     },
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T18:58:13.954922Z",
+      "as_of": "2026-11-29T19:07:44.035438Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -85,7 +85,7 @@
       ],
       "wind": [
         {
-          "dir_deg": 34,
+          "dir_deg": 183,
           "mph": 2
         }
       ]
@@ -133,7 +133,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T18:53:04.288909Z",
+      "as_of": "2026-11-29T19:01:21.125235Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -148,23 +148,23 @@
       ],
       "stale": false,
       "temp_f": [
-        42
+        43
       ],
       "wind": [
         {
-          "dir_deg": 0,
-          "mph": 0
+          "dir_deg": 155,
+          "mph": 4
         }
       ]
     },
     {
-      "as_of": "2026-11-29T18:47:50.815093Z",
+      "as_of": "2026-11-29T19:09:05.371331Z",
       "dropped": [],
       "elev_ft": [
         3166
       ],
       "ground_temp_f": [
-        41
+        40
       ],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
@@ -182,12 +182,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-29T18:52:56.585455Z",
+      "observed_at": "2026-11-29T19:07:44.035438Z",
       "snow_in": 1.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-29T18:47:20.265870Z",
+      "observed_at": "2026-11-29T19:07:20.016910Z",
       "snow_in": 1.6
     }
   ],
