@@ -1,12 +1,12 @@
 {
-  "event_id": "7528fce6-bccc-535c-bdd5-2307ee74e39a",
-  "last_updated": "2026-11-29T10:08:00Z",
+  "event_id": "bf8dc236-4bb1-55e1-9e02-f937a2ac820a",
+  "last_updated": "2026-11-29T10:20:00Z",
   "sites": [
     {
       "aqi": [
         4
       ],
-      "as_of": "2026-11-29T10:00:56Z",
+      "as_of": "2026-11-29T10:00:59.229562Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -33,9 +33,9 @@
     },
     {
       "aqi": [
-        "fog"
+        4
       ],
-      "as_of": "2026-11-29T09:55:53.330185Z",
+      "as_of": "2026-11-29T10:07:26.968350Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -74,16 +74,16 @@
       ],
       "wind": [
         {
-          "dir_deg": 267,
-          "mph": 15
+          "dir_deg": 231,
+          "mph": 6
         }
       ]
     },
     {
       "aqi": [
-        0
+        1
       ],
-      "as_of": "2026-11-29T09:58:19.184426Z",
+      "as_of": "2026-11-29T10:07:50.209212Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -98,11 +98,11 @@
       ],
       "stale": false,
       "temp_f": [
-        33
+        34
       ],
       "wind": [
         {
-          "dir_deg": 162,
+          "dir_deg": 177,
           "mph": 2
         }
       ]
@@ -150,7 +150,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T09:53:10.694026Z",
+      "as_of": "2026-11-29T10:01:19.702784Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -165,17 +165,17 @@
       ],
       "stale": false,
       "temp_f": [
-        39
+        38
       ],
       "wind": [
         {
-          "dir_deg": 0,
-          "mph": 0
+          "dir_deg": 239,
+          "mph": 2
         }
       ]
     },
     {
-      "as_of": "2026-11-29T09:47:55.254738Z",
+      "as_of": "2026-11-29T10:09:10.968845Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -187,7 +187,7 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        32
+        31
       ]
     }
   ],
@@ -199,12 +199,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-29T09:53:01.897770Z",
+      "observed_at": "2026-11-29T10:07:50.209212Z",
       "snow_in": 0.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-29T09:47:27.255007Z",
+      "observed_at": "2026-11-29T10:07:26.968350Z",
       "snow_in": 2.0
     }
   ],
