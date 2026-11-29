@@ -1,6 +1,6 @@
 {
-  "event_id": "5c0e17db-10bf-5a33-a26e-75ece9a5f39f",
-  "last_updated": "2026-11-29T01:22:00Z",
+  "event_id": "81cdf7d2-b750-5810-8c50-c0f82ec88175",
+  "last_updated": "2026-11-29T01:32:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T01:10:00.437767Z",
+      "as_of": "2026-11-29T01:27:33.568454Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T01:07:56.281896Z",
+      "as_of": "2026-11-29T01:28:24.040767Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -81,7 +81,7 @@
       ],
       "stale": false,
       "temp_f": [
-        31
+        30
       ],
       "wind": [
         {
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-11-29T00:58:08.483811Z",
+      "as_of": "2026-11-29T01:28:08.148876Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -100,18 +100,14 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        37
+        36
       ]
     },
     {
-      "as_of": "2026-11-29T01:10:38.527641Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "71.3 F changed 39.3 F per hour against its previous readings, over the MADIS air temperature limit of 35 F per hour"
-        }
-      ],
+      "as_of": "2026-11-29T01:31:15Z",
+      "dropped": [],
       "elev_ft": [
+        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -124,7 +120,7 @@
       ],
       "stale": false,
       "temp_f": [
-        35
+        33
       ],
       "wind": [
         {
@@ -186,12 +182,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-29T01:07:56.281896Z",
+      "observed_at": "2026-11-29T01:23:07.126063Z",
       "snow_in": 0.6
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-29T01:07:33.790468Z",
+      "observed_at": "2026-11-29T01:27:33.568454Z",
       "snow_in": 2.8
     }
   ],
