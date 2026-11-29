@@ -1,6 +1,6 @@
 {
-  "event_id": "75b37a9a-9f33-54b0-8117-49601d6564d3",
-  "last_updated": "2026-11-29T13:30:00Z",
+  "event_id": "516c2ae8-92be-55dd-bad5-31ef23db68c0",
+  "last_updated": "2026-11-29T13:40:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T13:07:24.678968Z",
+      "as_of": "2026-11-29T13:27:24.397905Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T13:07:48.193055Z",
+      "as_of": "2026-11-29T13:28:17.166829Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -81,7 +81,7 @@
       ],
       "stale": false,
       "temp_f": [
-        35
+        36
       ],
       "wind": [
         {
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-11-29T12:58:01.577568Z",
+      "as_of": "2026-11-29T13:28:01.258419Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -104,10 +104,14 @@
       ]
     },
     {
-      "as_of": "2026-11-29T13:16:29.329625Z",
-      "dropped": [],
+      "as_of": "2026-11-29T13:31:16Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "71.3 F disagrees with another sensor here (spread 31.0 F, over 6.7 F) and is furthest from the other locations: 32.8 F off their median of 38.5 F, 12 locations adjusted to 3980 ft at 1.07 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -120,7 +124,7 @@
       ],
       "stale": false,
       "temp_f": [
-        39
+        40
       ],
       "wind": [
         {
@@ -182,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-29T13:07:48.193055Z",
+      "observed_at": "2026-11-29T13:22:59.676118Z",
       "snow_in": 1.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-29T13:07:24.678968Z",
+      "observed_at": "2026-11-29T13:27:24.397905Z",
       "snow_in": 2.0
     }
   ],
