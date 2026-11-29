@@ -1,6 +1,6 @@
 {
-  "event_id": "aa1936df-802c-5464-9c53-1b861a13822b",
-  "last_updated": "2026-11-29T16:16:00Z",
+  "event_id": "a9c75f8a-514e-59be-af83-a995a7ae3cc4",
+  "last_updated": "2026-11-29T16:26:00Z",
   "sites": [
     {
       "aqi": [
@@ -104,11 +104,11 @@
       ]
     },
     {
-      "as_of": "2026-11-29T15:57:44.632695Z",
+      "as_of": "2026-11-29T16:17:54.157803Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "27.1 F disagrees with another sensor here (spread 10.5 F, over 6.7 F) and is furthest from the other locations: 9.7 F off their median of 36.8 F, 12 locations adjusted to 3980 ft at 1.61 F per 1000 ft"
+          "reason": "27.1 F disagrees with another sensor here (spread 11.2 F, over 6.7 F) and is furthest from the other locations: 9.7 F off their median of 36.8 F, 12 locations adjusted to 3980 ft at 1.61 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -129,7 +129,7 @@
       "wind": [
         {
           "dir_deg": 91,
-          "mph": 1
+          "mph": 2
         }
       ]
     },
@@ -137,7 +137,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T16:01:21.220993Z",
+      "as_of": "2026-11-29T16:13:06.228679Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -162,7 +162,7 @@
       ]
     },
     {
-      "as_of": "2026-11-29T16:09:07.088961Z",
+      "as_of": "2026-11-29T16:17:52.082344Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -181,7 +181,7 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-11-29T15:53:06.419268Z",
+      "observed_at": "2026-11-29T16:13:06.228679Z",
       "snow_in": 0.0
     },
     {
