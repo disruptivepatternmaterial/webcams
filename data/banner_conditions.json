@@ -1,6 +1,6 @@
 {
-  "event_id": "e6c4ddb5-20ae-5379-a44d-f7148c1bb915",
-  "last_updated": "2026-11-29T04:22:00Z",
+  "event_id": "a18e5b8f-1224-5e55-b8d4-3c367def929f",
+  "last_updated": "2026-11-29T04:34:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,13 +35,17 @@
       "aqi": [
         10
       ],
-      "as_of": "2026-11-29T04:07:31.493505Z",
-      "dropped": [],
+      "as_of": "2026-11-29T04:27:31.207962Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "28.0 F disagrees with another sensor here (spread 7.0 F, over 6.7 F) and is furthest from the other locations: 5.9 F off their median of 34.0 F, 12 locations adjusted to 4888 ft at 1.19 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
         4642,
         4721,
-        4764,
-        4888
+        4764
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -53,7 +57,7 @@
       ],
       "stale": false,
       "temp_f": [
-        33
+        34
       ],
       "wind": [
         {
@@ -66,7 +70,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T04:07:54.431228Z",
+      "as_of": "2026-11-29T04:28:22.287128Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -81,7 +85,7 @@
       ],
       "stale": false,
       "temp_f": [
-        31
+        32
       ],
       "wind": [
         {
@@ -91,7 +95,7 @@
       ]
     },
     {
-      "as_of": "2026-11-29T03:58:07.002763Z",
+      "as_of": "2026-11-29T04:28:06.635168Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -100,11 +104,11 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        38
+        37
       ]
     },
     {
-      "as_of": "2026-11-29T04:12:04.179019Z",
+      "as_of": "2026-11-29T04:31:15Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -120,7 +124,7 @@
       ],
       "stale": false,
       "temp_f": [
-        36
+        37
       ],
       "wind": [
         {
@@ -182,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-29T04:07:54.431228Z",
+      "observed_at": "2026-11-29T04:23:05.295927Z",
       "snow_in": 0.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-29T04:07:31.493505Z",
+      "observed_at": "2026-11-29T04:27:31.207962Z",
       "snow_in": 2.4
     }
   ],
