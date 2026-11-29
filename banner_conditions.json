@@ -1,6 +1,6 @@
 {
-  "event_id": "a555e52b-1ea1-5609-a004-345a51994af4",
-  "last_updated": "2026-11-29T07:26:00Z",
+  "event_id": "3bad1810-34f6-5302-9ed2-17e597fd910a",
+  "last_updated": "2026-11-29T07:36:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,11 +35,11 @@
       "aqi": [
         12
       ],
-      "as_of": "2026-11-29T07:07:29.202159Z",
+      "as_of": "2026-11-29T07:27:28.918984Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "28.6 F disagrees with another sensor here (spread 7.5 F, over 6.7 F) and is furthest from the other locations: 7.3 F off their median of 35.9 F, 12 locations adjusted to 4888 ft at 1.10 F per 1000 ft"
+          "reason": "28.8 F disagrees with another sensor here (spread 7.4 F, over 6.7 F) and is furthest from the other locations: 7.1 F off their median of 35.8 F, 12 locations adjusted to 4888 ft at 1.10 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -70,7 +70,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T07:07:52.285383Z",
+      "as_of": "2026-11-29T07:28:20.568934Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -85,7 +85,7 @@
       ],
       "stale": false,
       "temp_f": [
-        33
+        32
       ],
       "wind": [
         {
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "as_of": "2026-11-29T06:58:05.018427Z",
+      "as_of": "2026-11-29T07:28:04.732830Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "as_of": "2026-11-29T07:13:28.907748Z",
+      "as_of": "2026-11-29T07:31:15Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -186,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-29T07:07:52.285383Z",
+      "observed_at": "2026-11-29T07:23:03.372319Z",
       "snow_in": 0.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-29T07:07:29.202159Z",
+      "observed_at": "2026-11-29T07:27:28.918984Z",
       "snow_in": 2.4
     }
   ],
