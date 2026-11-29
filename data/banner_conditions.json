@@ -1,6 +1,6 @@
 {
-  "event_id": "54354091-353d-51cc-9f8c-f7cde6e697b1",
-  "last_updated": "2026-11-29T08:22:00Z",
+  "event_id": "77ef5578-b197-5a9b-8c49-dacd07a0b9c3",
+  "last_updated": "2026-11-29T08:32:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,17 +35,13 @@
       "aqi": [
         6
       ],
-      "as_of": "2026-11-29T08:07:28.486231Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "28.8 F disagrees with another sensor here (spread 6.8 F, over 6.7 F) and is furthest from the other locations: 7.1 F off their median of 35.8 F, 12 locations adjusted to 4888 ft at 1.17 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-11-29T08:27:28.204257Z",
+      "dropped": [],
       "elev_ft": [
         4642,
         4721,
-        4764
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -57,7 +53,7 @@
       ],
       "stale": false,
       "temp_f": [
-        35
+        34
       ],
       "wind": [
         {
@@ -70,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-29T08:07:51.567265Z",
+      "as_of": "2026-11-29T08:28:19.967836Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -95,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-11-29T07:58:04.799722Z",
+      "as_of": "2026-11-29T08:28:04.150453Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -104,11 +100,11 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        38
+        37
       ]
     },
     {
-      "as_of": "2026-11-29T08:13:57.498138Z",
+      "as_of": "2026-11-29T08:23:03.078079Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -186,12 +182,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-29T08:07:51.567265Z",
+      "observed_at": "2026-11-29T08:23:03.078079Z",
       "snow_in": 0.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-29T08:07:28.486231Z",
+      "observed_at": "2026-11-29T08:27:28.204257Z",
       "snow_in": 2.4
     }
   ],
