@@ -1,6 +1,6 @@
 {
-  "event_id": "e346b915-7481-5c68-ac79-86945dd2d031",
-  "last_updated": "2026-11-30T05:08:00Z",
+  "event_id": "9652cd83-efb8-5bd4-9762-789eaaa49b44",
+  "last_updated": "2026-11-30T05:18:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-30T04:57:41.087101Z",
+      "as_of": "2026-11-30T05:07:12.332840Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -57,8 +57,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 58,
-          "mph": 2
+          "dir_deg": 0,
+          "mph": 6
         }
       ]
     },
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-30T04:58:15.229018Z",
+      "as_of": "2026-11-30T05:07:46.265195Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -85,8 +85,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 155,
-          "mph": 3
+          "dir_deg": 80,
+          "mph": 1
         }
       ]
     },
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "as_of": "2026-11-30T05:01:15Z",
+      "as_of": "2026-11-30T05:03:56.360197Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -124,8 +124,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 1,
-          "mph": 0
+          "dir_deg": 91,
+          "mph": 1
         }
       ]
     },
@@ -133,13 +133,8 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-11-30T04:52:57.098968Z",
-      "dropped": [
-        {
-          "measurement": "wind_speed_mph",
-          "reason": "33.7 mph changed 24.6 mph per hour against its previous readings, over the MADIS wind speed limit of 20 kt (23.0 mph) per hour"
-        }
-      ],
+      "as_of": "2026-11-30T05:01:16.335507Z",
+      "dropped": [],
       "elev_ft": [
         3379
       ],
@@ -155,10 +150,15 @@
       "temp_f": [
         42
       ],
-      "wind": []
+      "wind": [
+        {
+          "dir_deg": 249,
+          "mph": 3
+        }
+      ]
     },
     {
-      "as_of": "2026-11-30T04:47:45.688671Z",
+      "as_of": "2026-11-30T05:09:04.739983Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -182,12 +182,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-11-30T04:52:58.826287Z",
-      "snow_in": 0.8
+      "observed_at": "2026-11-30T05:07:46.265195Z",
+      "snow_in": 0.9
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-11-30T04:47:12.613320Z",
+      "observed_at": "2026-11-30T05:07:12.332840Z",
       "snow_in": 1.2
     }
   ],
