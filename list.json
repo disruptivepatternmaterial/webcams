@@ -482,6 +482,7 @@
   "woods-cam-003": {
     "images": [
       "woods-cam-003_latest.jpg",
+      "woods-cam-003_20261130_113100.jpg",
       "woods-cam-003_20261130_110100.jpg",
       "woods-cam-003_20261130_103100.jpg",
       "woods-cam-003_20261130_100100.jpg",
@@ -493,16 +494,22 @@
       "woods-cam-003_20261130_070100.jpg",
       "woods-cam-003_20261129_163100.jpg",
       "woods-cam-003_20261129_160100.jpg",
-      "woods-cam-003_20261129_153100.jpg",
-      "woods-cam-003_20261129_150100.jpg"
+      "woods-cam-003_20261129_153100.jpg"
     ],
     "metadata": {
       "woods-cam-003_latest.jpg": {
-        "content_sha256": "207d973ba4bad63e263703fac5b47b9d100ca1aeb8a8d282e8463794c01b22ef",
-        "run_id": "01a22d99-3883-71f6-8cbb-0f5b32029ef3",
-        "source_path": "woods-cam-003/2026-11-30/20261130_110115_trailcam.jpg",
+        "content_sha256": "a943f0332349cbfed2a8927d4330c0f30a23ccf5a715dd4c76a5ca94f3b7507b",
+        "run_id": "01a22db4-e834-7c71-af82-6ed8b46d0d11",
+        "source_path": "woods-cam-003/2026-11-30/20261130_113115_trailcam.jpg",
         "temperature_c": null,
-        "timestamp": "2026-11-30T19:01:15Z"
+        "timestamp": "2026-11-30T19:31:15Z"
+      },
+      "woods-cam-003_20261130_113100.jpg": {
+        "content_sha256": "a943f0332349cbfed2a8927d4330c0f30a23ccf5a715dd4c76a5ca94f3b7507b",
+        "run_id": "01a22db4-e834-7c71-af82-6ed8b46d0d11",
+        "source_path": "woods-cam-003/2026-11-30/20261130_113115_trailcam.jpg",
+        "temperature_c": null,
+        "timestamp": "2026-11-30T19:31:15Z"
       },
       "woods-cam-003_20261130_110100.jpg": {
         "content_sha256": "207d973ba4bad63e263703fac5b47b9d100ca1aeb8a8d282e8463794c01b22ef",
@@ -587,16 +594,9 @@
         "source_path": "woods-cam-003/2026-11-29/20261129_153115_trailcam.jpg",
         "temperature_c": null,
         "timestamp": "2026-11-29T23:31:15Z"
-      },
-      "woods-cam-003_20261129_150100.jpg": {
-        "content_sha256": "72f88b04e84911fbc0ee49c4f6f3ec75bb066e3191123d8260290934ffddf966",
-        "run_id": "01a2294e-0514-7e29-bfaa-b2de940c24c7",
-        "source_path": "woods-cam-003/2026-11-29/20261129_150115_trailcam.jpg",
-        "temperature_c": null,
-        "timestamp": "2026-11-29T23:01:15Z"
       }
     },
     "status": "Working",
-    "newest_capture": "2026-11-30T19:01:00Z"
+    "newest_capture": "2026-11-30T19:31:00Z"
   }
 }
