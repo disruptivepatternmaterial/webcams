@@ -1,6 +1,6 @@
 {
-  "event_id": "614e1619-1b05-5abf-87ae-4a5ff47f8902",
-  "last_updated": "2026-12-01T05:28:00Z",
+  "event_id": "d140cfd7-699e-53ee-a020-5ce5eb814f0d",
+  "last_updated": "2026-12-01T05:38:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         23
       ],
-      "as_of": "2026-12-01T05:06:54.081900Z",
+      "as_of": "2026-12-01T05:27:23.942859Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -53,7 +53,7 @@
       ],
       "stale": false,
       "temp_f": [
-        34
+        33
       ],
       "wind": [
         {
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-01T05:07:29.499776Z",
+      "as_of": "2026-12-01T05:28:01.588645Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-12-01T05:12:55.511726Z",
+      "as_of": "2026-12-01T05:27:37.985654Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -104,10 +104,14 @@
       ]
     },
     {
-      "as_of": "2026-12-01T05:21:51Z",
-      "dropped": [],
+      "as_of": "2026-12-01T05:28:52Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "71.3 F changed 35.5 F per hour against its previous readings, over the MADIS air temperature limit of 35 F per hour"
+        }
+      ],
       "elev_ft": [
-        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -120,7 +124,7 @@
       ],
       "stale": false,
       "temp_f": [
-        36
+        37
       ],
       "wind": [
         {
@@ -182,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-01T05:07:29.499776Z",
+      "observed_at": "2026-12-01T05:22:43.413791Z",
       "snow_in": 1.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-01T05:06:54.081900Z",
+      "observed_at": "2026-12-01T05:26:53.733985Z",
       "snow_in": 1.2
     }
   ],
