@@ -1,6 +1,6 @@
 {
-  "event_id": "035821b5-6eed-5f33-97a4-2ec823427f0e",
-  "last_updated": "2026-12-01T15:22:00Z",
+  "event_id": "94a963e7-ec64-56ef-9ded-352b6ee458e7",
+  "last_updated": "2026-12-01T15:32:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-01T15:06:46.471374Z",
+      "as_of": "2026-12-01T15:27:17.162486Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-01T15:07:22.866534Z",
+      "as_of": "2026-12-01T15:27:56.194315Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-12-01T15:12:50.234469Z",
+      "as_of": "2026-12-01T15:27:32.337916Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -104,11 +104,11 @@
       ]
     },
     {
-      "as_of": "2026-12-01T15:01:10Z",
+      "as_of": "2026-12-01T15:22:37.420760Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "71.3 F disagrees with another sensor here (spread 38.1 F, over 6.7 F) and is furthest from the other locations: 37.2 F off their median of 34.1 F, 12 locations adjusted to 3980 ft at 1.13 F per 1000 ft"
+          "reason": "71.3 F disagrees with another sensor here (spread 37.9 F, over 6.7 F) and is furthest from the other locations: 37.4 F off their median of 33.9 F, 12 locations adjusted to 3980 ft at 1.13 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -128,8 +128,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 181,
-          "mph": 1
+          "dir_deg": 141,
+          "mph": 3
         }
       ]
     },
@@ -186,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-01T15:07:22.866534Z",
+      "observed_at": "2026-12-01T15:22:37.420760Z",
       "snow_in": 1.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-01T15:06:46.471374Z",
+      "observed_at": "2026-12-01T15:26:46.178278Z",
       "snow_in": 1.6
     }
   ],
