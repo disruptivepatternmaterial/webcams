@@ -1,6 +1,6 @@
 {
-  "event_id": "e60b4519-5711-5534-aacc-521a350f81bc",
-  "last_updated": "2026-12-01T16:28:00Z",
+  "event_id": "36d6b6f4-2602-507d-b3c5-3252b4ebd68e",
+  "last_updated": "2026-12-01T16:38:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-01T16:06:45.682599Z",
+      "as_of": "2026-12-01T16:27:16.523846Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-01T16:07:21.963051Z",
+      "as_of": "2026-12-01T16:27:55.638142Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-12-01T16:12:49.682248Z",
+      "as_of": "2026-12-01T16:27:31.768891Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -104,11 +104,11 @@
       ]
     },
     {
-      "as_of": "2026-12-01T16:00:59.391694Z",
+      "as_of": "2026-12-01T16:22:36.673805Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "71.3 F disagrees with another sensor here (spread 38.2 F, over 6.7 F) and is furthest from the other locations: 38.4 F off their median of 32.9 F, 12 locations adjusted to 3980 ft at 1.61 F per 1000 ft"
+          "reason": "71.3 F disagrees with another sensor here (spread 38.1 F, over 6.7 F) and is furthest from the other locations: 38.4 F off their median of 32.9 F, 12 locations adjusted to 3980 ft at 1.61 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -128,8 +128,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 148,
-          "mph": 2
+          "dir_deg": 124,
+          "mph": 3
         }
       ]
     },
@@ -186,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-01T16:07:21.963051Z",
+      "observed_at": "2026-12-01T16:22:36.673805Z",
       "snow_in": 1.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-01T16:06:45.682599Z",
+      "observed_at": "2026-12-01T16:26:45.416932Z",
       "snow_in": 1.6
     }
   ],
