@@ -1,6 +1,6 @@
 {
-  "event_id": "796ec9b4-5f13-5e4c-9d25-94d1d7fd75cc",
-  "last_updated": "2026-12-01T09:06:00Z",
+  "event_id": "229ab867-eac8-5ec5-999a-b2b80d3ac2b7",
+  "last_updated": "2026-12-01T09:18:00Z",
   "sites": [
     {
       "aqi": [
@@ -33,9 +33,9 @@
     },
     {
       "aqi": [
-        "fog"
+        0
       ],
-      "as_of": "2026-12-01T08:57:21.565473Z",
+      "as_of": "2026-12-01T09:06:50.981606Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -53,12 +53,12 @@
       ],
       "stale": false,
       "temp_f": [
-        33
+        32
       ],
       "wind": [
         {
-          "dir_deg": 240,
-          "mph": 9
+          "dir_deg": 192,
+          "mph": 23
         }
       ]
     },
@@ -66,7 +66,7 @@
       "aqi": [
         "fog"
       ],
-      "as_of": "2026-12-01T08:57:59.684881Z",
+      "as_of": "2026-12-01T09:07:26.837440Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -81,12 +81,12 @@
       ],
       "stale": false,
       "temp_f": [
-        36
+        35
       ],
       "wind": [
         {
-          "dir_deg": 19,
-          "mph": 2
+          "dir_deg": 98,
+          "mph": 8
         }
       ]
     },
@@ -108,7 +108,7 @@
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "71.3 F disagrees with another sensor here (spread 35.5 F, over 6.7 F) and is furthest from the other locations: 34.7 F off their median of 36.6 F, 12 locations adjusted to 3980 ft at 0.98 F per 1000 ft"
+          "reason": "71.3 F disagrees with another sensor here (spread 35.5 F, over 6.7 F) and is furthest from the other locations: 34.9 F off their median of 36.4 F, 12 locations adjusted to 3980 ft at 0.98 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -137,7 +137,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-01T08:52:37.094432Z",
+      "as_of": "2026-12-01T09:01:09.731790Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -152,17 +152,17 @@
       ],
       "stale": false,
       "temp_f": [
-        38
+        37
       ],
       "wind": [
         {
-          "dir_deg": 122,
-          "mph": 14
+          "dir_deg": 118,
+          "mph": 16
         }
       ]
     },
     {
-      "as_of": "2026-12-01T08:47:31.362409Z",
+      "as_of": "2026-12-01T09:08:46.126266Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -186,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-01T08:52:41.257203Z",
+      "observed_at": "2026-12-01T09:07:26.837440Z",
       "snow_in": 1.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-01T08:46:51.163320Z",
+      "observed_at": "2026-12-01T09:06:50.981606Z",
       "snow_in": 1.2
     }
   ],
