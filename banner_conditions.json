@@ -1,13 +1,26 @@
 {
-  "event_id": "62aa4e7c-c3dc-5ab9-99f9-a06f14afcf8c",
-  "last_updated": "2026-12-01T02:02:00Z",
+  "event_id": "b6891702-67d9-507e-89fb-b484f3002f98",
+  "last_updated": "2026-12-01T02:14:00Z",
   "sites": [
     {
       "aqi": [
-        0
+        "fog"
       ],
-      "as_of": "2026-12-01T01:01:27Z",
-      "dropped": [],
+      "as_of": "2026-12-01T02:01:13.797357Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "another device of the same unit is counted instead"
+        },
+        {
+          "measurement": "aqi",
+          "reason": "another device of the same unit is counted instead"
+        },
+        {
+          "measurement": "fog",
+          "reason": "another device of the same unit is counted instead"
+        }
+      ],
       "elev_ft": [
         3281
       ],
@@ -20,9 +33,9 @@
     },
     {
       "aqi": [
-        0
+        "fog"
       ],
-      "as_of": "2026-12-01T01:57:26.378410Z",
+      "as_of": "2026-12-01T02:06:56.177373Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -44,16 +57,16 @@
       ],
       "wind": [
         {
-          "dir_deg": 186,
-          "mph": 19
+          "dir_deg": 191,
+          "mph": 30
         }
       ]
     },
     {
       "aqi": [
-        0
+        "fog"
       ],
-      "as_of": "2026-12-01T01:58:08.776362Z",
+      "as_of": "2026-12-01T02:07:31.556823Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -72,8 +85,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 10,
-          "mph": 7
+          "dir_deg": 101,
+          "mph": 4
         }
       ]
     },
@@ -120,7 +133,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-01T01:52:42.097733Z",
+      "as_of": "2026-12-01T02:01:15.425385Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -140,12 +153,12 @@
       "wind": [
         {
           "dir_deg": 172,
-          "mph": 28
+          "mph": 20
         }
       ]
     },
     {
-      "as_of": "2026-12-01T01:47:35.050442Z",
+      "as_of": "2026-12-01T02:08:50.741546Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -157,7 +170,7 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        40
+        39
       ]
     }
   ],
@@ -169,12 +182,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-01T01:52:45.570568Z",
+      "observed_at": "2026-12-01T02:07:31.556823Z",
       "snow_in": 1.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-01T01:46:56.450586Z",
+      "observed_at": "2026-12-01T02:06:56.177373Z",
       "snow_in": 1.2
     }
   ],
