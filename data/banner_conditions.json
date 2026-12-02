@@ -1,6 +1,6 @@
 {
-  "event_id": "cdfc84ab-d4f8-56bd-895b-abf060fec038",
-  "last_updated": "2026-12-02T23:22:00Z",
+  "event_id": "2005f80f-8614-5395-a08f-d6711d1e9571",
+  "last_updated": "2026-12-02T23:34:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T23:06:22.570012Z",
+      "as_of": "2026-12-02T23:26:55.496054Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -53,7 +53,7 @@
       ],
       "stale": false,
       "temp_f": [
-        33
+        32
       ],
       "wind": [
         {
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T23:07:00.988753Z",
+      "as_of": "2026-12-02T23:27:39.233373Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-12-02T22:57:15.198707Z",
+      "as_of": "2026-12-02T23:27:14.454371Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -100,14 +100,18 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        35
+        34
       ]
     },
     {
-      "as_of": "2026-12-02T22:55:36.344394Z",
-      "dropped": [],
+      "as_of": "2026-12-02T23:22:17.914113Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "41.2 F disagrees with another sensor here (spread 7.6 F, over 6.7 F) and is furthest from the other locations: 8.0 F off their median of 33.2 F, 12 locations adjusted to 3980 ft at 2.77 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -120,11 +124,11 @@
       ],
       "stale": false,
       "temp_f": [
-        38
+        34
       ],
       "wind": [
         {
-          "dir_deg": 91,
+          "dir_deg": 271,
           "mph": 2
         }
       ]
@@ -133,7 +137,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T23:02:13.204658Z",
+      "as_of": "2026-12-02T23:12:10.277635Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -158,7 +162,7 @@
       ]
     },
     {
-      "as_of": "2026-12-02T23:08:21.632363Z",
+      "as_of": "2026-12-02T23:17:12.264921Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -177,17 +181,17 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-02T22:52:10.942579Z",
+      "observed_at": "2026-12-02T23:12:10.277635Z",
       "snow_in": 0.0
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-02T23:07:00.988753Z",
+      "observed_at": "2026-12-02T23:22:17.914113Z",
       "snow_in": 6.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-02T23:06:22.570012Z",
+      "observed_at": "2026-12-02T23:26:22.557402Z",
       "snow_in": 2.1
     }
   ],
