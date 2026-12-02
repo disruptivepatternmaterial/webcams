@@ -1,6 +1,6 @@
 {
-  "event_id": "631d9fce-1da0-5ec8-a61b-b0114a9d4871",
-  "last_updated": "2026-12-02T21:24:00Z",
+  "event_id": "f909e4c3-f4a7-51f0-8ba9-bc4b9f23d848",
+  "last_updated": "2026-12-02T21:34:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,11 +35,11 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T21:06:24.206659Z",
+      "as_of": "2026-12-02T21:26:56.846829Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "31.3 F disagrees with another sensor here (spread 7.2 F, over 6.7 F) and is furthest from the other locations: 4.5 F off their median of 35.8 F, 12 locations adjusted to 4888 ft at 2.52 F per 1000 ft"
+          "reason": "31.5 F disagrees with another sensor here (spread 9.0 F, over 6.7 F) and is furthest from the other locations: 4.6 F off their median of 36.0 F, 12 locations adjusted to 4888 ft at 2.52 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -57,7 +57,7 @@
       ],
       "stale": false,
       "temp_f": [
-        36
+        37
       ],
       "wind": [
         {
@@ -70,7 +70,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T21:07:02.394261Z",
+      "as_of": "2026-12-02T21:27:40.317349Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "as_of": "2026-12-02T21:12:34.628399Z",
+      "as_of": "2026-12-02T21:27:15.615357Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -104,11 +104,11 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        39
+        40
       ]
     },
     {
-      "as_of": "2026-12-02T21:14:48.693744Z",
+      "as_of": "2026-12-02T21:22:19.230110Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -186,12 +186,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-02T21:07:02.394261Z",
+      "observed_at": "2026-12-02T21:22:19.230110Z",
       "snow_in": 6.4
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-02T21:06:24.206659Z",
+      "observed_at": "2026-12-02T21:26:24.124438Z",
       "snow_in": 2.1
     }
   ],
