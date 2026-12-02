@@ -122,6 +122,8 @@
   "gardepro-north-twin-camp": {
     "images": [
       "gardepro-north-twin-camp_latest.jpg",
+      "gardepro-north-twin-camp_20261202_103000.jpg",
+      "gardepro-north-twin-camp_20261202_100000.jpg",
       "gardepro-north-twin-camp_20261202_093000.jpg",
       "gardepro-north-twin-camp_20261202_090000.jpg",
       "gardepro-north-twin-camp_20261202_083000.jpg",
@@ -132,17 +134,29 @@
       "gardepro-north-twin-camp_20261201_183000.jpg",
       "gardepro-north-twin-camp_20261201_180000.jpg",
       "gardepro-north-twin-camp_20261201_173500.jpg",
-      "gardepro-north-twin-camp_20261201_170000.jpg",
-      "gardepro-north-twin-camp_20261201_163000.jpg",
-      "gardepro-north-twin-camp_20261201_160000.jpg"
+      "gardepro-north-twin-camp_20261201_170000.jpg"
     ],
     "metadata": {
       "gardepro-north-twin-camp_latest.jpg": {
-        "content_sha256": "035d3a9cb6abe1b3c5b25a4e4630b38a50b64144b89d3d455f53d15a992339a2",
-        "run_id": "01a23780-f022-7b15-89df-b379ec37ac4f",
-        "source_path": "gardepro-north-twin-camp/2026-12-02/20261202_093001_trailcam.jpg",
+        "content_sha256": "1d4fca56073dbcee30d9f73990f761d3edc3ccc3b421aed1fd94eedcf8872bc7",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-north-twin-camp/2026-12-02/20261202_103000_trailcam.jpg",
         "temperature_c": null,
-        "timestamp": "2026-12-02T17:30:01Z"
+        "timestamp": "2026-12-02T18:30:00Z"
+      },
+      "gardepro-north-twin-camp_20261202_103000.jpg": {
+        "content_sha256": "1d4fca56073dbcee30d9f73990f761d3edc3ccc3b421aed1fd94eedcf8872bc7",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-north-twin-camp/2026-12-02/20261202_103000_trailcam.jpg",
+        "temperature_c": null,
+        "timestamp": "2026-12-02T18:30:00Z"
+      },
+      "gardepro-north-twin-camp_20261202_100000.jpg": {
+        "content_sha256": "b49b24b1c6821fa7ebd5b63e33c35981baaf50ca0c3a9bd182645404c2eafa12",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-north-twin-camp/2026-12-02/20261202_100001_trailcam.jpg",
+        "temperature_c": null,
+        "timestamp": "2026-12-02T18:00:01Z"
       },
       "gardepro-north-twin-camp_20261202_093000.jpg": {
         "content_sha256": "035d3a9cb6abe1b3c5b25a4e4630b38a50b64144b89d3d455f53d15a992339a2",
@@ -220,28 +234,15 @@
         "source_path": "gardepro-north-twin-camp/2026-12-01/20261201_170002_trailcam.jpg",
         "temperature_c": null,
         "timestamp": "2026-12-02T01:00:02Z"
-      },
-      "gardepro-north-twin-camp_20261201_163000.jpg": {
-        "content_sha256": "a8e692ab4e2c6e0e23a7a95526c01f040318945e7ecd59937fb7dde0231e1ad9",
-        "run_id": "01a234b6-8d96-7876-b0ee-abb495d8ef28",
-        "source_path": "gardepro-north-twin-camp/2026-12-01/20261201_163001_trailcam.jpg",
-        "temperature_c": null,
-        "timestamp": "2026-12-02T00:30:01Z"
-      },
-      "gardepro-north-twin-camp_20261201_160000.jpg": {
-        "content_sha256": "3ea836b0df3b57e089db95a5f7de2cc2d369381a9496da9b320397ab13ee7aaa",
-        "run_id": "01a234b6-8d96-7876-b0ee-abb495d8ef28",
-        "source_path": "gardepro-north-twin-camp/2026-12-01/20261201_160001_trailcam.jpg",
-        "temperature_c": null,
-        "timestamp": "2026-12-02T00:00:01Z"
       }
     },
     "status": "Working",
-    "newest_capture": "2026-12-02T17:30:00Z"
+    "newest_capture": "2026-12-02T18:30:00Z"
   },
   "gardepro-north-twin-west-ridge": {
     "images": [
       "gardepro-north-twin-west-ridge_latest.jpg",
+      "gardepro-north-twin-west-ridge_20261202_103000.jpg",
       "gardepro-north-twin-west-ridge_20261202_100000.jpg",
       "gardepro-north-twin-west-ridge_20261202_093000.jpg",
       "gardepro-north-twin-west-ridge_20261202_090000.jpg",
@@ -253,16 +254,22 @@
       "gardepro-north-twin-west-ridge_20261201_193000.jpg",
       "gardepro-north-twin-west-ridge_20261201_190000.jpg",
       "gardepro-north-twin-west-ridge_20261201_183000.jpg",
-      "gardepro-north-twin-west-ridge_20261201_180000.jpg",
-      "gardepro-north-twin-west-ridge_20261201_173800.jpg"
+      "gardepro-north-twin-west-ridge_20261201_180000.jpg"
     ],
     "metadata": {
       "gardepro-north-twin-west-ridge_latest.jpg": {
-        "content_sha256": "de4106cc228d93e52be6f16537f5f59524cf3bb1b2d6653c12675bee8f2a7a40",
-        "run_id": "01a2379c-9da1-7b84-9bb3-fb698f145c01",
-        "source_path": "gardepro-north-twin-west-ridge/2026-12-02/20261202_100000_trailcam.jpg",
+        "content_sha256": "2cef36567de4c87285fc2676810e83970e395adc9f8a353a2da9b5ae130ff195",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-north-twin-west-ridge/2026-12-02/20261202_103001_trailcam.jpg",
         "temperature_c": null,
-        "timestamp": "2026-12-02T18:00:00Z"
+        "timestamp": "2026-12-02T18:30:01Z"
+      },
+      "gardepro-north-twin-west-ridge_20261202_103000.jpg": {
+        "content_sha256": "2cef36567de4c87285fc2676810e83970e395adc9f8a353a2da9b5ae130ff195",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-north-twin-west-ridge/2026-12-02/20261202_103001_trailcam.jpg",
+        "temperature_c": null,
+        "timestamp": "2026-12-02T18:30:01Z"
       },
       "gardepro-north-twin-west-ridge_20261202_100000.jpg": {
         "content_sha256": "de4106cc228d93e52be6f16537f5f59524cf3bb1b2d6653c12675bee8f2a7a40",
@@ -347,21 +354,16 @@
         "source_path": "gardepro-north-twin-west-ridge/2026-12-01/20261201_180000_trailcam.jpg",
         "temperature_c": null,
         "timestamp": "2026-12-02T02:00:00Z"
-      },
-      "gardepro-north-twin-west-ridge_20261201_173800.jpg": {
-        "content_sha256": "e6d96cda27d6c331aa33993aa1c35ddcd77693a072439d0b7647a6726eb6ad99",
-        "run_id": "01a23637-754e-7893-9ab4-43078075d30b",
-        "source_path": "gardepro-north-twin-west-ridge/2026-12-01/20261201_173845_trailcam.jpg",
-        "temperature_c": null,
-        "timestamp": "2026-12-02T01:38:45Z"
       }
     },
     "status": "Working",
-    "newest_capture": "2026-12-02T18:00:00Z"
+    "newest_capture": "2026-12-02T18:30:00Z"
   },
   "gardepro-forest-lands-cross-over": {
     "images": [
       "gardepro-forest-lands-cross-over_latest.jpg",
+      "gardepro-forest-lands-cross-over_20261202_103000.jpg",
+      "gardepro-forest-lands-cross-over_20261202_100000.jpg",
       "gardepro-forest-lands-cross-over_20261202_093000.jpg",
       "gardepro-forest-lands-cross-over_20261202_090000.jpg",
       "gardepro-forest-lands-cross-over_20261202_083000.jpg",
@@ -372,17 +374,29 @@
       "gardepro-forest-lands-cross-over_20261201_193000.jpg",
       "gardepro-forest-lands-cross-over_20261201_190000.jpg",
       "gardepro-forest-lands-cross-over_20261201_183000.jpg",
-      "gardepro-forest-lands-cross-over_20261201_180000.jpg",
-      "gardepro-forest-lands-cross-over_20261201_173000.jpg",
-      "gardepro-forest-lands-cross-over_20261201_170000.jpg"
+      "gardepro-forest-lands-cross-over_20261201_180000.jpg"
     ],
     "metadata": {
       "gardepro-forest-lands-cross-over_latest.jpg": {
-        "content_sha256": "9a9c33ac0305561186f373988153ec4bf8064d42e69c38a89c81c03def8269d8",
-        "run_id": "01a23780-f022-7b15-89df-b379ec37ac4f",
-        "source_path": "gardepro-forest-lands-cross-over/2026-12-02/20261202_093000_trailcam.jpg",
+        "content_sha256": "0d09019d3e5cf6429b08c0b45d115e433e62ed9083c35328a8b42fa0a8ffc163",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-forest-lands-cross-over/2026-12-02/20261202_103000_trailcam.jpg",
         "temperature_c": null,
-        "timestamp": "2026-12-02T17:30:00Z"
+        "timestamp": "2026-12-02T18:30:00Z"
+      },
+      "gardepro-forest-lands-cross-over_20261202_103000.jpg": {
+        "content_sha256": "0d09019d3e5cf6429b08c0b45d115e433e62ed9083c35328a8b42fa0a8ffc163",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-forest-lands-cross-over/2026-12-02/20261202_103000_trailcam.jpg",
+        "temperature_c": null,
+        "timestamp": "2026-12-02T18:30:00Z"
+      },
+      "gardepro-forest-lands-cross-over_20261202_100000.jpg": {
+        "content_sha256": "7d8afc94aa05c3ac2ad8af56c81defc00e10aa69d1bc3d0ca4b9143f23217d13",
+        "run_id": "01a237b8-4e26-768a-b7ac-b7d647bb5753",
+        "source_path": "gardepro-forest-lands-cross-over/2026-12-02/20261202_100000_trailcam.jpg",
+        "temperature_c": null,
+        "timestamp": "2026-12-02T18:00:00Z"
       },
       "gardepro-forest-lands-cross-over_20261202_093000.jpg": {
         "content_sha256": "9a9c33ac0305561186f373988153ec4bf8064d42e69c38a89c81c03def8269d8",
@@ -460,24 +474,10 @@
         "source_path": "gardepro-forest-lands-cross-over/2026-12-01/20261201_180000_trailcam.jpg",
         "temperature_c": null,
         "timestamp": "2026-12-02T02:00:00Z"
-      },
-      "gardepro-forest-lands-cross-over_20261201_173000.jpg": {
-        "content_sha256": "92d7b2e0a1cea27fea03a4bc849ecab5cd1c9fc5f55d57676241d7f468d58894",
-        "run_id": "01a23448-7bf2-719f-afa8-03e10c1029de",
-        "source_path": "gardepro-forest-lands-cross-over/2026-12-01/20261201_173041_trailcam.jpg",
-        "temperature_c": null,
-        "timestamp": "2026-12-02T01:30:41Z"
-      },
-      "gardepro-forest-lands-cross-over_20261201_170000.jpg": {
-        "content_sha256": "3247018e1bb5880e090229f2193a40df0a854e60fc2fcd548c212328fe46145a",
-        "run_id": "01a23443-4936-750b-9351-d4686582f2c8",
-        "source_path": "gardepro-forest-lands-cross-over/2026-12-01/20261201_170001_trailcam.jpg",
-        "temperature_c": null,
-        "timestamp": "2026-12-02T01:00:01Z"
       }
     },
     "status": "Working",
-    "newest_capture": "2026-12-02T17:30:00Z"
+    "newest_capture": "2026-12-02T18:30:00Z"
   },
   "woods-cam-003": {
     "images": [
