@@ -1,12 +1,12 @@
 {
-  "event_id": "81694a11-75b3-57f7-837a-aaff07f156e4",
-  "last_updated": "2026-12-02T18:00:00Z",
+  "event_id": "1ac4fe76-3a09-5165-8248-9c340224b116",
+  "last_updated": "2026-12-02T18:12:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T17:01:27Z",
+      "as_of": "2026-12-02T18:01:41.359166Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -28,14 +28,14 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        31
+        32
       ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T17:46:26.689938Z",
+      "as_of": "2026-12-02T18:06:26.517115Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -53,12 +53,12 @@
       ],
       "stale": false,
       "temp_f": [
-        26
+        28
       ],
       "wind": [
         {
-          "dir_deg": 111,
-          "mph": 4
+          "dir_deg": 40,
+          "mph": 13
         }
       ]
     },
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T17:37:04.745606Z",
+      "as_of": "2026-12-02T18:07:04.434561Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -86,12 +86,12 @@
       "wind": [
         {
           "dir_deg": 181,
-          "mph": 41
+          "mph": 42
         }
       ]
     },
     {
-      "as_of": "2026-12-02T17:32:36.543266Z",
+      "as_of": "2026-12-02T17:57:17.798617Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -104,7 +104,7 @@
       ]
     },
     {
-      "as_of": "2026-12-02T17:33:03.855211Z",
+      "as_of": "2026-12-02T18:01:07Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -133,8 +133,13 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-02T17:32:14.438825Z",
-      "dropped": [],
+      "as_of": "2026-12-02T18:01:42.207622Z",
+      "dropped": [
+        {
+          "measurement": "wind_speed_mph",
+          "reason": "9.1 mph changed 32.5 mph per hour against its previous readings, over the MADIS wind speed limit of 20 kt (23.0 mph) per hour"
+        }
+      ],
       "elev_ft": [
         3379
       ],
@@ -148,17 +153,12 @@
       ],
       "stale": false,
       "temp_f": [
-        30
+        34
       ],
-      "wind": [
-        {
-          "dir_deg": 272,
-          "mph": 42
-        }
-      ]
+      "wind": []
     },
     {
-      "as_of": "2026-12-02T17:47:15.068573Z",
+      "as_of": "2026-12-02T18:08:24.805792Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -177,17 +177,17 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-02T17:32:14.438825Z",
+      "observed_at": "2026-12-02T17:52:14.135614Z",
       "snow_in": 0.0
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-02T17:37:04.745606Z",
+      "observed_at": "2026-12-02T18:07:04.434561Z",
       "snow_in": 6.3
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-02T17:46:26.689938Z",
+      "observed_at": "2026-12-02T18:06:26.517115Z",
       "snow_in": 2.8
     }
   ],
