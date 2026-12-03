@@ -1,12 +1,12 @@
 {
-  "event_id": "151bab83-06ec-5876-8a82-902a4c52979a",
-  "last_updated": "2026-12-03T23:06:00Z",
+  "event_id": "a3e4c5b4-d8f1-59bf-a0a1-f1bb0ac92803",
+  "last_updated": "2026-12-03T23:16:00Z",
   "sites": [
     {
       "aqi": [
-        0
+        "fog"
       ],
-      "as_of": "2026-12-03T22:03:28.798593Z",
+      "as_of": "2026-12-03T23:01:25.701476Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T22:56:39.786388Z",
+      "as_of": "2026-12-03T23:06:04.502918Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -57,7 +57,7 @@
       ],
       "wind": [
         {
-          "dir_deg": 169,
+          "dir_deg": 170,
           "mph": 2
         }
       ]
@@ -66,7 +66,7 @@
       "aqi": [
         "fog"
       ],
-      "as_of": "2026-12-03T22:57:26.798963Z",
+      "as_of": "2026-12-03T23:06:45.001485Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -127,7 +127,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T22:51:53.987141Z",
+      "as_of": "2026-12-03T23:01:36.124250Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -142,24 +142,22 @@
       ],
       "stale": false,
       "temp_f": [
-        34
+        33
       ],
       "wind": [
         {
-          "dir_deg": 0,
-          "mph": 0
+          "dir_deg": 270,
+          "mph": 2
         }
       ]
     },
     {
-      "as_of": "2026-12-03T22:47:00.668627Z",
+      "as_of": "2026-12-03T23:03:01.875516Z",
       "dropped": [],
       "elev_ft": [
         3166
       ],
-      "ground_temp_f": [
-        40
-      ],
+      "ground_temp_f": [],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
@@ -176,12 +174,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-03T22:52:03.501451Z",
+      "observed_at": "2026-12-03T23:06:45.001485Z",
       "snow_in": 0.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-03T22:46:04.788924Z",
+      "observed_at": "2026-12-03T23:06:04.502918Z",
       "snow_in": 1.7
     }
   ],
