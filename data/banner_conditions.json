@@ -1,12 +1,12 @@
 {
-  "event_id": "db22f63b-b616-5726-8e7c-154451cb6293",
-  "last_updated": "2026-12-03T04:50:00Z",
+  "event_id": "65210ae9-3188-586b-ae46-e201be0f4bc6",
+  "last_updated": "2026-12-03T05:02:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T04:01:14Z",
+      "as_of": "2026-12-03T05:00:55Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -20,14 +20,14 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        35
+        34
       ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T04:31:23.522892Z",
+      "as_of": "2026-12-03T04:46:18.357952Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "as_of": "2026-12-03T04:33:11.619256Z",
+      "as_of": "2026-12-03T04:47:09.577032Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -156,7 +156,7 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        32
+        33
       ]
     }
   ],
@@ -173,7 +173,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-03T04:26:18.531536Z",
+      "observed_at": "2026-12-03T04:46:18.357952Z",
       "snow_in": 1.7
     }
   ],
