@@ -1,6 +1,6 @@
 {
-  "event_id": "af3044aa-9da7-5c5b-9f56-fb51bd2118d8",
-  "last_updated": "2026-12-03T01:00:00Z",
+  "event_id": "90b10758-df84-575e-914f-fbb81f72b641",
+  "last_updated": "2026-12-03T01:10:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T00:46:21.289398Z",
+      "as_of": "2026-12-03T00:56:54.784574Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T00:07:08.390175Z",
+      "as_of": "2026-12-03T00:57:43.855675Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "as_of": "2026-12-03T00:12:33.178341Z",
+      "as_of": "2026-12-03T00:57:13.653835Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -100,17 +100,12 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        33
+        34
       ]
     },
     {
-      "as_of": "2026-12-02T23:35:55.349231Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "41.2 F disagrees with another sensor here (spread 8.7 F, over 6.7 F) and is furthest from the other locations: 8.3 F off their median of 32.9 F, 12 locations adjusted to 3980 ft at 1.87 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-03T00:52:16.859717Z",
+      "dropped": [],
       "elev_ft": [
         3990
       ],
@@ -137,7 +132,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T00:32:09.312167Z",
+      "as_of": "2026-12-03T00:52:09.085433Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -181,12 +176,12 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-03T00:32:09.312167Z",
+      "observed_at": "2026-12-03T00:52:09.085433Z",
       "snow_in": 0.0
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-03T00:07:08.390175Z",
+      "observed_at": "2026-12-03T00:52:16.859717Z",
       "snow_in": 5.7
     },
     {
