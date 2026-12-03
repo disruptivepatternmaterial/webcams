@@ -1,6 +1,6 @@
 {
-  "event_id": "9a255ff3-acb5-54dd-b57b-f1fa6b3afe16",
-  "last_updated": "2026-12-03T02:30:00Z",
+  "event_id": "b09564de-be41-532c-b51d-9cfbbf49534f",
+  "last_updated": "2026-12-03T02:40:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T02:06:20.301998Z",
+      "as_of": "2026-12-03T02:26:53.424193Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-03T02:06:59.155986Z",
+      "as_of": "2026-12-03T02:27:41.818349Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -104,10 +104,12 @@
       ]
     },
     {
-      "as_of": "2026-12-03T00:52:16.859717Z",
+      "as_of": "2026-12-03T02:22:16.395916Z",
       "dropped": [],
       "elev_ft": [
-        3990
+        3980,
+        3990,
+        4003
       ],
       "id": "forest_lands_high_point",
       "label": "Forest Lands High Point",
@@ -118,15 +120,8 @@
         1
       ],
       "stale": false,
-      "temp_f": [
-        33
-      ],
-      "wind": [
-        {
-          "dir_deg": 240,
-          "mph": 2
-        }
-      ]
+      "temp_f": [],
+      "wind": []
     },
     {
       "aqi": [
@@ -181,12 +176,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-03T02:06:59.155986Z",
-      "snow_in": 5.3
+      "observed_at": "2026-12-03T02:22:16.395916Z",
+      "snow_in": 5.2
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-03T02:06:20.301998Z",
+      "observed_at": "2026-12-03T02:26:20.260988Z",
       "snow_in": 1.7
     }
   ],
