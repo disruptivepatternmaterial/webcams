@@ -1,6 +1,6 @@
 {
-  "event_id": "b85ea037-8417-577f-947c-6b37aee875dd",
-  "last_updated": "2026-12-04T21:56:00Z",
+  "event_id": "694f8869-ec03-5f69-89e0-ea572c98ee7c",
+  "last_updated": "2026-12-04T22:06:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,16 +35,12 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T21:45:47.576223Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "38.1 F disagrees with another sensor here (spread 7.2 F, over 6.7 F) and is furthest from the other locations: 6.3 F off their median of 31.8 F, 7 locations adjusted to 4764 ft at 2.52 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-04T21:56:23.818490Z",
+      "dropped": [],
       "elev_ft": [
         4642,
         4721,
+        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -57,7 +53,7 @@
       ],
       "stale": false,
       "temp_f": [
-        31
+        32
       ],
       "wind": [
         {
