@@ -1,6 +1,6 @@
 {
-  "event_id": "632590f5-e2ad-5e44-84cf-773bf3f04b5f",
-  "last_updated": "2026-12-04T14:50:00Z",
+  "event_id": "fa78b38e-c386-5afd-a31f-45c0fa2b9880",
+  "last_updated": "2026-12-04T15:00:00Z",
   "sites": [
     {
       "aqi": [
@@ -94,7 +94,9 @@
       "as_of": "2026-12-04T14:21:54.154682Z",
       "dropped": [],
       "elev_ft": [
-        3980
+        3980,
+        3990,
+        4003
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
@@ -105,9 +107,7 @@
         2
       ],
       "stale": false,
-      "temp_f": [
-        28
-      ],
+      "temp_f": [],
       "wind": []
     },
     {
