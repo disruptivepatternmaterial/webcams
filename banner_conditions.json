@@ -1,26 +1,13 @@
 {
-  "event_id": "57e03bc2-cdb8-5c16-a495-27d5e61e3d3d",
-  "last_updated": "2026-12-04T18:58:00Z",
+  "event_id": "ec17d724-b2e4-5565-b13f-566c6fcbf698",
+  "last_updated": "2026-12-04T19:08:00Z",
   "sites": [
     {
       "aqi": [
         "fog"
       ],
       "as_of": "2026-12-04T18:00:53Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "another device of the same unit is counted instead"
-        },
-        {
-          "measurement": "aqi",
-          "reason": "another device of the same unit is counted instead"
-        },
-        {
-          "measurement": "fog",
-          "reason": "another device of the same unit is counted instead"
-        }
-      ],
+      "dropped": [],
       "elev_ft": [
         3281
       ],
@@ -35,7 +22,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T18:25:50.105233Z",
+      "as_of": "2026-12-04T18:53:43.901226Z",
       "dropped": [],
       "elev_ft": [
         4642,
