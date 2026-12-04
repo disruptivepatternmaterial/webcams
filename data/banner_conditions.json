@@ -1,6 +1,6 @@
 {
-  "event_id": "4e6cad05-88ac-567e-a111-5f0b97560093",
-  "last_updated": "2026-12-04T13:22:00Z",
+  "event_id": "030d800d-1744-5dcd-9400-7c6b80febe0d",
+  "last_updated": "2026-12-04T13:32:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,13 +35,12 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T13:05:54.066181Z",
+      "as_of": "2026-12-04T13:25:53.818854Z",
       "dropped": [],
       "elev_ft": [
         4642,
         4721,
-        4764,
-        4888
+        4764
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -67,7 +66,8 @@
       "as_of": "2026-12-04T10:27:15.449219Z",
       "dropped": [],
       "elev_ft": [
-        4163
+        4163,
+        4764
       ],
       "id": "n_twin_approach",
       "label": "N Twin Approach",
@@ -75,10 +75,8 @@
         4163
       ],
       "snow_in": [],
-      "stale": false,
-      "temp_f": [
-        31
-      ],
+      "stale": true,
+      "temp_f": [],
       "wind": []
     },
     {
@@ -95,7 +93,7 @@
       ]
     },
     {
-      "as_of": "2026-12-04T12:51:55.034729Z",
+      "as_of": "2026-12-04T13:21:54.720796Z",
       "dropped": [],
       "elev_ft": [
         3980
@@ -149,12 +147,12 @@
   "snow_bands": [
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-04T12:51:55.034729Z",
+      "observed_at": "2026-12-04T13:21:54.720796Z",
       "snow_in": 2.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-04T13:05:54.066181Z",
+      "observed_at": "2026-12-04T13:25:53.818854Z",
       "snow_in": 5.1
     }
   ],
