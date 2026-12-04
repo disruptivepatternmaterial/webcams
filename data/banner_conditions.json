@@ -1,12 +1,12 @@
 {
-  "event_id": "950d4a66-f7fb-51b4-a4b7-7f9d0696df95",
-  "last_updated": "2026-12-04T11:54:00Z",
+  "event_id": "16580490-244c-5b28-95a7-39da4bef3c2f",
+  "last_updated": "2026-12-04T12:06:00Z",
   "sites": [
     {
       "aqi": [
         "fog"
       ],
-      "as_of": "2026-12-04T11:00:59.894295Z",
+      "as_of": "2026-12-04T12:01:06Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T11:23:49.129697Z",
+      "as_of": "2026-12-04T11:53:48.701111Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -97,12 +97,10 @@
       ]
     },
     {
-      "as_of": "2026-12-04T11:21:55.993787Z",
+      "as_of": "2026-12-04T11:57:50Z",
       "dropped": [],
       "elev_ft": [
-        3980,
-        3990,
-        4003
+        3980
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
@@ -113,7 +111,9 @@
         2
       ],
       "stale": false,
-      "temp_f": [],
+      "temp_f": [
+        28
+      ],
       "wind": []
     },
     {
@@ -162,7 +162,7 @@
   "snow_bands": [
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-04T11:21:55.993787Z",
+      "observed_at": "2026-12-04T11:51:55.677765Z",
       "snow_in": 2.0
     },
     {
