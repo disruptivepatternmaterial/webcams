@@ -1,12 +1,12 @@
 {
-  "event_id": "fada3210-9bef-587b-bbd1-77ffc4f8116f",
-  "last_updated": "2026-12-04T09:10:00Z",
+  "event_id": "ad6377c5-692a-55dd-9ae1-f8d55b8e08df",
+  "last_updated": "2026-12-04T09:22:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T09:01:15Z",
+      "as_of": "2026-12-04T09:01:18.779572Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T08:56:32.613209Z",
+      "as_of": "2026-12-04T09:05:57.082226Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -66,7 +66,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T08:57:15.964675Z",
+      "as_of": "2026-12-04T09:06:37.818611Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -127,7 +127,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T08:01:34.668369Z",
+      "as_of": "2026-12-04T09:01:31.841332Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -144,18 +144,20 @@
       ],
       "wind": [
         {
-          "dir_deg": 301,
-          "mph": 2
+          "dir_deg": 0,
+          "mph": 0
         }
       ]
     },
     {
-      "as_of": "2026-12-04T08:46:55.943598Z",
+      "as_of": "2026-12-04T09:16:55.890310Z",
       "dropped": [],
       "elev_ft": [
         3166
       ],
-      "ground_temp_f": [],
+      "ground_temp_f": [
+        41
+      ],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
@@ -167,12 +169,12 @@
   "snow_bands": [
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-04T08:51:57.424890Z",
-      "snow_in": 0.7
+      "observed_at": "2026-12-04T09:06:37.818611Z",
+      "snow_in": 0.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-04T08:45:57.324051Z",
+      "observed_at": "2026-12-04T09:05:57.082226Z",
       "snow_in": 3.7
     }
   ],
