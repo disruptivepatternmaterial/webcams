@@ -1,12 +1,12 @@
 {
-  "event_id": "8771fdcf-585e-5497-8a63-d84ecfe7673f",
-  "last_updated": "2026-12-04T17:50:00Z",
+  "event_id": "1acc11c1-74e3-5f7d-87ed-01cfb86791dc",
+  "last_updated": "2026-12-04T18:02:00Z",
   "sites": [
     {
       "aqi": [
-        0
+        "fog"
       ],
-      "as_of": "2026-12-04T17:00:54Z",
+      "as_of": "2026-12-04T18:00:53Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -28,20 +28,19 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        32
+        33
       ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T17:30:56.813587Z",
+      "as_of": "2026-12-04T17:50:49.695930Z",
       "dropped": [],
       "elev_ft": [
         4642,
         4721,
-        4764,
-        4888
+        4764
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -92,7 +91,7 @@
       "temp_f": []
     },
     {
-      "as_of": "2026-12-04T16:51:52.635853Z",
+      "as_of": "2026-12-04T17:51:52.098572Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -144,8 +143,8 @@
   "snow_bands": [
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-04T16:51:52.635853Z",
-      "snow_in": 2.2
+      "observed_at": "2026-12-04T17:51:52.098572Z",
+      "snow_in": 2.4
     },
     {
       "band_ft": 5000,
