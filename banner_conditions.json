@@ -1,6 +1,6 @@
 {
-  "event_id": "b1b56925-789c-5958-8823-93421b0e3cf1",
-  "last_updated": "2026-12-04T13:44:00Z",
+  "event_id": "38f232a7-d1b5-54a1-b95a-7d920382f2ec",
+  "last_updated": "2026-12-04T13:56:00Z",
   "sites": [
     {
       "aqi": [
@@ -87,10 +87,8 @@
       ],
       "id": "s_twin_approach",
       "label": "S Twin Approach",
-      "stale": false,
-      "temp_f": [
-        31
-      ]
+      "stale": true,
+      "temp_f": []
     },
     {
       "as_of": "2026-12-04T13:21:54.720796Z",
@@ -138,10 +136,8 @@
       "ground_temp_f": [],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
-      "stale": false,
-      "temp_f": [
-        33
-      ]
+      "stale": true,
+      "temp_f": []
     }
   ],
   "snow_bands": [
