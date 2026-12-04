@@ -1,13 +1,26 @@
 {
-  "event_id": "ec17d724-b2e4-5565-b13f-566c6fcbf698",
-  "last_updated": "2026-12-04T19:08:00Z",
+  "event_id": "98e99dd2-0eae-5897-9ca7-f770b78c73aa",
+  "last_updated": "2026-12-04T19:20:00Z",
   "sites": [
     {
       "aqi": [
-        "fog"
+        55
       ],
-      "as_of": "2026-12-04T18:00:53Z",
-      "dropped": [],
+      "as_of": "2026-12-04T19:01:10.545959Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "another device of the same unit is counted instead"
+        },
+        {
+          "measurement": "aqi",
+          "reason": "another device of the same unit is counted instead"
+        },
+        {
+          "measurement": "fog",
+          "reason": "another device of the same unit is counted instead"
+        }
+      ],
       "elev_ft": [
         3281
       ],
@@ -15,14 +28,14 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        33
+        35
       ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-04T18:53:43.901226Z",
+      "as_of": "2026-12-04T19:03:11.773324Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -39,12 +52,12 @@
       ],
       "stale": false,
       "temp_f": [
-        31
+        32
       ],
       "wind": [
         {
-          "dir_deg": 75,
-          "mph": 3
+          "dir_deg": 47,
+          "mph": 2
         }
       ]
     },
