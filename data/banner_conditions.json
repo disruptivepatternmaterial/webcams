@@ -1,6 +1,6 @@
 {
-  "event_id": "8245d13c-d79f-5e2a-ba11-32337cc43e61",
-  "last_updated": "2026-12-05T20:02:00Z",
+  "event_id": "8c351c09-965f-5171-b0e1-a76011951eee",
+  "last_updated": "2026-12-05T20:14:00Z",
   "sites": [
     {
       "aqi": [
@@ -27,11 +27,11 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-05T19:58:08.809017Z",
+      "as_of": "2026-12-05T20:05:31.046817Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "38.1 F disagrees with another sensor here (spread 7.2 F, over 6.7 F) and is furthest from the other locations: 5.9 F off their median of 32.2 F, 6 locations adjusted to 4764 ft at 2.27 F per 1000 ft"
+          "reason": "38.5 F disagrees with another sensor here (spread 7.6 F, over 6.7 F) and is furthest from the other locations: 5.8 F off their median of 32.7 F, 7 locations adjusted to 4764 ft at 2.27 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -54,13 +54,13 @@
       "wind": [
         {
           "dir_deg": 0,
-          "mph": 0
+          "mph": 2
         }
       ]
     },
     {
       "aqi": [],
-      "as_of": "2026-12-05T19:56:56.717216Z",
+      "as_of": "2026-12-05T20:06:14.182870Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -111,8 +111,10 @@
       "wind": []
     },
     {
-      "aqi": [],
-      "as_of": "2026-12-05T19:52:19.116429Z",
+      "aqi": [
+        0
+      ],
+      "as_of": "2026-12-05T20:01:26.003333Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -126,16 +128,25 @@
         4
       ],
       "stale": false,
-      "temp_f": [],
-      "wind": []
+      "temp_f": [
+        38
+      ],
+      "wind": [
+        {
+          "dir_deg": 0,
+          "mph": 0
+        }
+      ]
     },
     {
-      "as_of": "2026-12-05T19:46:38.407826Z",
+      "as_of": "2026-12-05T20:07:37.164487Z",
       "dropped": [],
       "elev_ft": [
         3166
       ],
-      "ground_temp_f": [],
+      "ground_temp_f": [
+        40
+      ],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
@@ -152,12 +163,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-05T19:51:36.281560Z",
-      "snow_in": 2.1
+      "observed_at": "2026-12-05T20:06:14.182870Z",
+      "snow_in": 2.2
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-05T19:45:31.712157Z",
+      "observed_at": "2026-12-05T20:05:31.046817Z",
       "snow_in": 5.1
     }
   ],
