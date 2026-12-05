@@ -1,12 +1,12 @@
 {
-  "event_id": "d1c8e63e-9d3e-5ba4-bfff-970071dd907d",
-  "last_updated": "2026-12-05T09:08:00Z",
+  "event_id": "cac9010e-9f63-5cd5-a6d8-3ec146489294",
+  "last_updated": "2026-12-05T09:18:00Z",
   "sites": [
     {
       "aqi": [
-        "fog"
+        0
       ],
-      "as_of": "2026-12-05T03:00:56.848206Z",
+      "as_of": "2026-12-05T09:01:09.790048Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -28,14 +28,14 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        33
+        34
       ]
     },
     {
       "aqi": [
-        "fog"
+        0
       ],
-      "as_of": "2026-12-05T08:54:02.325258Z",
+      "as_of": "2026-12-05T09:05:39.125559Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -57,7 +57,7 @@
       ],
       "wind": [
         {
-          "dir_deg": 187,
+          "dir_deg": 198,
           "mph": 2
         }
       ]
@@ -148,7 +148,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-05T08:05:39.916957Z",
+      "observed_at": "2026-12-05T09:05:39.125559Z",
       "snow_in": 5.1
     }
   ],
