@@ -1,12 +1,12 @@
 {
-  "event_id": "df8f535c-96a4-5c88-a026-4912fdac3abc",
-  "last_updated": "2026-12-05T02:08:00Z",
+  "event_id": "05c5a3b9-bb3c-55f5-b01b-0b0620d12fcc",
+  "last_updated": "2026-12-05T02:18:00Z",
   "sites": [
     {
       "aqi": [
-        "fog"
+        0
       ],
-      "as_of": "2026-12-05T01:01:43Z",
+      "as_of": "2026-12-05T02:01:39.845938Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -35,7 +35,7 @@
       "aqi": [
         "fog"
       ],
-      "as_of": "2026-12-05T01:56:20.984346Z",
+      "as_of": "2026-12-05T02:00:50.590345Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -57,8 +57,8 @@
       ],
       "wind": [
         {
-          "dir_deg": 184,
-          "mph": 1
+          "dir_deg": 230,
+          "mph": 2
         }
       ]
     },
