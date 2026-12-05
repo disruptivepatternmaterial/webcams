@@ -1,6 +1,6 @@
 {
-  "event_id": "2c48b4c0-b3c1-5a10-833a-0c426bcbc2c1",
-  "last_updated": "2026-12-05T20:38:00Z",
+  "event_id": "092f6e8a-190f-5dd3-bbdb-5b14a20931e0",
+  "last_updated": "2026-12-05T20:48:00Z",
   "sites": [
     {
       "aqi": [
@@ -27,11 +27,11 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-05T20:25:30.732837Z",
+      "as_of": "2026-12-05T20:30:37.401252Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "38.5 F disagrees with another sensor here (spread 7.4 F, over 6.7 F) and is furthest from the other locations: 5.8 F off their median of 32.7 F, 7 locations adjusted to 4764 ft at 2.27 F per 1000 ft"
+          "reason": "39.0 F disagrees with another sensor here (spread 7.9 F, over 6.7 F) and is furthest from the other locations: 6.3 F off their median of 32.7 F, 7 locations adjusted to 4764 ft at 2.27 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -60,7 +60,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-05T20:26:55.951353Z",
+      "as_of": "2026-12-05T20:36:13.854432Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -114,7 +114,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-05T20:12:18.919737Z",
+      "as_of": "2026-12-05T20:32:18.675002Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -139,7 +139,7 @@
       ]
     },
     {
-      "as_of": "2026-12-05T20:16:38.162376Z",
+      "as_of": "2026-12-05T20:32:37.748431Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -151,19 +151,19 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        34
+        35
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-05T20:12:18.919737Z",
+      "observed_at": "2026-12-05T20:32:18.675002Z",
       "snow_in": 3.9
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-05T20:21:35.860784Z",
+      "observed_at": "2026-12-05T20:36:13.854432Z",
       "snow_in": 2.2
     },
     {
