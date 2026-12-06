@@ -1,6 +1,6 @@
 {
-  "event_id": "a737e568-4b73-5e7f-8234-52812459e858",
-  "last_updated": "2026-12-06T20:34:00Z",
+  "event_id": "1ef24492-cc8d-5a8b-8157-84801608928e",
+  "last_updated": "2026-12-06T20:44:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,13 +35,17 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-06T20:25:23.584164Z",
-      "dropped": [],
+      "as_of": "2026-12-06T20:30:20.230364Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "30.7 F disagrees with another sensor here (spread 10.3 F, over 6.7 F) and is furthest from the other locations: 6.5 F off their median of 37.2 F, 12 locations adjusted to 4888 ft at 2.27 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
         4642,
         4721,
-        4764,
-        4888
+        4764
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -53,7 +57,7 @@
       ],
       "stale": false,
       "temp_f": [
-        34
+        37
       ],
       "wind": [
         {
@@ -64,7 +68,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-06T20:26:42.284216Z",
+      "as_of": "2026-12-06T20:36:06.793002Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -97,11 +101,15 @@
       ]
     },
     {
-      "as_of": "2026-12-06T20:21:21.237472Z",
-      "dropped": [],
+      "as_of": "2026-12-06T20:38:50.657213Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "48.2 F disagrees with another sensor here (spread 11.6 F, over 6.7 F) and is furthest from the other locations: 9.7 F off their median of 38.5 F, 12 locations adjusted to 3990 ft at 2.27 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
-        3990
+        3980
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
@@ -113,12 +121,12 @@
       ],
       "stale": false,
       "temp_f": [
-        40
+        37
       ],
       "wind": [
         {
           "dir_deg": 91,
-          "mph": 4
+          "mph": 2
         }
       ]
     },
@@ -151,7 +159,7 @@
       ]
     },
     {
-      "as_of": "2026-12-06T20:16:26.434377Z",
+      "as_of": "2026-12-06T20:32:30.519606Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -175,7 +183,7 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-06T20:21:21.237472Z",
+      "observed_at": "2026-12-06T20:36:06.793002Z",
       "snow_in": 2.6
     },
     {
