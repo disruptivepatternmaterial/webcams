@@ -1,6 +1,6 @@
 {
-  "event_id": "143babf7-0e56-5742-8d14-b5098921772b",
-  "last_updated": "2026-12-06T22:32:00Z",
+  "event_id": "a1d883a3-3f41-5336-ac62-105d62550207",
+  "last_updated": "2026-12-06T22:44:00Z",
   "sites": [
     {
       "aqi": [
@@ -35,7 +35,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-06T22:25:21.971475Z",
+      "as_of": "2026-12-06T22:30:18.710582Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -64,7 +64,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-06T22:26:48.549210Z",
+      "as_of": "2026-12-06T22:36:05.420310Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -97,10 +97,14 @@
       ]
     },
     {
-      "as_of": "2026-12-06T22:21:28.762048Z",
-      "dropped": [],
+      "as_of": "2026-12-06T22:39:46.816131Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "48.5 F disagrees with another sensor here (spread 9.3 F, over 6.7 F) and is furthest from the other locations: 10.0 F off their median of 38.5 F, 12 locations adjusted to 3980 ft at 2.64 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -113,12 +117,12 @@
       ],
       "stale": false,
       "temp_f": [
-        46
+        39
       ],
       "wind": [
         {
           "dir_deg": 91,
-          "mph": 3
+          "mph": 2
         }
       ]
     },
@@ -126,7 +130,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-06T22:12:00.895405Z",
+      "as_of": "2026-12-06T22:32:00.265325Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -151,7 +155,7 @@
       ]
     },
     {
-      "as_of": "2026-12-06T22:16:25.443440Z",
+      "as_of": "2026-12-06T22:32:29.459352Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -163,19 +167,19 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        35
+        34
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-06T22:12:00.895405Z",
+      "observed_at": "2026-12-06T22:32:00.265325Z",
       "snow_in": 1.6
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-06T22:21:28.762048Z",
+      "observed_at": "2026-12-06T22:36:05.420310Z",
       "snow_in": 2.6
     },
     {
