@@ -1172,9 +1172,6 @@
                         </div>
                     </div>
                     <div id="elev-grid" class="elev-grid"></div>
-                    <div id="elev-footer" class="elev-footer">
-                        On ground is the snow depth in that cell. Day is that column's forecast new snow and rain for that calendar day.
-                    </div>
                     <p id="elev-summary" class="elev-summary" hidden></p>
                 </section>
                 <div class="support-bar" id="support-bar">
@@ -2115,19 +2112,6 @@
             });
         }
 
-        // Names come from the banner file. A row with no elevation is not
-        // named: printing the location alone made a second bare name.
-        function renderElevationFooter(sensors) {
-            const footer = document.getElementById("elev-footer");
-            if (!footer) return;
-            const names = (Array.isArray(sensors) ? sensors : []).flatMap(function(sensor) {
-                const elev = bannerNumeric(sensor && sensor.elev_ft);
-                return elev === null ? [] : [sensor.location + " (" + elev + " ft)"];
-            });
-            footer.textContent = "On ground is the snow depth in that cell. Day is that column's forecast new snow and rain for that calendar day."
-                + (names.length ? " Snow-depth sensors: " + names.join(", ") + "." : "");
-        }
-
         // Chart history keeps its original five series (and its localStorage
         // shape): a point only when the location shows a single value.
         function singleValue(site, key) {
@@ -2156,7 +2140,6 @@
                     return Object.assign({}, s, { stale: true });
                 });
                 renderBannerSites(sites);
-                renderElevationFooter(data.snow_sensors);
                 bannerSensorsUpdatedIso = data.last_updated || null;
                 renderBannerUpdatedLine();
                 bannerSnowBands = fileCurrent && Array.isArray(data.snow_bands) ? data.snow_bands : null;
