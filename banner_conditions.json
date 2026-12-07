@@ -1,12 +1,12 @@
 {
-  "event_id": "3e41ba1c-50cb-51c3-a7cf-24c12178e9c5",
-  "last_updated": "2026-12-06T23:58:00Z",
+  "event_id": "5498d51d-c18d-551c-bad5-5ba621068860",
+  "last_updated": "2026-12-07T00:10:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-06T23:01:28.323417Z",
+      "as_of": "2026-12-07T00:00:55Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -28,14 +28,14 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        38
+        37
       ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-06T23:45:20.931237Z",
+      "as_of": "2026-12-06T23:53:36.457172Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -64,7 +64,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-06T23:36:04.775101Z",
+      "as_of": "2026-12-06T23:56:53.006783Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -79,12 +79,12 @@
       ],
       "stale": false,
       "temp_f": [
-        34
+        33
       ],
       "wind": []
     },
     {
-      "as_of": "2026-12-06T23:26:20.506017Z",
+      "as_of": "2026-12-06T23:56:20.234770Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -93,18 +93,14 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        38
+        37
       ]
     },
     {
-      "as_of": "2026-12-06T23:40:15.324348Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "48.5 F disagrees with another sensor here (spread 13.1 F, over 6.7 F) and is furthest from the other locations: 12.4 F off their median of 36.1 F, 12 locations adjusted to 3980 ft at 2.77 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-07T00:01:10Z",
+      "dropped": [],
       "elev_ft": [
+        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -117,7 +113,7 @@
       ],
       "stale": false,
       "temp_f": [
-        35
+        34
       ],
       "wind": [
         {
@@ -130,7 +126,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-06T23:31:59.544242Z",
+      "as_of": "2026-12-06T23:51:59.319925Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -174,12 +170,12 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-06T23:31:59.544242Z",
+      "observed_at": "2026-12-06T23:51:59.319925Z",
       "snow_in": 1.6
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-06T23:36:04.775101Z",
+      "observed_at": "2026-12-06T23:51:28.000704Z",
       "snow_in": 2.6
     },
     {
