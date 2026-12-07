@@ -10,11 +10,9 @@
     "general": {
       "label": "General Information",
       "paragraphs": [
-        "This project is a live mountain conditions feed for Bowman Ridge, N Twin, and the west ridge corridor along the Middle Fork area. It exists to make route planning safer and more informed.",
-        "<strong>How to read the forecast.</strong> The RAIN / SNOW / MIX / DRY tag covers daylight only, sunrise to sunset, because that is when most people hike and ski. Weather before sunrise or after sunset shows in the day's summary and new-snow amount instead. A day is tagged wet only when at least two daylight hours have measurable rain or snow. Each day's summary says when weather moves in, and today's is checked against the pressure and temperature our own ridge sensors measure.",
-        "<strong>Ratings.</strong> Ski ratings run 0 to 10: a base under 12 inches scores 0, rain and warm temperatures lower the rating, fresh snow raises it, and avalanche danger caps it. Hike ratings start at 10 and drop for rain, heat or cold, wind, snow on the trail, and poor air quality.",
-        "This is an ongoing backcountry experiment: ridge sensors run on solar in harsh mountain weather and can ice up or drop out, and the elevation forecast is a model estimate. Treat these numbers as a supplement to official weather and avalanche forecasts, and rely on sound judgment in the outdoors.",
-        "I keep a <a href=\"{base}MIDDLE-FORK-FIELD-GUIDE.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Middle Fork field guide</a> of area notes and references, compiled from available sources, not an official historical record. A companion write-up on <a href=\"{base}TWINS-WEATHER-AND-SENSORS-NARRATIVE.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Twins weather and sensors</a> covers how the ridge instruments relate to what you see on the cameras."
+        "<strong>How to read the forecast.</strong> The rain/snow/mix/dry tags cover daylight only, when most people are out. Overnight weather shows in the day's summary and snow total, and the summary says when weather moves in. It all comes from a model forecast checked against solar ridge sensors that can ice up or drop out, so use it alongside official weather and avalanche forecasts and your own judgment.",
+        "<strong>Ratings.</strong> Ski is 0 below 12\" of base, up with fresh snow, down with rain or warmth, and capped by avalanche danger. Hike drops with rain, heat or cold, wind, trail snow and poor air.",
+        "More in the <a href=\"{base}MIDDLE-FORK-FIELD-GUIDE.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Middle Fork field guide</a> and <a href=\"{base}TWINS-WEATHER-AND-SENSORS-NARRATIVE.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Twins weather and sensors</a>."
       ]
     },
     "thanks": {
