@@ -1,11 +1,9 @@
 {
-  "event_id": "403f08fd-7075-54c0-afa7-3d9924b79e9a",
-  "last_updated": "2026-12-08T07:46:00Z",
+  "event_id": "b6b5aa26-43fd-58b5-9c64-f0f5e576d43c",
+  "last_updated": "2026-12-08T07:56:00Z",
   "sites": [
     {
-      "aqi": [
-        0
-      ],
+      "aqi": [],
       "as_of": "2026-12-08T04:24:27.663572Z",
       "dropped": [],
       "elev_ft": [
@@ -13,20 +11,17 @@
       ],
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
-      "stale": false,
-      "temp_f": [
-        37
-      ]
+      "stale": true,
+      "temp_f": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-08T07:41:52.908682Z",
+      "as_of": "2026-12-08T07:44:56.958993Z",
       "dropped": [],
       "elev_ft": [
         4642,
         4721,
-        4764,
-        4888
+        4764
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -38,7 +33,7 @@
       ],
       "stale": false,
       "temp_f": [
-        33
+        34
       ],
       "wind": []
     },
@@ -81,7 +76,8 @@
       "dropped": [],
       "elev_ft": [
         3980,
-        3990
+        3990,
+        4003
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
@@ -92,9 +88,7 @@
         2
       ],
       "stale": false,
-      "temp_f": [
-        34
-      ],
+      "temp_f": [],
       "wind": [
         {
           "dir_deg": 60,
@@ -131,7 +125,7 @@
       ]
     },
     {
-      "as_of": "2026-12-08T07:32:12.375635Z",
+      "as_of": "2026-12-08T07:46:08.848817Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -160,7 +154,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-08T07:24:57.196854Z",
+      "observed_at": "2026-12-08T07:44:56.958993Z",
       "snow_in": 13.8
     }
   ],
