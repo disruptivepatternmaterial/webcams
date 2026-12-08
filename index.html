@@ -1683,7 +1683,7 @@
             };
             if (b) {
                 const table = document.createElement("table");
-                [["7500–5500 ft", b.above], ["5500–4500 ft", b.near], ["4500–2500 ft", b.below]].forEach(([name, n]) => {
+                [["> 5500 ft", b.above], ["4500–5500 ft", b.near], ["< 4500 ft", b.below]].forEach(([name, n]) => {
                     const row = table.insertRow();
                     const th = document.createElement("th");
                     th.scope = "row";
@@ -1700,7 +1700,6 @@
             const bits = [];
             if (pick.warning) bits.push("Avalanche warning in effect");
             if (Array.isArray(pick.problems) && pick.problems.length) bits.push(pick.problems.join(", "));
-            if (pick.zone) bits.push(pick.zone);
             synEl.textContent = bits.join(" · ");
             synEl.classList.toggle("red-flag", !!pick.warning);
             tile.hidden = false;
