@@ -1,6 +1,6 @@
 {
-  "event_id": "329cf176-0151-5201-b2db-2d086303a1aa",
-  "last_updated": "2026-12-08T07:10:00Z",
+  "event_id": "a862152b-e031-5587-bfe6-0fe87d8b61fa",
+  "last_updated": "2026-12-08T07:22:00Z",
   "sites": [
     {
       "aqi": [
@@ -23,7 +23,10 @@
       "as_of": "2026-12-08T04:12:30.275248Z",
       "dropped": [],
       "elev_ft": [
-        4764
+        4642,
+        4721,
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -31,10 +34,8 @@
         4888
       ],
       "snow_in": [],
-      "stale": false,
-      "temp_f": [
-        32
-      ],
+      "stale": true,
+      "temp_f": [],
       "wind": []
     },
     {
@@ -62,17 +63,14 @@
       ],
       "id": "s_twin_approach",
       "label": "S Twin Approach",
-      "stale": false,
-      "temp_f": [
-        35
-      ]
+      "stale": true,
+      "temp_f": []
     },
     {
       "as_of": "2026-12-08T04:13:45.715144Z",
       "dropped": [],
       "elev_ft": [
-        3980,
-        3990
+        3980
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
@@ -82,14 +80,9 @@
       "snow_in": [],
       "stale": false,
       "temp_f": [
-        34
+        33
       ],
-      "wind": [
-        {
-          "dir_deg": 1,
-          "mph": 2
-        }
-      ]
+      "wind": []
     },
     {
       "aqi": [],
@@ -103,10 +96,8 @@
       "snow_elev_ft": [
         3379
       ],
-      "snow_in": [
-        1
-      ],
-      "stale": false,
+      "snow_in": [],
+      "stale": true,
       "temp_f": [],
       "wind": []
     },
@@ -119,19 +110,11 @@
       "ground_temp_f": [],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
-      "stale": false,
-      "temp_f": [
-        37
-      ]
+      "stale": true,
+      "temp_f": []
     }
   ],
-  "snow_bands": [
-    {
-      "band_ft": 3000,
-      "observed_at": "2026-12-08T04:11:39.592210Z",
-      "snow_in": 1.4
-    }
-  ],
+  "snow_bands": [],
   "snow_sensors": [
     {
       "elev_ft": 4888,
