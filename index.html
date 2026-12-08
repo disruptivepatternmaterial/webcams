@@ -363,6 +363,10 @@
            zone (roughly late Nov to mid Apr). Danger words are NWAC's own. */
         .banner-stat.banner-avalanche { min-width: 150px; max-width: 240px; }
         .banner-stat.banner-avalanche[hidden] { display: none; }
+        .banner-avalanche .banner-stat-value { font-size: 0.9em; }
+        .banner-avalanche .banner-stat-value table { border-collapse: collapse; margin: 0 auto; }
+        .banner-avalanche .banner-stat-value th { font-weight: 500; text-align: left; padding-right: 10px; white-space: nowrap; }
+        .banner-avalanche .banner-stat-value td { text-align: left; }
         .banner-avalanche .banner-stat-value a { color: inherit; text-decoration: underline dotted; }
         .banner-avalanche.warning { background: #b00020; color: #fff; }
         .banner-avalanche.danger-4, .banner-avalanche.danger-5 { background: rgba(176, 0, 32, 0.55); }
@@ -1654,24 +1658,48 @@
             const pick = [todayDay, tomDay].map((d) => d && d.avalanche).find((a) => a && a.valid === true);
             tile.className = "banner-stat banner-avalanche";
             if (!pick) { tile.hidden = true; valueEl.textContent = "—"; synEl.textContent = ""; return; }
-            const word = pick.danger_word || (pick.danger_max != null ? String(pick.danger_max) : "See forecast");
+            const bandWords = ["No Rating", "Low", "Moderate", "Considerable", "High", "Extreme"];
+            const bandWord = (n) => (n == null ? "Not rated" : (bandWords[n] || String(n)));
+            const b = pick.bands;
+            const labelEl = tile.querySelector(".banner-stat-label");
+            if (labelEl) {
+                const day = pick.valid_date ? new Date(pick.valid_date + "T12:00:00") : null;
+                labelEl.textContent = "Avalanche danger" + (day
+                    ? " · " + day.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })
+                    : "");
+            }
             valueEl.textContent = "";
-            if (pick.url) {
-                const link = document.createElement("a");
-                link.href = pick.url;
-                link.target = "_blank";
-                link.rel = "noopener noreferrer";
-                link.textContent = word;
-                valueEl.appendChild(link);
+            const addWord = (parent, word) => {
+                if (pick.url) {
+                    const link = document.createElement("a");
+                    link.href = pick.url;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    link.textContent = word;
+                    parent.appendChild(link);
+                } else {
+                    parent.textContent = word;
+                }
+            };
+            if (b) {
+                const table = document.createElement("table");
+                [["> 5500 ft", b.above], ["4500–5500 ft", b.near], ["< 4500 ft", b.below]].forEach(([name, n]) => {
+                    const row = table.insertRow();
+                    const th = document.createElement("th");
+                    th.scope = "row";
+                    th.textContent = name;
+                    row.appendChild(th);
+                    addWord(row.insertCell(), bandWord(n));
+                });
+                valueEl.appendChild(table);
             } else {
-                valueEl.textContent = word;
+                addWord(valueEl, pick.danger_word || (pick.danger_max != null ? String(pick.danger_max) : "See forecast"));
             }
             if (pick.danger_max != null) tile.classList.add("danger-" + pick.danger_max);
             if (pick.warning) tile.classList.add("warning");
             const bits = [];
             if (pick.warning) bits.push("Avalanche warning in effect");
             if (Array.isArray(pick.problems) && pick.problems.length) bits.push(pick.problems.join(", "));
-            if (pick.zone) bits.push(pick.zone);
             synEl.textContent = bits.join(" · ");
             synEl.classList.toggle("red-flag", !!pick.warning);
             tile.hidden = false;
