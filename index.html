@@ -363,6 +363,8 @@
            zone (roughly late Nov to mid Apr). Danger words are NWAC's own. */
         .banner-stat.banner-avalanche { min-width: 150px; max-width: 240px; }
         .banner-stat.banner-avalanche[hidden] { display: none; }
+        .banner-avalanche .banner-stat-value { font-size: 0.82em; white-space: nowrap; }
+        .banner-avalanche .banner-stat-synopsis { max-width: none; }
         .banner-avalanche .banner-stat-value a { color: inherit; text-decoration: underline dotted; }
         .banner-avalanche.warning { background: #b00020; color: #fff; }
         .banner-avalanche.danger-4, .banner-avalanche.danger-5 { background: rgba(176, 0, 32, 0.55); }
@@ -1654,7 +1656,19 @@
             const pick = [todayDay, tomDay].map((d) => d && d.avalanche).find((a) => a && a.valid === true);
             tile.className = "banner-stat banner-avalanche";
             if (!pick) { tile.hidden = true; valueEl.textContent = "—"; synEl.textContent = ""; return; }
-            const word = pick.danger_word || (pick.danger_max != null ? String(pick.danger_max) : "See forecast");
+            const bandWords = ["No Rating", "Low", "Moderate", "Considerable", "High", "Extreme"];
+            const bandWord = (n) => (n == null ? "Not rated" : (bandWords[n] || String(n)));
+            const b = pick.bands;
+            const word = b
+                ? [b.above, b.near, b.below].map(bandWord).join(" / ")
+                : (pick.danger_word || (pick.danger_max != null ? String(pick.danger_max) : "See forecast"));
+            const labelEl = tile.querySelector(".banner-stat-label");
+            if (labelEl) {
+                const day = pick.valid_date ? new Date(pick.valid_date + "T12:00:00") : null;
+                labelEl.textContent = "Avalanche danger" + (day
+                    ? " · " + day.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })
+                    : "");
+            }
             valueEl.textContent = "";
             if (pick.url) {
                 const link = document.createElement("a");
@@ -1670,6 +1684,7 @@
             if (pick.warning) tile.classList.add("warning");
             const bits = [];
             if (pick.warning) bits.push("Avalanche warning in effect");
+            if (b) bits.push("above / near / below treeline");
             if (Array.isArray(pick.problems) && pick.problems.length) bits.push(pick.problems.join(", "));
             if (pick.zone) bits.push(pick.zone);
             synEl.textContent = bits.join(" · ");
