@@ -361,11 +361,12 @@
         }
         /* Avalanche tile: only present while NWAC publishes a forecast for the
            zone (roughly late Nov to mid Apr). Danger words are NWAC's own. */
-        .banner-stat.banner-avalanche { min-width: 150px; max-width: 240px; }
+        .banner-stat.banner-avalanche { min-width: min-content; max-width: 240px; }
         .banner-stat.banner-avalanche[hidden] { display: none; }
-        .banner-avalanche .banner-stat-value { font-size: 0.9em; }
+        .banner-avalanche .banner-stat-label { white-space: nowrap; font-size: 0.66em; }
+        .banner-avalanche .banner-stat-value { font-size: 0.78em; }
         .banner-avalanche .banner-stat-value table { border-collapse: collapse; margin: 0 auto; }
-        .banner-avalanche .banner-stat-value th { font-weight: 500; text-align: left; padding-right: 10px; white-space: nowrap; }
+        .banner-avalanche .banner-stat-value th { font-weight: 500; text-align: right; padding-right: 8px; white-space: nowrap; }
         .banner-avalanche .banner-stat-value td { text-align: left; }
         .banner-avalanche .banner-stat-value a { color: inherit; text-decoration: underline dotted; }
         .banner-avalanche.warning { background: #b00020; color: #fff; }
