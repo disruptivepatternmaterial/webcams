@@ -1,22 +1,26 @@
 {
-  "event_id": "d150fbc8-529e-5ce5-87cc-00c0f631972d",
-  "last_updated": "2026-12-08T14:46:00Z",
+  "event_id": "5c8b678a-9968-5ab4-8c4e-1b780d3b9560",
+  "last_updated": "2026-12-08T14:58:00Z",
   "sites": [
     {
-      "aqi": [],
-      "as_of": "2026-12-08T09:31:06.980159Z",
+      "aqi": [
+        "fog"
+      ],
+      "as_of": "2026-12-08T14:42:18.564572Z",
       "dropped": [],
       "elev_ft": [
         3281
       ],
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        40
+      ]
     },
     {
       "aqi": [],
-      "as_of": "2026-12-08T14:29:49.825787Z",
+      "as_of": "2026-12-08T14:42:23.070174Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -123,7 +127,7 @@
       ]
     },
     {
-      "as_of": "2026-12-08T14:32:08.732618Z",
+      "as_of": "2026-12-08T14:46:05.338930Z",
       "dropped": [],
       "elev_ft": [
         3166
