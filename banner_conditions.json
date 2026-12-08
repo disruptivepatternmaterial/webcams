@@ -1,12 +1,12 @@
 {
-  "event_id": "0358c530-99cb-5a7b-a5df-c2e2fb83f2ac",
-  "last_updated": "2026-12-08T07:34:00Z",
+  "event_id": "403f08fd-7075-54c0-afa7-3d9924b79e9a",
+  "last_updated": "2026-12-08T07:46:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-08T02:22:25.175669Z",
+      "as_of": "2026-12-08T04:24:27.663572Z",
       "dropped": [],
       "elev_ft": [
         3281
@@ -20,7 +20,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-08T04:12:30.275248Z",
+      "as_of": "2026-12-08T07:41:52.908682Z",
       "dropped": [],
       "elev_ft": [
         4642,
@@ -33,14 +33,18 @@
       "snow_elev_ft": [
         4888
       ],
-      "snow_in": [],
-      "stale": true,
-      "temp_f": [],
+      "snow_in": [
+        14
+      ],
+      "stale": false,
+      "temp_f": [
+        33
+      ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-08T04:05:45.492682Z",
+      "as_of": "2026-12-08T07:35:42.865258Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -50,43 +54,59 @@
       "snow_elev_ft": [
         4163
       ],
-      "snow_in": [],
-      "stale": true,
-      "temp_f": [],
+      "snow_in": [
+        3
+      ],
+      "stale": false,
+      "temp_f": [
+        36
+      ],
       "wind": []
     },
     {
-      "as_of": "2026-12-08T04:19:27.562751Z",
+      "as_of": "2026-12-08T07:39:26.228865Z",
       "dropped": [],
       "elev_ft": [
         3750
       ],
       "id": "s_twin_approach",
       "label": "S Twin Approach",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        36
+      ]
     },
     {
-      "as_of": "2026-12-08T04:13:45.715144Z",
+      "as_of": "2026-12-08T07:35:14.955034Z",
       "dropped": [],
       "elev_ft": [
-        3980
+        3980,
+        3990
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
       "snow_elev_ft": [
         4003
       ],
-      "snow_in": [],
+      "snow_in": [
+        2
+      ],
       "stale": false,
       "temp_f": [
-        33
+        34
       ],
-      "wind": []
+      "wind": [
+        {
+          "dir_deg": 60,
+          "mph": 4
+        }
+      ]
     },
     {
-      "aqi": [],
-      "as_of": "2026-12-08T04:11:39.592210Z",
+      "aqi": [
+        0
+      ],
+      "as_of": "2026-12-08T07:31:37.174061Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -96,25 +116,54 @@
       "snow_elev_ft": [
         3379
       ],
-      "snow_in": [],
-      "stale": true,
-      "temp_f": [],
-      "wind": []
+      "snow_in": [
+        2
+      ],
+      "stale": false,
+      "temp_f": [
+        37
+      ],
+      "wind": [
+        {
+          "dir_deg": 146,
+          "mph": 16
+        }
+      ]
     },
     {
-      "as_of": "2026-12-08T04:16:10.596920Z",
+      "as_of": "2026-12-08T07:32:12.375635Z",
       "dropped": [],
       "elev_ft": [
         3166
       ],
-      "ground_temp_f": [],
+      "ground_temp_f": [
+        40
+      ],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        38
+      ]
     }
   ],
-  "snow_bands": [],
+  "snow_bands": [
+    {
+      "band_ft": 3000,
+      "observed_at": "2026-12-08T07:31:37.174061Z",
+      "snow_in": 1.8
+    },
+    {
+      "band_ft": 4000,
+      "observed_at": "2026-12-08T07:35:42.865258Z",
+      "snow_in": 2.6
+    },
+    {
+      "band_ft": 5000,
+      "observed_at": "2026-12-08T07:24:57.196854Z",
+      "snow_in": 13.8
+    }
+  ],
   "snow_sensors": [
     {
       "elev_ft": 4888,
