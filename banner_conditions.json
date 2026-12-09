@@ -1,11 +1,9 @@
 {
-  "event_id": "9f7c855a-c636-5e12-8d7b-989c9f022ef9",
-  "last_updated": "2026-12-09T18:26:00Z",
+  "event_id": "124b6c42-1fa4-5e01-ad87-dd71f9ae07c0",
+  "last_updated": "2026-12-09T18:36:00Z",
   "sites": [
     {
-      "aqi": [
-        0
-      ],
+      "aqi": [],
       "as_of": "2026-12-09T15:26:05.457640Z",
       "dropped": [],
       "elev_ft": [
@@ -14,13 +12,11 @@
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
       "stale": false,
-      "temp_f": [
-        34
-      ]
+      "temp_f": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-09T18:12:04.287643Z",
+      "as_of": "2026-12-09T18:29:29.787908Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -37,13 +33,13 @@
       ],
       "stale": false,
       "temp_f": [
-        34
+        35
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-09T18:05:19.344137Z",
+      "as_of": "2026-12-09T18:26:11.948664Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -58,12 +54,12 @@
       ],
       "stale": false,
       "temp_f": [
-        37
+        38
       ],
       "wind": []
     },
     {
-      "as_of": "2026-12-09T18:19:07.437277Z",
+      "as_of": "2026-12-09T18:25:42.668490Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -76,7 +72,7 @@
       ]
     },
     {
-      "as_of": "2026-12-09T18:12:22.807702Z",
+      "as_of": "2026-12-09T18:20:47.287833Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -113,10 +109,8 @@
       "snow_elev_ft": [
         3379
       ],
-      "snow_in": [
-        1
-      ],
-      "stale": false,
+      "snow_in": [],
+      "stale": true,
       "temp_f": [],
       "wind": []
     },
@@ -139,18 +133,13 @@
   ],
   "snow_bands": [
     {
-      "band_ft": 3000,
-      "observed_at": "2026-12-09T17:31:13.350682Z",
-      "snow_in": 1.0
-    },
-    {
       "band_ft": 4000,
-      "observed_at": "2026-12-09T18:05:19.344137Z",
+      "observed_at": "2026-12-09T18:20:47.287833Z",
       "snow_in": 2.4
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-09T18:04:31.300421Z",
+      "observed_at": "2026-12-09T18:24:30.953249Z",
       "snow_in": 10.2
     }
   ],
