@@ -1,6 +1,6 @@
 {
-  "event_id": "89856465-d709-563e-af09-add55505da81",
-  "last_updated": "2026-12-08T23:52:00Z",
+  "event_id": "0c808d01-a703-5569-b086-b79d21d98ade",
+  "last_updated": "2026-12-09T00:04:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-08T23:44:44.835006Z",
+      "as_of": "2026-12-08T23:59:42.984361Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -41,7 +41,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-08T23:35:31.862385Z",
+      "as_of": "2026-12-08T23:56:21.825995Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -61,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-08T23:39:17.224242Z",
+      "as_of": "2026-12-08T23:59:17.019024Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -70,14 +70,18 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        33
+        32
       ]
     },
     {
-      "as_of": "2026-12-08T23:43:10.760472Z",
-      "dropped": [],
+      "as_of": "2026-12-09T00:01:10Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "71.3 F disagrees with another sensor here (spread 38.2 F, over 6.7 F) and is furthest from the other locations: 37.8 F off their median of 33.5 F, 12 locations adjusted to 3980 ft at 2.38 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -103,7 +107,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-08T23:31:25.852335Z",
+      "as_of": "2026-12-08T23:51:25.673014Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -147,12 +151,12 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-08T23:31:25.852335Z",
+      "observed_at": "2026-12-08T23:51:25.673014Z",
       "snow_in": 1.8
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-08T23:35:31.862385Z",
+      "observed_at": "2026-12-08T23:50:58.522428Z",
       "snow_in": 1.6
     },
     {
