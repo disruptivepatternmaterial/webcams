@@ -1,6 +1,6 @@
 {
-  "event_id": "654bf0ee-3ff7-5ebb-82dc-deaf810eeff5",
-  "last_updated": "2026-12-09T06:24:00Z",
+  "event_id": "f2460742-a418-57b5-b535-a87ebb09b24c",
+  "last_updated": "2026-12-09T06:34:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-09T06:12:12.448745Z",
+      "as_of": "2026-12-09T06:24:39.941692Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -39,7 +39,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-09T06:05:27.491107Z",
+      "as_of": "2026-12-09T06:26:18.381239Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -59,7 +59,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-09T06:19:13.691405Z",
+      "as_of": "2026-12-09T06:25:49.381202Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -72,13 +72,8 @@
       ]
     },
     {
-      "as_of": "2026-12-09T06:06:12.590855Z",
-      "dropped": [
-        {
-          "measurement": "wind_speed_mph",
-          "reason": "39.1 mph changed 30.6 mph per hour against its previous readings, over the MADIS wind speed limit of 20 kt (23.0 mph) per hour"
-        }
-      ],
+      "as_of": "2026-12-09T06:26:22.071914Z",
+      "dropped": [],
       "elev_ft": [
         3990
       ],
@@ -94,7 +89,12 @@
       "temp_f": [
         33
       ],
-      "wind": []
+      "wind": [
+        {
+          "dir_deg": 207,
+          "mph": 4
+        }
+      ]
     },
     {
       "aqi": [
@@ -149,12 +149,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-09T06:05:27.491107Z",
+      "observed_at": "2026-12-09T06:20:54.540517Z",
       "snow_in": 1.6
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-09T06:04:40.561553Z",
+      "observed_at": "2026-12-09T06:24:39.941692Z",
       "snow_in": 11.0
     }
   ],
