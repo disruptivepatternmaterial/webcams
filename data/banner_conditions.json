@@ -1,6 +1,6 @@
 {
-  "event_id": "2126bbd9-3f6c-5c79-9eff-7997ecc927a5",
-  "last_updated": "2026-12-10T17:54:00Z",
+  "event_id": "99873e04-ef7b-5e7b-8eb4-118d8803e713",
+  "last_updated": "2026-12-10T18:04:00Z",
   "sites": [
     {
       "aqi": [
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "as_of": "2026-12-10T17:23:19.583949Z",
+      "as_of": "2026-12-10T18:01:10Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -102,9 +102,7 @@
       ]
     },
     {
-      "aqi": [
-        0
-      ],
+      "aqi": [],
       "as_of": "2026-12-10T16:50:56.702042Z",
       "dropped": [],
       "elev_ft": [
@@ -116,16 +114,9 @@
         3379
       ],
       "snow_in": [],
-      "stale": false,
-      "temp_f": [
-        40
-      ],
-      "wind": [
-        {
-          "dir_deg": 169,
-          "mph": 16
-        }
-      ]
+      "stale": true,
+      "temp_f": [],
+      "wind": []
     },
     {
       "as_of": "2026-12-10T17:15:39.680256Z",
@@ -139,9 +130,7 @@
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
-      "temp_f": [
-        41
-      ]
+      "temp_f": []
     }
   ],
   "snow_bands": [
