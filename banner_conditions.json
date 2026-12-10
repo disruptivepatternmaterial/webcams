@@ -1,6 +1,6 @@
 {
-  "event_id": "99873e04-ef7b-5e7b-8eb4-118d8803e713",
-  "last_updated": "2026-12-10T18:04:00Z",
+  "event_id": "2fcea9c7-869d-58b0-a736-aac0ec0f44d0",
+  "last_updated": "2026-12-10T18:16:00Z",
   "sites": [
     {
       "aqi": [
@@ -24,7 +24,6 @@
       "dropped": [],
       "elev_ft": [
         4721,
-        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -70,10 +69,8 @@
       ],
       "id": "s_twin_approach",
       "label": "S Twin Approach",
-      "stale": false,
-      "temp_f": [
-        38
-      ]
+      "stale": true,
+      "temp_f": []
     },
     {
       "as_of": "2026-12-10T18:01:10Z",
