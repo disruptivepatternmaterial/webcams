@@ -1,6 +1,6 @@
 {
-  "event_id": "2fcea9c7-869d-58b0-a736-aac0ec0f44d0",
-  "last_updated": "2026-12-10T18:16:00Z",
+  "event_id": "29076629-6df8-55e9-b500-cfa9104285c3",
+  "last_updated": "2026-12-10T18:26:00Z",
   "sites": [
     {
       "aqi": [
@@ -23,7 +23,6 @@
       "as_of": "2026-12-10T17:29:12.934375Z",
       "dropped": [],
       "elev_ft": [
-        4721,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -31,12 +30,10 @@
       "snow_elev_ft": [
         4888
       ],
-      "snow_in": [
-        7
-      ],
+      "snow_in": [],
       "stale": false,
       "temp_f": [
-        35
+        34
       ],
       "wind": []
     },
@@ -76,8 +73,7 @@
       "as_of": "2026-12-10T18:01:10Z",
       "dropped": [],
       "elev_ft": [
-        3980,
-        3990
+        3980
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
@@ -89,14 +85,9 @@
       ],
       "stale": false,
       "temp_f": [
-        38
+        37
       ],
-      "wind": [
-        {
-          "dir_deg": 173,
-          "mph": 13
-        }
-      ]
+      "wind": []
     },
     {
       "aqi": [],
@@ -135,11 +126,6 @@
       "band_ft": 4000,
       "observed_at": "2026-12-10T17:20:32.952145Z",
       "snow_in": 2.0
-    },
-    {
-      "band_ft": 5000,
-      "observed_at": "2026-12-10T17:24:13.531754Z",
-      "snow_in": 7.5
     }
   ],
   "snow_sensors": [
