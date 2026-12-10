@@ -362,6 +362,7 @@
   "gardepro-forest-lands-cross-over": {
     "images": [
       "gardepro-forest-lands-cross-over_latest.jpg",
+      "gardepro-forest-lands-cross-over_20261210_113000.jpg",
       "gardepro-forest-lands-cross-over_20261210_110000.jpg",
       "gardepro-forest-lands-cross-over_20261210_103000.jpg",
       "gardepro-forest-lands-cross-over_20261210_100000.jpg",
@@ -373,16 +374,22 @@
       "gardepro-forest-lands-cross-over_20261210_070000.jpg",
       "gardepro-forest-lands-cross-over_20261209_200000.jpg",
       "gardepro-forest-lands-cross-over_20261209_193000.jpg",
-      "gardepro-forest-lands-cross-over_20261209_190000.jpg",
-      "gardepro-forest-lands-cross-over_20261209_183000.jpg"
+      "gardepro-forest-lands-cross-over_20261209_190000.jpg"
     ],
     "metadata": {
       "gardepro-forest-lands-cross-over_latest.jpg": {
-        "content_sha256": "773b19e04ad1cf9f7d5f153f5b7080f4d4cfca0edf0df910740be59c882571d5",
-        "run_id": "01a26105-f9ff-7897-9a3b-89144a81eea2",
-        "source_path": "gardepro-forest-lands-cross-over/2026-12-10/20261210_110001_trailcam.jpg",
-        "temperature_c": 2.0,
-        "timestamp": "2026-12-10T19:00:01Z"
+        "content_sha256": "9345f6b4adcd7cc0cf21cde375b3cbd69c5eeb982a725267ab730227b7f85f45",
+        "run_id": "01a26121-b8d0-75e9-8528-9afde82ee2b4",
+        "source_path": "gardepro-forest-lands-cross-over/2026-12-10/20261210_113001_trailcam.jpg",
+        "temperature_c": 0.0,
+        "timestamp": "2026-12-10T19:30:01Z"
+      },
+      "gardepro-forest-lands-cross-over_20261210_113000.jpg": {
+        "content_sha256": "9345f6b4adcd7cc0cf21cde375b3cbd69c5eeb982a725267ab730227b7f85f45",
+        "run_id": "01a26121-b8d0-75e9-8528-9afde82ee2b4",
+        "source_path": "gardepro-forest-lands-cross-over/2026-12-10/20261210_113001_trailcam.jpg",
+        "temperature_c": 0.0,
+        "timestamp": "2026-12-10T19:30:01Z"
       },
       "gardepro-forest-lands-cross-over_20261210_110000.jpg": {
         "content_sha256": "773b19e04ad1cf9f7d5f153f5b7080f4d4cfca0edf0df910740be59c882571d5",
@@ -467,17 +474,10 @@
         "source_path": "gardepro-forest-lands-cross-over/2026-12-09/20261209_190001_trailcam.jpg",
         "temperature_c": 3.0,
         "timestamp": "2026-12-10T03:00:01Z"
-      },
-      "gardepro-forest-lands-cross-over_20261209_183000.jpg": {
-        "content_sha256": "36e4a87abdc54792bb7785f37f7d9bac0350fadfe58adadd5817248c7256faf2",
-        "run_id": "01a25d7b-e37c-7032-91e0-947dcd2bbef8",
-        "source_path": "gardepro-forest-lands-cross-over/2026-12-09/20261209_183003_trailcam.jpg",
-        "temperature_c": 3.0,
-        "timestamp": "2026-12-10T02:30:03Z"
       }
     },
     "status": "Working",
-    "newest_capture": "2026-12-10T19:00:00Z"
+    "newest_capture": "2026-12-10T19:30:00Z"
   },
   "woods-cam-003": {
     "images": [
