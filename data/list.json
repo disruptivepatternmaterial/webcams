@@ -2,6 +2,7 @@
   "reconyx-bowman-mtn": {
     "images": [
       "reconyx-bowman-mtn_latest.jpg",
+      "reconyx-bowman-mtn_20261210_090000.jpg",
       "reconyx-bowman-mtn_20261210_083000.jpg",
       "reconyx-bowman-mtn_20261210_080000.jpg",
       "reconyx-bowman-mtn_20261210_073000.jpg",
@@ -13,16 +14,22 @@
       "reconyx-bowman-mtn_20261209_180000.jpg",
       "reconyx-bowman-mtn_20261209_173000.jpg",
       "reconyx-bowman-mtn_20261209_170000.jpg",
-      "reconyx-bowman-mtn_20261209_163000.jpg",
-      "reconyx-bowman-mtn_20261209_160000.jpg"
+      "reconyx-bowman-mtn_20261209_163000.jpg"
     ],
     "metadata": {
       "reconyx-bowman-mtn_latest.jpg": {
-        "content_sha256": "03ae29309bd584b835f3bfa36dad2a3e05031a8572c747217ea34e22f79133ed",
-        "run_id": "01a26087-507a-723a-809b-c2f239099e3d",
-        "source_path": "reconyx-bowman-mtn/2026-12-10/20261210_083000_trailcam.jpg",
+        "content_sha256": "1c3c62e6ce71e2e15579b563fca46498bf3991b2aa0aa631b510ef17d3665cda",
+        "run_id": "01a260a2-dbc0-70e0-91da-cfdc4480fd65",
+        "source_path": "reconyx-bowman-mtn/2026-12-10/20261210_090000_trailcam.jpg",
         "temperature_c": null,
-        "timestamp": "2026-12-10T16:30:00Z"
+        "timestamp": "2026-12-10T17:00:00Z"
+      },
+      "reconyx-bowman-mtn_20261210_090000.jpg": {
+        "content_sha256": "1c3c62e6ce71e2e15579b563fca46498bf3991b2aa0aa631b510ef17d3665cda",
+        "run_id": "01a260a2-dbc0-70e0-91da-cfdc4480fd65",
+        "source_path": "reconyx-bowman-mtn/2026-12-10/20261210_090000_trailcam.jpg",
+        "temperature_c": null,
+        "timestamp": "2026-12-10T17:00:00Z"
       },
       "reconyx-bowman-mtn_20261210_083000.jpg": {
         "content_sha256": "03ae29309bd584b835f3bfa36dad2a3e05031a8572c747217ea34e22f79133ed",
@@ -107,17 +114,10 @@
         "source_path": "reconyx-bowman-mtn/2026-12-09/20261209_163000_trailcam.jpg",
         "temperature_c": null,
         "timestamp": "2026-12-10T00:30:00Z"
-      },
-      "reconyx-bowman-mtn_20261209_160000.jpg": {
-        "content_sha256": "2d37e2603b9f4f2eaa863dc7129caf77de982f60637fb7975bc57d225de515f7",
-        "run_id": "01a25cfc-4da5-70ec-b935-d7c32ac35a70",
-        "source_path": "reconyx-bowman-mtn/2026-12-09/20261209_160000_trailcam.jpg",
-        "temperature_c": null,
-        "timestamp": "2026-12-10T00:00:00Z"
       }
     },
     "status": "Working",
-    "newest_capture": "2026-12-10T16:30:00Z"
+    "newest_capture": "2026-12-10T17:00:00Z"
   },
   "gardepro-north-twin-camp": {
     "images": [
