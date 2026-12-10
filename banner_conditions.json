@@ -1,12 +1,12 @@
 {
-  "event_id": "3ed73067-b639-558a-ab56-b3f8ebf8039a",
-  "last_updated": "2026-12-10T19:22:00Z",
+  "event_id": "3c362432-4a85-516b-9a15-266cff060eb8",
+  "last_updated": "2026-12-10T19:32:00Z",
   "sites": [
     {
       "aqi": [
-        0
+        "fog"
       ],
-      "as_of": "2026-12-10T16:01:51.075969Z",
+      "as_of": "2026-12-10T19:04:57.126917Z",
       "dropped": [],
       "elev_ft": [
         3281
@@ -14,14 +14,15 @@
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
       "stale": false,
-      "temp_f": []
+      "temp_f": [
+        37
+      ]
     },
     {
       "aqi": [],
-      "as_of": "2026-12-10T17:29:12.934375Z",
+      "as_of": "2026-12-10T19:29:11.495926Z",
       "dropped": [],
       "elev_ft": [
-        4642,
         4721,
         4764,
         4888
@@ -31,14 +32,18 @@
       "snow_elev_ft": [
         4888
       ],
-      "snow_in": [],
-      "stale": true,
-      "temp_f": [],
+      "snow_in": [
+        7
+      ],
+      "stale": false,
+      "temp_f": [
+        32
+      ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-10T17:25:53.881312Z",
+      "as_of": "2026-12-10T19:25:52.813195Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -48,34 +53,9 @@
       "snow_elev_ft": [
         4163
       ],
-      "snow_in": [],
-      "stale": true,
-      "temp_f": [],
-      "wind": []
-    },
-    {
-      "as_of": "2026-12-10T17:25:29.567515Z",
-      "dropped": [],
-      "elev_ft": [
-        3750
+      "snow_in": [
+        4
       ],
-      "id": "s_twin_approach",
-      "label": "S Twin Approach",
-      "stale": true,
-      "temp_f": []
-    },
-    {
-      "as_of": "2026-12-10T19:01:10Z",
-      "dropped": [],
-      "elev_ft": [
-        3980
-      ],
-      "id": "forest_lands_high_point",
-      "label": "High Point",
-      "snow_elev_ft": [
-        4003
-      ],
-      "snow_in": [],
       "stale": false,
       "temp_f": [
         33
@@ -83,8 +63,49 @@
       "wind": []
     },
     {
-      "aqi": [],
-      "as_of": "2026-12-10T16:50:56.702042Z",
+      "as_of": "2026-12-10T19:25:28.203617Z",
+      "dropped": [],
+      "elev_ft": [
+        3750
+      ],
+      "id": "s_twin_approach",
+      "label": "S Twin Approach",
+      "stale": false,
+      "temp_f": [
+        32
+      ]
+    },
+    {
+      "as_of": "2026-12-10T19:24:16.651775Z",
+      "dropped": [],
+      "elev_ft": [
+        3980,
+        3990
+      ],
+      "id": "forest_lands_high_point",
+      "label": "High Point",
+      "snow_elev_ft": [
+        4003
+      ],
+      "snow_in": [
+        0
+      ],
+      "stale": false,
+      "temp_f": [
+        33
+      ],
+      "wind": [
+        {
+          "dir_deg": 1,
+          "mph": 0
+        }
+      ]
+    },
+    {
+      "aqi": [
+        0
+      ],
+      "as_of": "2026-12-10T19:10:55.407381Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -94,13 +115,22 @@
       "snow_elev_ft": [
         3379
       ],
-      "snow_in": [],
-      "stale": true,
-      "temp_f": [],
-      "wind": []
+      "snow_in": [
+        3
+      ],
+      "stale": false,
+      "temp_f": [
+        36
+      ],
+      "wind": [
+        {
+          "dir_deg": 113,
+          "mph": 4
+        }
+      ]
     },
     {
-      "as_of": "2026-12-10T17:15:39.680256Z",
+      "as_of": "2026-12-10T19:15:39.022380Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -111,10 +141,28 @@
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
-      "temp_f": []
+      "temp_f": [
+        37
+      ]
     }
   ],
-  "snow_bands": [],
+  "snow_bands": [
+    {
+      "band_ft": 3000,
+      "observed_at": "2026-12-10T19:10:55.407381Z",
+      "snow_in": 2.6
+    },
+    {
+      "band_ft": 4000,
+      "observed_at": "2026-12-10T19:20:31.743382Z",
+      "snow_in": 2.0
+    },
+    {
+      "band_ft": 5000,
+      "observed_at": "2026-12-10T19:24:11.983071Z",
+      "snow_in": 7.5
+    }
+  ],
   "snow_sensors": [
     {
       "elev_ft": 4888,
