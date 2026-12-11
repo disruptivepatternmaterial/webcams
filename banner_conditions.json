@@ -1,6 +1,6 @@
 {
-  "event_id": "10b66698-c119-5ec6-a309-ce094dbba7fc",
-  "last_updated": "2026-12-11T18:06:00Z",
+  "event_id": "05bf6795-1c29-55f1-9d06-4ef6003201e4",
+  "last_updated": "2026-12-11T18:16:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-11T17:58:55.748662Z",
+      "as_of": "2026-12-11T18:03:55.491501Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -39,7 +39,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-11T17:55:40.292379Z",
+      "as_of": "2026-12-11T18:04:46.677040Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -76,7 +76,7 @@
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "19.2 F disagrees with another sensor here (spread 9.6 F, over 6.7 F) and is furthest from the other locations: 7.9 F off their median of 27.1 F, 10 locations adjusted to 3980 ft at 2.20 F per 1000 ft"
+          "reason": "19.2 F disagrees with another sensor here (spread 9.6 F, over 6.7 F) and is furthest from the other locations: 7.8 F off their median of 27.0 F, 9 locations adjusted to 3980 ft at 2.20 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -121,7 +121,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-11T17:31:27.794024Z",
+      "as_of": "2026-12-11T18:06:11.217944Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -132,9 +132,7 @@
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
-      "temp_f": [
-        30
-      ]
+      "temp_f": []
     }
   ],
   "snow_bands": [
@@ -145,12 +143,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-11T17:50:18.446829Z",
+      "observed_at": "2026-12-11T18:04:46.677040Z",
       "snow_in": 5.8
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-11T17:43:55.808952Z",
+      "observed_at": "2026-12-11T18:03:55.491501Z",
       "snow_in": 9.1
     }
   ],
