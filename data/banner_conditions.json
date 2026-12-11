@@ -1,22 +1,24 @@
 {
-  "event_id": "94611a5a-d20d-5a1d-9002-c5ff6c8a2a9a",
-  "last_updated": "2026-12-11T18:28:00Z",
+  "event_id": "97b01684-6649-57d0-9d46-548325da1e9c",
+  "last_updated": "2026-12-11T18:38:00Z",
   "sites": [
     {
       "aqi": [],
-      "as_of": "2026-12-11T14:28:05.408093Z",
+      "as_of": "2026-12-11T18:29:16.854042Z",
       "dropped": [],
       "elev_ft": [
         3281
       ],
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        30
+      ]
     },
     {
       "aqi": [],
-      "as_of": "2026-12-11T18:11:32.009295Z",
+      "as_of": "2026-12-11T18:28:55.466184Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -33,13 +35,13 @@
       ],
       "stale": false,
       "temp_f": [
-        23
+        24
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-11T18:04:46.677040Z",
+      "as_of": "2026-12-11T18:25:40.080930Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -59,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-11T18:18:42.422875Z",
+      "as_of": "2026-12-11T18:25:15.996146Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -72,11 +74,11 @@
       ]
     },
     {
-      "as_of": "2026-12-11T18:15:23.006555Z",
+      "as_of": "2026-12-11T18:20:18.144901Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "19.2 F disagrees with another sensor here (spread 8.9 F, over 6.7 F) and is furthest from the other locations: 7.3 F off their median of 26.5 F, 9 locations adjusted to 3980 ft at 2.20 F per 1000 ft"
+          "reason": "19.2 F disagrees with another sensor here (spread 8.9 F, over 6.7 F) and is furthest from the other locations: 7.9 F off their median of 27.1 F, 10 locations adjusted to 3980 ft at 2.20 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -143,13 +145,13 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-11T18:04:46.677040Z",
+      "observed_at": "2026-12-11T18:20:18.144901Z",
       "snow_in": 5.9
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-11T18:03:55.491501Z",
-      "snow_in": 9.3
+      "observed_at": "2026-12-11T18:23:55.287488Z",
+      "snow_in": 9.4
     }
   ],
   "snow_sensors": [
