@@ -1,18 +1,20 @@
 {
-  "event_id": "90d45c80-1c64-5dee-9bc5-75df3a117e1a",
-  "last_updated": "2026-12-12T18:36:00Z",
+  "event_id": "bc3c5a37-8c2d-5537-85d5-2f08f2d7f67b",
+  "last_updated": "2026-12-12T18:46:00Z",
   "sites": [
     {
       "aqi": [],
-      "as_of": "2026-12-12T14:36:08.719599Z",
+      "as_of": "2026-12-12T18:37:09.909507Z",
       "dropped": [],
       "elev_ft": [
         3346
       ],
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        29
+      ]
     },
     {
       "aqi": [],
@@ -39,7 +41,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-12T18:25:27.009558Z",
+      "as_of": "2026-12-12T18:34:30.725809Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -59,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-12T18:25:02.892334Z",
+      "as_of": "2026-12-12T18:38:30.064545Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -68,7 +70,7 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        25
+        26
       ]
     },
     {
@@ -101,7 +103,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-12T18:00:41.630315Z",
+      "as_of": "2026-12-12T18:30:23.104337Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -126,7 +128,7 @@
       ]
     },
     {
-      "as_of": "2026-12-12T18:15:16.088156Z",
+      "as_of": "2026-12-12T18:31:14.998802Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -138,19 +140,19 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        29
+        30
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-12T17:50:23.426027Z",
+      "observed_at": "2026-12-12T18:30:23.104337Z",
       "snow_in": 5.3
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-12T18:20:04.200993Z",
+      "observed_at": "2026-12-12T18:34:30.725809Z",
       "snow_in": 8.3
     },
     {
