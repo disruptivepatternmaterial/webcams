@@ -1,6 +1,6 @@
 {
-  "event_id": "311d980d-d6f2-565f-8e86-231d92e020fc",
-  "last_updated": "2026-12-12T17:40:00Z",
+  "event_id": "5e49edcd-4615-50f7-849b-cfc9d4f50f5c",
+  "last_updated": "2026-12-12T17:50:00Z",
   "sites": [
     {
       "aqi": [],
@@ -11,10 +11,8 @@
       ],
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
-      "stale": false,
-      "temp_f": [
-        27
-      ]
+      "stale": true,
+      "temp_f": []
     },
     {
       "aqi": [],
@@ -39,7 +37,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-12T17:25:27.556195Z",
+      "as_of": "2026-12-12T17:34:31.610160Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -59,7 +57,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-12T17:25:03.432763Z",
+      "as_of": "2026-12-12T17:38:30.865064Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -68,7 +66,7 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        24
+        25
       ]
     },
     {
@@ -99,7 +97,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-12T17:10:23.825624Z",
+      "as_of": "2026-12-12T17:30:23.907180Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -117,7 +115,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-12T17:15:16.673667Z",
+      "as_of": "2026-12-12T17:31:15.516715Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -129,19 +127,19 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        28
+        29
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-12T17:10:23.825624Z",
+      "observed_at": "2026-12-12T17:30:23.907180Z",
       "snow_in": 5.3
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-12T17:20:04.791883Z",
+      "observed_at": "2026-12-12T17:34:31.610160Z",
       "snow_in": 8.3
     }
   ],
