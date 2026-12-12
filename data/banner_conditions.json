@@ -1,6 +1,6 @@
 {
-  "event_id": "8331f3ef-45b9-5d36-a8de-dd8b2d3f9f66",
-  "last_updated": "2026-12-12T20:46:00Z",
+  "event_id": "9a3adf49-1dc9-544a-be50-bb3111ea160c",
+  "last_updated": "2026-12-12T20:58:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-12T20:28:37.614731Z",
+      "as_of": "2026-12-12T20:43:36.357111Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -74,11 +74,15 @@
       ]
     },
     {
-      "as_of": "2026-12-12T20:27:46.127431Z",
-      "dropped": [],
+      "as_of": "2026-12-12T20:47:55.650421Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "34.7 F disagrees with another sensor here (spread 8.6 F, over 6.7 F) and is furthest from the other locations: 5.4 F off their median of 29.3 F, 10 locations adjusted to 3990 ft at 2.27 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
-        3990
+        3980
       ],
       "id": "forest_lands_high_point",
       "label": "High Point",
@@ -90,7 +94,7 @@
       ],
       "stale": false,
       "temp_f": [
-        29
+        26
       ],
       "wind": [
         {
@@ -100,9 +104,7 @@
       ]
     },
     {
-      "aqi": [
-        0
-      ],
+      "aqi": [],
       "as_of": "2026-12-12T20:30:21.723504Z",
       "dropped": [],
       "elev_ft": [
@@ -117,18 +119,11 @@
         5
       ],
       "stale": false,
-      "temp_f": [
-        28
-      ],
-      "wind": [
-        {
-          "dir_deg": 60,
-          "mph": 39
-        }
-      ]
+      "temp_f": [],
+      "wind": []
     },
     {
-      "as_of": "2026-12-12T20:31:13.902377Z",
+      "as_of": "2026-12-12T20:45:14.694025Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -157,7 +152,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-12T20:23:36.607456Z",
+      "observed_at": "2026-12-12T20:43:36.357111Z",
       "snow_in": 11.0
     }
   ],
