@@ -404,6 +404,14 @@
             letter-spacing: 0.02em;
             margin-right: 4px;
         }
+        /* A station tile is one Windy link: the name is the anchor and its ::after
+           stretches over the whole tile. */
+        .left-column .banner-stat.banner-site.banner-site-linked { position: relative; cursor: pointer; transition: background 0.15s ease; }
+        .left-column .banner-stat.banner-site.banner-site-linked:hover,
+        .left-column .banner-stat.banner-site.banner-site-linked:focus-within { background: rgba(255, 255, 255, 0.24); box-shadow: 0 0 0 1px rgba(147, 197, 253, 0.8); }
+        a.banner-site-name.banner-site-name-linked { color: #bfdbfe; text-decoration: underline; opacity: 1; }
+        a.banner-site-name.banner-site-name-linked::after { content: ""; position: absolute; inset: 0; }
+        .banner-site-ext { display: inline-block; margin-left: 3px; font-size: 1.25em; line-height: 1; font-weight: 700; }
         .banner-site-row.banner-site-fog { color: #ffd54f; font-weight: 700; }
         .banner-conditions-block .banner-time { display: block; margin-top: 8px; font-size: 0.85em; opacity: 0.9; }
         .support-bar {
@@ -2060,9 +2068,17 @@
                     name.href = "https://www.windy.com/station/pws-" + windyStation;
                     name.target = "_blank";
                     name.rel = "noopener noreferrer";
+                    card.classList.add("banner-site-linked");
                 }
-                name.className = "banner-site-name";
+                name.className = "banner-site-name" + (windyStation ? " banner-site-name-linked" : "");
                 name.textContent = site.label || site.id || "—";
+                if (windyStation) {
+                    const ext = document.createElement("span");
+                    ext.className = "banner-site-ext";
+                    ext.textContent = "↗";
+                    ext.setAttribute("aria-hidden", "true");
+                    name.appendChild(ext);
+                }
                 const elevations = bannerValues(site.elev_ft);
                 if (elevations.length) name.title = elevations.join(" / ") + " ft";
                 card.appendChild(name);
