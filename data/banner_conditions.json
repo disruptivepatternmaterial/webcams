@@ -1,6 +1,6 @@
 {
-  "event_id": "e18ebaf4-45dc-5a8d-a935-3fa8fff486e7",
-  "last_updated": "2026-12-14T04:08:00Z",
+  "event_id": "802a87d0-5f86-541c-afd2-e56e8c89e8bd",
+  "last_updated": "2026-12-14T04:20:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,11 +18,10 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-14T03:51:24.315600Z",
+      "as_of": "2026-12-14T04:03:24.268481Z",
       "dropped": [],
       "elev_ft": [
         4721,
-        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -35,13 +34,13 @@
       ],
       "stale": false,
       "temp_f": [
-        31
+        30
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-14T03:55:16.479939Z",
+      "as_of": "2026-12-14T04:04:17.481399Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -74,13 +73,13 @@
       ]
     },
     {
-      "as_of": "2026-12-14T03:49:53.082917Z",
+      "as_of": "2026-12-14T04:02:42.818473Z",
       "dropped": [],
       "elev_ft": [
         3990
       ],
       "id": "forest_lands_high_point",
-      "label": "High Point",
+      "label": "Bowman Ridge",
       "snow_elev_ft": [
         4003
       ],
@@ -89,18 +88,18 @@
       ],
       "stale": false,
       "temp_f": [
-        31
+        32
       ],
       "wind": [
         {
-          "dir_deg": 24,
-          "mph": 3
+          "dir_deg": 49,
+          "mph": 2
         }
       ]
     },
     {
       "aqi": [],
-      "as_of": "2026-12-14T03:30:00.240412Z",
+      "as_of": "2026-12-14T04:09:59.774034Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -118,7 +117,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-14T03:44:59.634308Z",
+      "as_of": "2026-12-14T04:05:40.932679Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -137,17 +136,17 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-14T03:30:00.240412Z",
+      "observed_at": "2026-12-14T04:09:59.774034Z",
       "snow_in": 7.7
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-14T03:49:53.082917Z",
+      "observed_at": "2026-12-14T04:04:17.481399Z",
       "snow_in": 11.0
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-14T03:43:24.516222Z",
+      "observed_at": "2026-12-14T04:03:24.268481Z",
       "snow_in": 10.2
     }
   ],
@@ -162,7 +161,7 @@
     },
     {
       "elev_ft": 4003,
-      "location": "High Point"
+      "location": "Bowman Ridge"
     },
     {
       "elev_ft": 3379,
