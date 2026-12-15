@@ -1,6 +1,6 @@
 {
-  "event_id": "6593152a-64db-53d1-93e5-e4568d2fcd8d",
-  "last_updated": "2026-12-15T21:24:00Z",
+  "event_id": "ce154c14-deac-5359-9b95-d725e6f19f9f",
+  "last_updated": "2026-12-15T21:34:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T21:10:30.760028Z",
+      "as_of": "2026-12-15T21:22:53.448311Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -41,7 +41,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T20:54:54.502281Z",
+      "as_of": "2026-12-15T21:24:54.251743Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -61,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-15T21:17:51.027113Z",
+      "as_of": "2026-12-15T21:24:21.053128Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -70,15 +70,15 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        29
+        30
       ]
     },
     {
-      "as_of": "2026-12-15T21:19:28.052417Z",
+      "as_of": "2026-12-15T21:22:37.864988Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "39.7 F disagrees with another sensor here (spread 11.1 F, over 6.7 F) and is furthest from the other locations: 9.9 F off their median of 29.9 F, 10 locations adjusted to 3990 ft at 2.52 F per 1000 ft"
+          "reason": "39.7 F disagrees with another sensor here (spread 11.1 F, over 6.7 F) and is furthest from the other locations: 9.6 F off their median of 30.1 F, 11 locations adjusted to 3990 ft at 2.52 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -98,14 +98,14 @@
       ],
       "wind": [
         {
-          "dir_deg": 91,
-          "mph": 3
+          "dir_deg": 145,
+          "mph": 22
         }
       ]
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T21:09:31.135979Z",
+      "as_of": "2026-12-15T21:29:30.918505Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -142,7 +142,7 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-15T21:09:31.135979Z",
+      "observed_at": "2026-12-15T21:29:30.918505Z",
       "snow_in": 1.8
     },
     {
@@ -152,7 +152,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-15T21:02:53.706109Z",
+      "observed_at": "2026-12-15T21:22:53.448311Z",
       "snow_in": 9.8
     }
   ],
