@@ -1,6 +1,6 @@
 {
-  "event_id": "df8a9d59-87aa-59e2-97c9-cbedca0b00ad",
-  "last_updated": "2026-12-15T21:56:00Z",
+  "event_id": "09617dc4-a923-598d-b745-a4e63fb7591c",
+  "last_updated": "2026-12-15T22:08:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T21:42:53.237135Z",
+      "as_of": "2026-12-15T21:50:50.378617Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -35,13 +35,13 @@
       ],
       "stale": false,
       "temp_f": [
-        26
+        27
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T21:33:49.488445Z",
+      "as_of": "2026-12-15T21:54:59.263054Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -61,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-15T21:37:51.304081Z",
+      "as_of": "2026-12-15T21:57:50.728093Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -70,15 +70,15 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        29
+        32
       ]
     },
     {
-      "as_of": "2026-12-15T21:49:27.552323Z",
+      "as_of": "2026-12-15T22:01:10Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "42.1 F disagrees with another sensor here (spread 13.5 F, over 6.7 F) and is furthest from the other locations: 12.0 F off their median of 30.0 F, 11 locations adjusted to 3990 ft at 2.52 F per 1000 ft"
+          "reason": "42.1 F disagrees with another sensor here (spread 10.5 F, over 6.7 F) and is furthest from the other locations: 12.0 F off their median of 30.1 F, 11 locations adjusted to 3990 ft at 2.64 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -94,7 +94,7 @@
       ],
       "stale": false,
       "temp_f": [
-        29
+        32
       ],
       "wind": [
         {
