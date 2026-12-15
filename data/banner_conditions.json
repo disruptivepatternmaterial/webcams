@@ -1,6 +1,6 @@
 {
-  "event_id": "82ff71e3-bd39-5354-a9ef-7932f41c08b3",
-  "last_updated": "2026-12-15T19:46:00Z",
+  "event_id": "ee188060-09e6-5f59-8f40-cc7957675429",
+  "last_updated": "2026-12-15T19:58:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T19:39:55.014471Z",
+      "as_of": "2026-12-15T19:42:54.712662Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -74,13 +74,8 @@
       ]
     },
     {
-      "as_of": "2026-12-15T19:21:46.626120Z",
-      "dropped": [
-        {
-          "measurement": "wind_speed_mph",
-          "reason": "45.9 mph changed 27.5 mph per hour against its previous readings, over the MADIS wind speed limit of 20 kt (23.0 mph) per hour"
-        }
-      ],
+      "as_of": "2026-12-15T19:49:28.832151Z",
+      "dropped": [],
       "elev_ft": [
         3980,
         3990
@@ -97,13 +92,18 @@
       "temp_f": [
         29
       ],
-      "wind": []
+      "wind": [
+        {
+          "dir_deg": 150,
+          "mph": 20
+        }
+      ]
     },
     {
       "aqi": [
         0
       ],
-      "as_of": "2026-12-15T19:29:32.241852Z",
+      "as_of": "2026-12-15T19:49:32.011862Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -128,7 +128,7 @@
       ]
     },
     {
-      "as_of": "2026-12-15T19:30:41.940987Z",
+      "as_of": "2026-12-15T19:44:40.371507Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -147,18 +147,18 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-15T19:29:32.241852Z",
+      "observed_at": "2026-12-15T19:49:32.011862Z",
       "snow_in": 1.8
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-15T19:33:50.541392Z",
+      "observed_at": "2026-12-15T19:49:28.832151Z",
       "snow_in": 9.1
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-15T19:22:54.919717Z",
-      "snow_in": 9.1
+      "observed_at": "2026-12-15T19:42:54.712662Z",
+      "snow_in": 9.3
     }
   ],
   "snow_sensors": [
