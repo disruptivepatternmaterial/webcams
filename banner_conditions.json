@@ -1,6 +1,6 @@
 {
-  "event_id": "b98a3428-f145-522f-9bfa-7fb77acf648a",
-  "last_updated": "2026-12-15T06:40:00Z",
+  "event_id": "05e5fa3f-2233-5c14-83f4-b1c0da825ae9",
+  "last_updated": "2026-12-15T06:50:00Z",
   "sites": [
     {
       "aqi": [],
@@ -22,7 +22,6 @@
       "dropped": [],
       "elev_ft": [
         4721,
-        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -31,7 +30,7 @@
         4888
       ],
       "snow_in": [
-        9
+        8
       ],
       "stale": false,
       "temp_f": [
@@ -41,7 +40,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T06:25:02.108607Z",
+      "as_of": "2026-12-15T06:33:59.279614Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -61,7 +60,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-15T06:24:29.368049Z",
+      "as_of": "2026-12-15T06:37:58.617808Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -70,11 +69,11 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        35
+        32
       ]
     },
     {
-      "as_of": "2026-12-15T06:19:36.859314Z",
+      "as_of": "2026-12-15T06:35:44.440512Z",
       "dropped": [],
       "elev_ft": [
         3990
@@ -89,11 +88,11 @@
       ],
       "stale": false,
       "temp_f": [
-        36
+        32
       ],
       "wind": [
         {
-          "dir_deg": 128,
+          "dir_deg": 271,
           "mph": 3
         }
       ]
@@ -127,7 +126,7 @@
       ]
     },
     {
-      "as_of": "2026-12-15T06:14:46.556764Z",
+      "as_of": "2026-12-15T06:30:49.550950Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -139,7 +138,7 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        37
+        34
       ]
     }
   ],
@@ -151,13 +150,13 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-15T06:19:36.859314Z",
-      "snow_in": 7.7
+      "observed_at": "2026-12-15T06:33:59.279614Z",
+      "snow_in": 7.9
     },
     {
       "band_ft": 5000,
       "observed_at": "2026-12-15T06:23:04.464624Z",
-      "snow_in": 8.7
+      "snow_in": 8.5
     }
   ],
   "snow_sensors": [
