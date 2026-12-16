@@ -1,6 +1,6 @@
 {
-  "event_id": "db4a01c4-53be-5c7f-bcc9-7c22b488a4ad",
-  "last_updated": "2026-12-16T16:28:00Z",
+  "event_id": "5b3b99ea-d529-5c5a-91b4-40e723651993",
+  "last_updated": "2026-12-16T16:38:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,15 +18,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-16T16:10:16.216546Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "37.2 F disagrees with another sensor here (spread 7.2 F, over 6.7 F) and is furthest from the other locations: 3.5 F off their median of 33.7 F, 11 locations adjusted to 4764 ft at 1.61 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-16T16:29:12.675955Z",
+      "dropped": [],
       "elev_ft": [
         4721,
+        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -39,13 +35,13 @@
       ],
       "stale": false,
       "temp_f": [
-        33
+        35
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-16T16:03:37.091473Z",
+      "as_of": "2026-12-16T16:24:39.720256Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -65,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-16T16:18:41.267921Z",
+      "as_of": "2026-12-16T16:24:10.632316Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -74,7 +70,7 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        45
+        44
       ]
     },
     {
@@ -161,7 +157,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-16T16:02:39.798120Z",
+      "observed_at": "2026-12-16T16:22:39.756909Z",
       "snow_in": 9.4
     }
   ],
