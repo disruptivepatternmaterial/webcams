@@ -1,6 +1,6 @@
 {
-  "event_id": "c3fd9ad0-3469-5ef7-863c-d84360a2bb1e",
-  "last_updated": "2026-12-15T23:54:00Z",
+  "event_id": "dace5098-5e8c-5225-9577-7abb2335ba83",
+  "last_updated": "2026-12-16T00:04:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T23:42:51.695798Z",
+      "as_of": "2026-12-15T23:50:48.716536Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -35,13 +35,13 @@
       ],
       "stale": false,
       "temp_f": [
-        25
+        24
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-15T23:33:47.858142Z",
+      "as_of": "2026-12-15T23:54:52.922667Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -56,12 +56,12 @@
       ],
       "stale": false,
       "temp_f": [
-        29
+        28
       ],
       "wind": []
     },
     {
-      "as_of": "2026-12-15T23:37:49.829995Z",
+      "as_of": "2026-12-15T23:57:49.663893Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -70,18 +70,14 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        29
+        28
       ]
     },
     {
-      "as_of": "2026-12-15T23:49:26.248707Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "39.9 F disagrees with another sensor here (spread 10.0 F, over 6.7 F) and is furthest from the other locations: 11.3 F off their median of 28.6 F, 12 locations adjusted to 3980 ft at 2.77 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-16T00:01:10Z",
+      "dropped": [],
       "elev_ft": [
+        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -94,7 +90,7 @@
       ],
       "stale": false,
       "temp_f": [
-        30
+        28
       ],
       "wind": [
         {
