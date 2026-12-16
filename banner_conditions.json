@@ -1,6 +1,6 @@
 {
-  "event_id": "915c7395-bf76-5a52-948d-a5ac974f0b6f",
-  "last_updated": "2026-12-16T17:12:00Z",
+  "event_id": "8da64177-902c-5845-ace8-1938ebe4fec6",
+  "last_updated": "2026-12-16T17:22:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,15 +18,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-16T17:02:39.025403Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "38.7 F disagrees with another sensor here (spread 7.2 F, over 6.7 F) and is furthest from the other locations: 5.5 F off their median of 33.2 F, 11 locations adjusted to 4764 ft at 2.86 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-16T17:10:15.588701Z",
+      "dropped": [],
       "elev_ft": [
         4721,
+        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -39,7 +35,7 @@
       ],
       "stale": false,
       "temp_f": [
-        34
+        35
       ],
       "wind": []
     },
@@ -65,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-16T16:58:40.895963Z",
+      "as_of": "2026-12-16T17:18:40.703188Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -74,11 +70,11 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        42
+        41
       ]
     },
     {
-      "as_of": "2026-12-16T17:01:10Z",
+      "as_of": "2026-12-16T17:19:15.934038Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -94,12 +90,12 @@
       ],
       "stale": false,
       "temp_f": [
-        36
+        35
       ],
       "wind": [
         {
-          "dir_deg": 315,
-          "mph": 9
+          "dir_deg": 309,
+          "mph": 7
         }
       ]
     },
@@ -132,7 +128,7 @@
       ]
     },
     {
-      "as_of": "2026-12-16T17:05:01.959403Z",
+      "as_of": "2026-12-16T17:14:29.512227Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -156,7 +152,7 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-16T17:03:36.371213Z",
+      "observed_at": "2026-12-16T17:19:15.934038Z",
       "snow_in": 10.4
     },
     {
