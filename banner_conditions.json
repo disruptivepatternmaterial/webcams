@@ -1,6 +1,6 @@
 {
-  "event_id": "37ec1993-56f3-5809-a556-fb1a00c9525a",
-  "last_updated": "2026-12-16T15:24:00Z",
+  "event_id": "a34b1dfd-def2-5669-80ac-98ad5f9cf7a4",
+  "last_updated": "2026-12-16T15:34:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,16 +18,12 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-16T15:10:16.601339Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "28.4 F disagrees with another sensor here (spread 7.4 F, over 6.7 F) and is furthest from the other locations: 3.9 F off their median of 32.3 F, 11 locations adjusted to 4888 ft at 1.13 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-16T15:22:40.339299Z",
+      "dropped": [],
       "elev_ft": [
         4721,
-        4764
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -39,13 +35,13 @@
       ],
       "stale": false,
       "temp_f": [
-        35
+        34
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-16T15:03:37.731983Z",
+      "as_of": "2026-12-16T15:25:39.855806Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -60,12 +56,12 @@
       ],
       "stale": false,
       "temp_f": [
-        32
+        33
       ],
       "wind": []
     },
     {
-      "as_of": "2026-12-16T15:18:42.042506Z",
+      "as_of": "2026-12-16T15:24:11.208136Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -107,7 +103,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-16T15:09:18.898319Z",
+      "as_of": "2026-12-16T15:29:18.654740Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -151,7 +147,7 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-16T15:09:18.898319Z",
+      "observed_at": "2026-12-16T15:29:18.654740Z",
       "snow_in": 1.4
     },
     {
@@ -161,8 +157,8 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-16T15:02:40.536695Z",
-      "snow_in": 9.8
+      "observed_at": "2026-12-16T15:22:40.339299Z",
+      "snow_in": 9.6
     }
   ],
   "snow_sensors": [
