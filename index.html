@@ -1077,6 +1077,10 @@
             background: #f59e0b;
             box-shadow: 0 0 6px #f59e0b;
         }
+        .status-dot.down {
+            background: #ef4444;
+            box-shadow: 0 0 6px #ef4444;
+        }
         .camera-info-cue {
             padding: 2px 6px;
             border-radius: 5px;
@@ -1153,6 +1157,11 @@
             background: rgba(245, 158, 11, 0.3);
             border-color: rgba(245, 158, 11, 0.7);
             color: #fef3c7;
+        }
+        .camera-status-pill.down {
+            background: rgba(239, 68, 68, 0.3);
+            border-color: rgba(239, 68, 68, 0.7);
+            color: #fee2e2;
         }
         .camera-windy-btn {
             color: #93c5fd;
@@ -2261,6 +2270,19 @@
                 || s.indexOf("no picture") !== -1 || s.indexOf("missing") !== -1 || s.indexOf("failed") !== -1;
         }
 
+        // A camera whose newest image is old is DELAYED from 26 h and DOWN beyond 73 h, whatever
+        // list.json says; with no newest time the status from list.json stands.
+        const CAMERA_DELAYED_AFTER_HOURS = 26;
+        const CAMERA_DOWN_AFTER_HOURS = 73;
+        function cameraStaleState(newestIso) {
+            const newest = newestIso ? Date.parse(newestIso) : NaN;
+            if (!Number.isFinite(newest)) return null;
+            const ageHours = (Date.now() - newest) / 3600000;
+            if (ageHours > CAMERA_DOWN_AFTER_HOURS) return "down";
+            if (ageHours >= CAMERA_DELAYED_AFTER_HOURS) return "delayed";
+            return null;
+        }
+
         // Short Pacific time for a card: "Nov 9, 6:30 AM".
         function formatCardTime(isoString) {
             if (!isoString) return "";
@@ -2316,6 +2338,7 @@
                     const newestMeta = actualImages.length > 0 ? getMetadata(data.metadata, actualImages[0]) : null;
                     const newestIso = data.newest_capture || (newestMeta && newestMeta.timestamp) || null;
                     if (newestIso && (!newestCaptureIso || newestIso > newestCaptureIso)) newestCaptureIso = newestIso;
+                    const staleState = cameraStaleState(newestIso);
                     const newestLabel = formatCardTime(newestIso);
                     const pillLabel = (elevLabel ? (displayTitle + " · " + elevLabel) : displayTitle) + (newestLabel ? " · " + newestLabel : "");
                     const allImagesForModal = actualImages.map(function(fn) {
@@ -2361,7 +2384,7 @@
                     const topPill = document.createElement("div");
                     topPill.className = "camera-top-pill";
                     topPill.innerHTML =
-                        '<span class="camera-name-tag"><i class="status-dot' + (isWarn ? " warn" : "") + '"></i>' + pillLabel + "</span>" +
+                        '<span class="camera-name-tag"><i class="status-dot' + (staleState === "down" ? " down" : (isWarn || staleState ? " warn" : "")) + '"></i>' + pillLabel + "</span>" +
                         '<span class="camera-info-cue">ⓘ</span>';
                     viewport.appendChild(topPill);
 
@@ -2395,8 +2418,8 @@
                     const metaBar = document.createElement("div");
                     metaBar.className = "camera-hover-meta";
                     const statusSpan = document.createElement("span");
-                    statusSpan.className = "camera-status-pill" + (isWarn ? " warn" : "");
-                    statusSpan.textContent = statusText;
+                    statusSpan.className = "camera-status-pill" + (staleState === "down" ? " down" : (isWarn || staleState ? " warn" : ""));
+                    statusSpan.textContent = staleState === "down" ? "Down" : (staleState === "delayed" ? "Delayed" : statusText);
                     metaBar.appendChild(statusSpan);
 
                     if (cameraMeta.windyUrl) {
