@@ -1,0 +1,57 @@
+name: issue-link
+
+# Runs the default-branch copy of this file on pull_request_target and never checks
+# out PR code, so a PR cannot edit its own check. Tracking: bowmanmtn-platform#400.
+on:
+  pull_request_target:
+    types: [opened, edited, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+
+concurrency:
+  group: issue-link-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  issue-link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Require a linked issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+
+          if jq -e '.pull_request.labels | map(.name) | index("no-issue")' "$GITHUB_EVENT_PATH" >/dev/null; then
+            echo "Exempt: PR carries the no-issue label."
+            exit 0
+          fi
+
+          text="$(jq -r '.pull_request.title, .pull_request.body // ""' "$GITHUB_EVENT_PATH")"
+          text="$text"$'\n'"$(gh api --paginate "repos/$REPO/pulls/$PR_NUMBER/commits" --jq '.[].commit.message')"
+
+          repo_re="$(printf '%s' "$REPO" | sed 's/[][\.*^$/]/\\&/g')"
+          refs="$(printf '%s\n' "$text" \
+            | grep -oiP "\b(fix(es|ed)?|close[sd]?|resolve[sd]?|refs?)\s*:?\s+(${repo_re})?#\K[0-9]+" \
+            | sort -un || true)"
+
+          for n in $refs; do
+            [ "$n" = "$PR_NUMBER" ] && continue
+            if ! kind="$(gh api "repos/$REPO/issues/$n" --jq 'if .pull_request then "pr" else "issue" end' 2>/dev/null)"; then
+              kind=missing
+            fi
+            if [ "$kind" = "issue" ]; then
+              echo "OK: linked to issue #$n."
+              exit 0
+            fi
+            echo "#$n is not an issue in $REPO ($kind)."
+          done
+
+          echo "::error::No linked issue. Add 'Fixes #N' or 'Refs #N' (an issue in this repo) to the PR title, body or a commit message, or add the 'no-issue' label for image pins and CI image builds."
+          exit 1
