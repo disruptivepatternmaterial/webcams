@@ -1,6 +1,6 @@
 {
-  "event_id": "275f9d9a-f434-544b-ab18-fd7c90171666",
-  "last_updated": "2026-12-20T20:58:00Z",
+  "event_id": "1cdcc652-96be-5a11-8e3e-6ca686356655",
+  "last_updated": "2026-12-20T21:08:00Z",
   "sites": [
     {
       "aqi": [],
@@ -59,7 +59,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-20T20:23:15.602949Z",
+      "as_of": "2026-12-20T20:53:15.315679Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -68,15 +68,15 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        28
+        27
       ]
     },
     {
-      "as_of": "2026-12-20T20:48:25.739805Z",
+      "as_of": "2026-12-20T21:01:11Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "371.3 F is outside the MADIS air temperature range, -60 to 130 F"
+          "reason": "71.3 F disagrees with another sensor here (spread 44.2 F, over 6.7 F) and is furthest from the other locations: 44.8 F off their median of 26.5 F, 9 locations adjusted to 3980 ft at 2.52 F per 1000 ft"
         }
       ],
       "elev_ft": [
