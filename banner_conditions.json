@@ -1,6 +1,6 @@
 {
-  "event_id": "dd65a257-5054-5edc-b733-11e8811ee181",
-  "last_updated": "2026-12-20T19:52:00Z",
+  "event_id": "f31eef78-e24b-59f9-9285-ae2b37db8971",
+  "last_updated": "2026-12-20T20:04:00Z",
   "sites": [
     {
       "aqi": [],
@@ -39,7 +39,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-20T19:32:31.140827Z",
+      "as_of": "2026-12-20T19:53:44.042257Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -59,7 +59,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-20T19:23:16.093121Z",
+      "as_of": "2026-12-20T19:53:15.833068Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -68,14 +68,18 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        28
+        26
       ]
     },
     {
-      "as_of": "2026-12-20T19:48:17.482946Z",
-      "dropped": [],
+      "as_of": "2026-12-20T20:01:11Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "371.3 F is outside the MADIS air temperature range, -60 to 130 F"
+        }
+      ],
       "elev_ft": [
-        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -88,11 +92,11 @@
       ],
       "stale": false,
       "temp_f": [
-        25
+        27
       ],
       "wind": [
         {
-          "dir_deg": 91,
+          "dir_deg": 48,
           "mph": 2
         }
       ]
@@ -117,7 +121,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-20T19:43:41.525344Z",
+      "as_of": "2026-12-20T19:59:39.050348Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -142,7 +146,7 @@
     {
       "band_ft": 4000,
       "observed_at": "2026-12-20T19:48:17.482946Z",
-      "snow_in": 20.1
+      "snow_in": 20.0
     },
     {
       "band_ft": 5000,
