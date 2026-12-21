@@ -1,10 +1,10 @@
 {
-  "event_id": "809e45aa-8a9c-5ba4-8c55-451820f41dcd",
-  "last_updated": "2026-12-21T19:24:00Z",
+  "event_id": "1235e7fa-9a28-5eed-afed-9a95720d3c90",
+  "last_updated": "2026-12-21T19:34:00Z",
   "sites": [
     {
       "aqi": [],
-      "as_of": "2026-12-21T17:27:55.967874Z",
+      "as_of": "2026-12-21T19:28:28.854105Z",
       "dropped": [],
       "elev_ft": [
         3346
@@ -13,12 +13,12 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        26
+        27
       ]
     },
     {
       "aqi": [],
-      "as_of": "2026-12-21T19:19:13.934646Z",
+      "as_of": "2026-12-21T19:29:51.113041Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -61,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-21T18:53:03.721360Z",
+      "as_of": "2026-12-21T19:23:03.406575Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -78,7 +78,7 @@
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "71.3 F disagrees with another sensor here (spread 40.8 F, over 6.7 F) and is furthest from the other locations: 44.1 F off their median of 27.2 F, 12 locations adjusted to 3980 ft at 2.01 F per 1000 ft"
+          "reason": "71.3 F disagrees with another sensor here (spread 40.8 F, over 6.7 F) and is furthest from the other locations: 44.0 F off their median of 27.3 F, 12 locations adjusted to 3980 ft at 2.01 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -161,7 +161,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-21T19:01:21.441448Z",
+      "observed_at": "2026-12-21T19:21:21.224969Z",
       "snow_in": 13.8
     }
   ],
