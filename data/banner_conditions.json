@@ -1,6 +1,6 @@
 {
-  "event_id": "7d668a56-d767-513b-9dc3-2407b7cd0e48",
-  "last_updated": "2026-12-21T18:50:00Z",
+  "event_id": "6c2f7ec0-5d44-520d-b9fc-c09ff418a243",
+  "last_updated": "2026-12-21T19:02:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-21T18:38:55.788272Z",
+      "as_of": "2026-12-21T18:59:51.480253Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -35,7 +35,7 @@
       ],
       "stale": false,
       "temp_f": [
-        19
+        20
       ],
       "wind": []
     },
@@ -61,7 +61,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-21T18:32:38.793769Z",
+      "as_of": "2026-12-21T18:53:03.721360Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -70,12 +70,17 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        24
+        28
       ]
     },
     {
-      "as_of": "2026-12-21T18:30:20.169214Z",
-      "dropped": [],
+      "as_of": "2026-12-21T19:01:11Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "71.3 F disagrees with another sensor here (spread 42.2 F, over 6.7 F) and is furthest from the other locations: 45.9 F off their median of 25.4 F, 12 locations adjusted to 3980 ft at 2.01 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
         3990
       ],
@@ -89,12 +94,12 @@
       ],
       "stale": false,
       "temp_f": [
-        25
+        29
       ],
       "wind": [
         {
-          "dir_deg": 91,
-          "mph": 2
+          "dir_deg": 1,
+          "mph": 0
         }
       ]
     },
@@ -102,7 +107,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-21T18:07:55.196510Z",
+      "as_of": "2026-12-21T18:47:54.754667Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -127,7 +132,7 @@
       ]
     },
     {
-      "as_of": "2026-12-21T18:13:36.171332Z",
+      "as_of": "2026-12-21T18:43:35.939451Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -139,24 +144,24 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        27
+        29
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-21T18:07:55.196510Z",
+      "observed_at": "2026-12-21T18:47:54.754667Z",
       "snow_in": 12.8
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-21T18:32:25.027552Z",
+      "observed_at": "2026-12-21T18:48:13.175259Z",
       "snow_in": 23.5
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-21T18:21:21.980204Z",
+      "observed_at": "2026-12-21T18:41:22.092118Z",
       "snow_in": 13.8
     }
   ],
