@@ -1,6 +1,6 @@
 {
-  "event_id": "e5010cd0-b0e3-5931-831a-a3ebf20b4cd6",
-  "last_updated": "2026-12-22T19:50:00Z",
+  "event_id": "394cb210-7c4c-52d2-83fa-2ae8b73cfd0e",
+  "last_updated": "2026-12-22T20:00:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,11 +16,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T19:38:39.179260Z",
+      "as_of": "2026-12-22T19:48:58.225747Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "16.0 F disagrees with another sensor here (spread 8.8 F, over 6.7 F) and is furthest from the other locations: 5.9 F off their median of 21.8 F, 11 locations adjusted to 4888 ft at 2.01 F per 1000 ft"
+          "reason": "17.8 F disagrees with another sensor here (spread 7.0 F, over 6.7 F) and is furthest from the other locations: 6.9 F off their median of 24.7 F, 11 locations adjusted to 4888 ft at 2.27 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -37,7 +37,7 @@
       ],
       "stale": false,
       "temp_f": [
-        22
+        23
       ],
       "wind": []
     },
@@ -76,11 +76,15 @@
       ]
     },
     {
-      "as_of": "2026-12-22T19:22:28.307165Z",
-      "dropped": [],
+      "as_of": "2026-12-22T19:47:59.187802Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "35.4 F disagrees with another sensor here (spread 14.7 F, over 6.7 F) and is furthest from the other locations: 12.5 F off their median of 22.9 F, 11 locations adjusted to 3990 ft at 2.27 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
-        3990
+        3980
       ],
       "id": "forest_lands_high_point",
       "label": "Bowman Ridge",
@@ -92,12 +96,12 @@
       ],
       "stale": false,
       "temp_f": [
-        24
+        21
       ],
       "wind": [
         {
-          "dir_deg": 1,
-          "mph": 0
+          "dir_deg": 91,
+          "mph": 2
         }
       ]
     },
@@ -105,7 +109,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-22T19:27:38.353845Z",
+      "as_of": "2026-12-22T19:47:38.362869Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -130,7 +134,7 @@
       ]
     },
     {
-      "as_of": "2026-12-22T19:13:25.042417Z",
+      "as_of": "2026-12-22T19:43:24.836348Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -142,24 +146,24 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        20
+        19
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-22T19:27:38.353845Z",
-      "snow_in": 14.0
+      "observed_at": "2026-12-22T19:47:38.362869Z",
+      "snow_in": 14.2
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-22T19:32:09.422547Z",
+      "observed_at": "2026-12-22T19:47:59.187802Z",
       "snow_in": 25.2
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-22T19:21:04.659343Z",
+      "observed_at": "2026-12-22T19:41:04.470204Z",
       "snow_in": 13.0
     }
   ],
