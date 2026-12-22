@@ -1,6 +1,6 @@
 {
-  "event_id": "fdfbcf54-724e-59f2-9962-97cf689c1a01",
-  "last_updated": "2026-12-22T22:34:00Z",
+  "event_id": "acf3ffc2-229a-5ec3-91b3-6d349cdd6220",
+  "last_updated": "2026-12-22T22:44:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,16 +16,12 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T22:29:34.221785Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "18.0 F disagrees with another sensor here (spread 6.8 F, over 6.7 F) and is furthest from the other locations: 3.5 F off their median of 21.5 F, 11 locations adjusted to 4888 ft at 2.64 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-22T22:38:37.053733Z",
+      "dropped": [],
       "elev_ft": [
         4721,
-        4764
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -37,13 +33,13 @@
       ],
       "stale": false,
       "temp_f": [
-        23
+        21
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T22:02:07.895721Z",
+      "as_of": "2026-12-22T22:32:07.511964Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -154,7 +150,7 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-22T22:17:57.683668Z",
+      "observed_at": "2026-12-22T22:32:07.511964Z",
       "snow_in": 25.1
     },
     {
