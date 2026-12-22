@@ -1,6 +1,6 @@
 {
-  "event_id": "649437e0-20c4-5c12-b512-68fa9eccb072",
-  "last_updated": "2026-12-22T17:08:00Z",
+  "event_id": "73fa6e02-1d6d-5f25-908d-87cbc0d233bb",
+  "last_updated": "2026-12-22T17:20:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T16:59:37.634976Z",
+      "as_of": "2026-12-22T17:08:40.996273Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -39,7 +39,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T16:32:11.282140Z",
+      "as_of": "2026-12-22T17:02:11.251831Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -72,10 +72,15 @@
       ]
     },
     {
-      "as_of": "2026-12-22T17:01:18Z",
-      "dropped": [],
+      "as_of": "2026-12-22T17:01:21.527598Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "71.3 F disagrees with another sensor here (spread 50.8 F, over 6.7 F) and is furthest from the other locations: 55.3 F off their median of 16.0 F, 11 locations adjusted to 3980 ft at 2.86 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980
+        3990
       ],
       "id": "forest_lands_high_point",
       "label": "Bowman Ridge",
@@ -87,18 +92,20 @@
       ],
       "stale": false,
       "temp_f": [
-        71
+        20
       ],
       "wind": [
         {
-          "dir_deg": 53,
+          "dir_deg": 91,
           "mph": 2
         }
       ]
     },
     {
-      "aqi": [],
-      "as_of": "2026-12-22T16:47:40.257255Z",
+      "aqi": [
+        0
+      ],
+      "as_of": "2026-12-22T17:01:35.971842Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -112,11 +119,18 @@
         14
       ],
       "stale": false,
-      "temp_f": [],
-      "wind": []
+      "temp_f": [
+        16
+      ],
+      "wind": [
+        {
+          "dir_deg": 202,
+          "mph": 6
+        }
+      ]
     },
     {
-      "as_of": "2026-12-22T16:43:26.082676Z",
+      "as_of": "2026-12-22T17:03:37.652152Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -140,12 +154,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-22T16:48:00.914710Z",
-      "snow_in": 25.3
+      "observed_at": "2026-12-22T17:02:11.251831Z",
+      "snow_in": 25.2
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-22T16:41:06.450922Z",
+      "observed_at": "2026-12-22T17:01:06.244170Z",
       "snow_in": 13.0
     }
   ],
