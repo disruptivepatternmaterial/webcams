@@ -1,6 +1,6 @@
 {
-  "event_id": "05f145ea-1058-5f97-879f-0a42a30ca0de",
-  "last_updated": "2026-12-22T20:52:00Z",
+  "event_id": "472ad8fd-9f6d-5ea1-9f45-a574a1971e7d",
+  "last_updated": "2026-12-22T21:04:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,11 +16,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T20:48:57.929163Z",
+      "as_of": "2026-12-22T20:59:35.196243Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "18.7 F disagrees with another sensor here (spread 11.7 F, over 6.7 F) and is furthest from the other locations: 8.5 F off their median of 27.2 F, 11 locations adjusted to 4888 ft at 2.27 F per 1000 ft"
+          "reason": "18.7 F disagrees with another sensor here (spread 9.9 F, over 6.7 F) and is furthest from the other locations: 6.1 F off their median of 24.8 F, 11 locations adjusted to 4888 ft at 2.52 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -37,7 +37,7 @@
       ],
       "stale": false,
       "temp_f": [
-        28
+        27
       ],
       "wind": []
     },
@@ -63,7 +63,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-22T20:22:50.694710Z",
+      "as_of": "2026-12-22T20:52:50.319616Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -72,11 +72,11 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        32
+        28
       ]
     },
     {
-      "as_of": "2026-12-22T20:47:58.620418Z",
+      "as_of": "2026-12-22T21:01:11Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -92,7 +92,7 @@
       ],
       "stale": false,
       "temp_f": [
-        25
+        26
       ],
       "wind": [
         {
