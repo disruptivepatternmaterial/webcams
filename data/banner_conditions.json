@@ -1,6 +1,6 @@
 {
-  "event_id": "472ad8fd-9f6d-5ea1-9f45-a574a1971e7d",
-  "last_updated": "2026-12-22T21:04:00Z",
+  "event_id": "b94d4702-ce78-5922-ab60-5c779075afd3",
+  "last_updated": "2026-12-22T21:14:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,11 +16,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T20:59:35.196243Z",
+      "as_of": "2026-12-22T21:08:38.233830Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "18.7 F disagrees with another sensor here (spread 9.9 F, over 6.7 F) and is furthest from the other locations: 6.1 F off their median of 24.8 F, 11 locations adjusted to 4888 ft at 2.52 F per 1000 ft"
+          "reason": "18.7 F disagrees with another sensor here (spread 12.2 F, over 6.7 F) and is furthest from the other locations: 7.9 F off their median of 26.6 F, 11 locations adjusted to 4888 ft at 2.52 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -37,13 +37,13 @@
       ],
       "stale": false,
       "temp_f": [
-        27
+        28
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T20:32:08.865041Z",
+      "as_of": "2026-12-22T21:02:08.600531Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -58,7 +58,7 @@
       ],
       "stale": false,
       "temp_f": [
-        18
+        20
       ],
       "wind": []
     },
@@ -76,11 +76,15 @@
       ]
     },
     {
-      "as_of": "2026-12-22T21:01:11Z",
-      "dropped": [],
+      "as_of": "2026-12-22T21:03:16.841393Z",
+      "dropped": [
+        {
+          "measurement": "air_temperature_f",
+          "reason": "39.2 F disagrees with another sensor here (spread 14.3 F, over 6.7 F) and is furthest from the other locations: 12.1 F off their median of 27.1 F, 11 locations adjusted to 3990 ft at 2.52 F per 1000 ft"
+        }
+      ],
       "elev_ft": [
-        3980,
-        3990
+        3980
       ],
       "id": "forest_lands_high_point",
       "label": "Bowman Ridge",
@@ -92,11 +96,11 @@
       ],
       "stale": false,
       "temp_f": [
-        26
+        25
       ],
       "wind": [
         {
-          "dir_deg": 54,
+          "dir_deg": 53,
           "mph": 2
         }
       ]
@@ -105,7 +109,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-22T20:47:37.284421Z",
+      "as_of": "2026-12-22T21:07:37.012961Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -130,7 +134,7 @@
       ]
     },
     {
-      "as_of": "2026-12-22T20:43:24.384882Z",
+      "as_of": "2026-12-22T21:03:35.411961Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -149,17 +153,17 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-22T20:47:37.284421Z",
-      "snow_in": 14.2
+      "observed_at": "2026-12-22T21:07:37.012961Z",
+      "snow_in": 14.4
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-22T20:47:58.620418Z",
+      "observed_at": "2026-12-22T21:02:08.600531Z",
       "snow_in": 25.2
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-22T20:41:03.839971Z",
+      "observed_at": "2026-12-22T21:01:03.470891Z",
       "snow_in": 13.0
     }
   ],
