@@ -1,6 +1,6 @@
 {
-  "event_id": "394cb210-7c4c-52d2-83fa-2ae8b73cfd0e",
-  "last_updated": "2026-12-22T20:00:00Z",
+  "event_id": "da8e7454-4246-5f9c-9d12-59f7c2a0a6bb",
+  "last_updated": "2026-12-22T20:10:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,16 +16,12 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T19:48:58.225747Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "17.8 F disagrees with another sensor here (spread 7.0 F, over 6.7 F) and is furthest from the other locations: 6.9 F off their median of 24.7 F, 11 locations adjusted to 4888 ft at 2.27 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-22T19:59:35.721686Z",
+      "dropped": [],
       "elev_ft": [
         4721,
-        4764
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -37,7 +33,7 @@
       ],
       "stale": false,
       "temp_f": [
-        23
+        21
       ],
       "wind": []
     },
@@ -63,7 +59,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-22T19:22:51.166077Z",
+      "as_of": "2026-12-22T19:52:51.087674Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -72,15 +68,15 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        30
+        29
       ]
     },
     {
-      "as_of": "2026-12-22T19:47:59.187802Z",
+      "as_of": "2026-12-22T20:01:11Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "35.4 F disagrees with another sensor here (spread 14.7 F, over 6.7 F) and is furthest from the other locations: 12.5 F off their median of 22.9 F, 11 locations adjusted to 3990 ft at 2.27 F per 1000 ft"
+          "reason": "35.4 F disagrees with another sensor here (spread 12.7 F, over 6.7 F) and is furthest from the other locations: 11.4 F off their median of 24.0 F, 11 locations adjusted to 3990 ft at 2.27 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -96,7 +92,7 @@
       ],
       "stale": false,
       "temp_f": [
-        21
+        23
       ],
       "wind": [
         {
@@ -154,7 +150,7 @@
     {
       "band_ft": 3000,
       "observed_at": "2026-12-22T19:47:38.362869Z",
-      "snow_in": 14.2
+      "snow_in": 14.0
     },
     {
       "band_ft": 4000,
