@@ -1,6 +1,6 @@
 {
-  "event_id": "3763520e-87b4-5e92-bbd6-46831cef0b70",
-  "last_updated": "2026-12-22T20:30:00Z",
+  "event_id": "6166ee3f-0c59-5644-b29b-e29071b9cf4f",
+  "last_updated": "2026-12-22T20:42:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,11 +16,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T20:18:58.217020Z",
+      "as_of": "2026-12-22T20:38:38.501549Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "17.6 F disagrees with another sensor here (spread 6.8 F, over 6.7 F) and is furthest from the other locations: 8.4 F off their median of 26.0 F, 11 locations adjusted to 4888 ft at 2.27 F per 1000 ft"
+          "reason": "17.6 F disagrees with another sensor here (spread 12.8 F, over 6.7 F) and is furthest from the other locations: 10.1 F off their median of 27.7 F, 11 locations adjusted to 4888 ft at 2.27 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -37,13 +37,13 @@
       ],
       "stale": false,
       "temp_f": [
-        23
+        26
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-22T20:02:09.123078Z",
+      "as_of": "2026-12-22T20:32:08.865041Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -58,12 +58,12 @@
       ],
       "stale": false,
       "temp_f": [
-        19
+        18
       ],
       "wind": []
     },
     {
-      "as_of": "2026-12-22T19:52:51.087674Z",
+      "as_of": "2026-12-22T20:22:50.694710Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -72,19 +72,19 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        29
+        32
       ]
     },
     {
-      "as_of": "2026-12-22T20:17:58.832075Z",
+      "as_of": "2026-12-22T20:22:57.808781Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "33.4 F disagrees with another sensor here (spread 10.7 F, over 6.7 F) and is furthest from the other locations: 9.4 F off their median of 24.0 F, 11 locations adjusted to 3990 ft at 2.27 F per 1000 ft"
+          "reason": "22.7 F disagrees with another sensor here (spread 8.7 F, over 6.7 F) and is furthest from the other locations: 7.0 F off their median of 29.8 F, 11 locations adjusted to 3980 ft at 2.27 F per 1000 ft"
         }
       ],
       "elev_ft": [
-        3980
+        3990
       ],
       "id": "forest_lands_high_point",
       "label": "Bowman Ridge",
@@ -96,12 +96,12 @@
       ],
       "stale": false,
       "temp_f": [
-        23
+        31
       ],
       "wind": [
         {
           "dir_deg": 41,
-          "mph": 3
+          "mph": 2
         }
       ]
     },
@@ -109,7 +109,7 @@
       "aqi": [
         0
       ],
-      "as_of": "2026-12-22T20:07:37.870486Z",
+      "as_of": "2026-12-22T20:27:37.622311Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -153,17 +153,17 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-22T20:07:37.870486Z",
-      "snow_in": 14.0
+      "observed_at": "2026-12-22T20:27:37.622311Z",
+      "snow_in": 14.2
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-22T20:17:58.832075Z",
+      "observed_at": "2026-12-22T20:32:08.865041Z",
       "snow_in": 25.2
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-22T20:01:04.330702Z",
+      "observed_at": "2026-12-22T20:21:04.091632Z",
       "snow_in": 13.0
     }
   ],
