@@ -1827,7 +1827,7 @@
             const scoreVal = (skiing && band.ski != null) ? band.ski : band.hike;
             const baseTooLow = skiing && scoreVal === 0 && bannerNumeric(band.snow_in) !== null
                 && band.snow_in < SKI_MIN_SNOWPACK_IN;
-            const act = baseTooLow ? "base too low" : (skiing ? "Ski" : "Hike");
+            const act = baseTooLow ? "base too low" : (skiing ? (band.ski_reason || "Ski") : "Hike");
             const bg = scoreBgColor(scoreVal);
             const groundStr = fmtInches(band.snow_in) + " on ground";
             const highF = band.high_f != null ? Math.round(band.high_f) : "—";
