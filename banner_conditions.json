@@ -1,6 +1,6 @@
 {
-  "event_id": "bff346f7-004b-5424-9856-95b49feeb2d1",
-  "last_updated": "2026-12-25T22:52:00Z",
+  "event_id": "b2472939-527d-5f88-b94e-2dad68d2bc3d",
+  "last_updated": "2026-12-25T23:02:00Z",
   "sites": [
     {
       "aqi": [],
@@ -59,7 +59,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-25T22:47:48.224758Z",
+      "as_of": "2026-12-25T22:52:09.823630Z",
       "dropped": [],
       "elev_ft": [
         3750
@@ -68,18 +68,14 @@
       "label": "S Twin Approach",
       "stale": false,
       "temp_f": [
-        32
+        31
       ]
     },
     {
-      "as_of": "2026-12-25T22:47:14.718824Z",
-      "dropped": [
-        {
-          "measurement": "air_temperature_f",
-          "reason": "-5.2 F disagrees with another sensor here (spread 37.5 F, over 6.7 F) and is furthest from the other locations: 36.5 F off their median of 31.4 F, 10 locations adjusted to 3980 ft at 2.64 F per 1000 ft"
-        }
-      ],
+      "as_of": "2026-12-25T23:01:11Z",
+      "dropped": [],
       "elev_ft": [
+        3980,
         3990
       ],
       "id": "forest_lands_high_point",
@@ -92,11 +88,11 @@
       ],
       "stale": false,
       "temp_f": [
-        32
+        31
       ],
       "wind": [
         {
-          "dir_deg": 125,
+          "dir_deg": 115,
           "mph": 3
         }
       ]
@@ -151,7 +147,7 @@
     {
       "band_ft": 5000,
       "observed_at": "2026-12-25T22:40:09.785694Z",
-      "snow_in": 13.4
+      "snow_in": 13.2
     }
   ],
   "snow_sensors": [
