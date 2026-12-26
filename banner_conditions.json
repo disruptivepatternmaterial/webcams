@@ -1,6 +1,6 @@
 {
-  "event_id": "c01e42f8-2bf8-5981-928f-df66fe1b02bf",
-  "last_updated": "2026-12-26T22:54:00Z",
+  "event_id": "f4195641-018f-52b6-93ca-59d3e1514e64",
+  "last_updated": "2026-12-26T23:04:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-26T22:39:51.882087Z",
+      "as_of": "2026-12-26T22:59:51.691176Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -68,7 +68,9 @@
       "as_of": "2026-12-26T20:49:49.326311Z",
       "dropped": [],
       "elev_ft": [
-        3980
+        3980,
+        3990,
+        4003
       ],
       "id": "forest_lands_high_point",
       "label": "Bowman Ridge",
@@ -76,10 +78,8 @@
         4003
       ],
       "snow_in": [],
-      "stale": false,
-      "temp_f": [
-        32
-      ],
+      "stale": true,
+      "temp_f": [],
       "wind": []
     },
     {
@@ -105,19 +105,17 @@
       "elev_ft": [
         3166
       ],
-      "ground_temp_f": [
-        37
-      ],
+      "ground_temp_f": [],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
-      "stale": false,
+      "stale": true,
       "temp_f": []
     }
   ],
   "snow_bands": [
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-26T22:39:51.882087Z",
+      "observed_at": "2026-12-26T22:59:51.691176Z",
       "snow_in": 10.6
     }
   ],
