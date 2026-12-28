@@ -1,25 +1,30 @@
 {
-  "event_id": "4ac1b713-38a2-565f-b47f-aec2fe0d32ef",
-  "last_updated": "2026-12-28T17:04:00Z",
+  "event_id": "9a7643cc-dba4-5dab-866d-7ed67317013e",
+  "last_updated": "2026-12-28T17:16:00Z",
   "sites": [
     {
       "aqi": [],
-      "as_of": "2026-12-27T16:21:49.134406Z",
+      "as_of": "2026-12-28T17:06:37.507951Z",
       "dropped": [],
       "elev_ft": [
         3346
       ],
       "id": "bowman_mtn",
       "label": "Bowman Mtn",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        44
+      ]
     },
     {
       "aqi": [],
       "as_of": "2026-12-28T16:36:59.629952Z",
       "dropped": [],
       "elev_ft": [
-        4764
+        4642,
+        4721,
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -30,9 +35,7 @@
         10
       ],
       "stale": false,
-      "temp_f": [
-        37
-      ],
+      "temp_f": [],
       "wind": []
     },
     {
