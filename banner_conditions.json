@@ -1,6 +1,6 @@
 {
-  "event_id": "f1728d82-cc4d-5c1d-9eb7-e07fbb0201c6",
-  "last_updated": "2026-12-28T21:04:00Z",
+  "event_id": "d1bbad13-cd63-5a9a-bf7f-8f6efb5d27dc",
+  "last_updated": "2026-12-28T21:14:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,11 +18,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-28T20:59:17.517784Z",
+      "as_of": "2026-12-28T21:06:56.262983Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
-          "reason": "29.5 F disagrees with another sensor here (spread 10.1 F, over 6.7 F) and is furthest from the other locations: 9.7 F off their median of 39.2 F, 6 locations adjusted to 4888 ft at 2.52 F per 1000 ft"
+          "reason": "29.5 F disagrees with another sensor here (spread 11.0 F, over 6.7 F) and is furthest from the other locations: 9.7 F off their median of 39.2 F, 6 locations adjusted to 4888 ft at 2.52 F per 1000 ft"
         }
       ],
       "elev_ft": [
@@ -39,13 +39,13 @@
       ],
       "stale": false,
       "temp_f": [
-        39
+        40
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-28T20:30:41.498401Z",
+      "as_of": "2026-12-28T21:00:41.666614Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -95,7 +95,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-28T20:47:52.414086Z",
+      "as_of": "2026-12-28T21:07:52.236960Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -113,7 +113,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-28T20:42:19.999351Z",
+      "as_of": "2026-12-28T21:02:10.126104Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -132,12 +132,12 @@
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-28T20:47:52.414086Z",
+      "observed_at": "2026-12-28T21:07:52.236960Z",
       "snow_in": 4.5
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-28T20:30:41.498401Z",
+      "observed_at": "2026-12-28T21:00:41.666614Z",
       "snow_in": 26.6
     },
     {
