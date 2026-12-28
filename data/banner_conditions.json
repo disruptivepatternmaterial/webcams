@@ -1,6 +1,6 @@
 {
-  "event_id": "ad0db8fc-f8a0-5ffd-a4ec-582e7f324b30",
-  "last_updated": "2026-12-28T04:10:00Z",
+  "event_id": "f3d2c37a-b144-5a4c-869d-76c27c608c2a",
+  "last_updated": "2026-12-28T04:20:00Z",
   "sites": [
     {
       "aqi": [],
@@ -19,7 +19,10 @@
       "as_of": "2026-12-28T03:37:08.937791Z",
       "dropped": [],
       "elev_ft": [
-        4764
+        4642,
+        4721,
+        4764,
+        4888
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -27,10 +30,8 @@
         4888
       ],
       "snow_in": [],
-      "stale": false,
-      "temp_f": [
-        32
-      ],
+      "stale": true,
+      "temp_f": [],
       "wind": []
     },
     {
