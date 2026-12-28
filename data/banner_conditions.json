@@ -1,6 +1,6 @@
 {
-  "event_id": "e5643aa5-2235-52a0-9391-0568bfca930a",
-  "last_updated": "2026-12-28T19:40:00Z",
+  "event_id": "97ae6f5e-db25-508b-a088-04a14b45eb77",
+  "last_updated": "2026-12-28T19:52:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,10 +18,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-28T19:19:18.806566Z",
+      "as_of": "2026-12-28T19:47:19.522956Z",
       "dropped": [],
       "elev_ft": [
-        4721
+        4721,
+        4764
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -39,7 +40,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-26T21:01:32.828207Z",
+      "as_of": "2026-12-28T19:30:32.954882Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -49,9 +50,13 @@
       "snow_elev_ft": [
         4163
       ],
-      "snow_in": [],
-      "stale": true,
-      "temp_f": [],
+      "snow_in": [
+        39
+      ],
+      "stale": false,
+      "temp_f": [
+        40
+      ],
       "wind": []
     },
     {
@@ -66,7 +71,7 @@
       "temp_f": []
     },
     {
-      "as_of": "2026-12-26T20:49:49.326311Z",
+      "as_of": "2026-12-28T19:46:33.201776Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -78,14 +83,16 @@
       "snow_elev_ft": [
         4003
       ],
-      "snow_in": [],
-      "stale": true,
+      "snow_in": [
+        14
+      ],
+      "stale": false,
       "temp_f": [],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-28T19:27:53.426565Z",
+      "as_of": "2026-12-28T19:47:53.156842Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -103,7 +110,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-26T20:42:38.194087Z",
+      "as_of": "2026-12-28T19:42:08.534038Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -111,15 +118,22 @@
       "ground_temp_f": [],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        38
+      ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-28T19:27:53.426565Z",
-      "snow_in": 4.5
+      "observed_at": "2026-12-28T19:47:53.156842Z",
+      "snow_in": 4.7
+    },
+    {
+      "band_ft": 4000,
+      "observed_at": "2026-12-28T19:46:33.201776Z",
+      "snow_in": 26.6
     },
     {
       "band_ft": 5000,
