@@ -1,6 +1,6 @@
 {
-  "event_id": "988a9e98-552e-5a4c-ba60-e51ca78dd356",
-  "last_updated": "2026-12-28T01:16:00Z",
+  "event_id": "b157132c-8887-53ed-b4db-4759e5f0e519",
+  "last_updated": "2026-12-28T01:28:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-28T00:54:12.147412Z",
+      "as_of": "2026-12-28T01:19:32.299606Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -27,7 +27,9 @@
       "snow_elev_ft": [
         4888
       ],
-      "snow_in": [],
+      "snow_in": [
+        11
+      ],
       "stale": false,
       "temp_f": [
         31
@@ -110,7 +112,13 @@
       "temp_f": []
     }
   ],
-  "snow_bands": [],
+  "snow_bands": [
+    {
+      "band_ft": 5000,
+      "observed_at": "2026-12-28T01:19:32.299606Z",
+      "snow_in": 10.6
+    }
+  ],
   "snow_sensors": [
     {
       "elev_ft": 4888,
