@@ -1,6 +1,6 @@
 {
-  "event_id": "98f10ad0-ab7b-5692-bd91-5914169628b7",
-  "last_updated": "2026-12-29T19:44:00Z",
+  "event_id": "9e8e4427-35db-5a73-a935-736cc84bc46a",
+  "last_updated": "2026-12-29T19:56:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,10 +16,10 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-29T19:06:40.481570Z",
+      "as_of": "2026-12-29T19:47:02.776089Z",
       "dropped": [],
       "elev_ft": [
-        4764
+        4721
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -62,7 +62,7 @@
       "temp_f": []
     },
     {
-      "as_of": "2026-12-28T22:16:40.575410Z",
+      "as_of": "2026-12-29T19:46:27.782264Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -74,14 +74,16 @@
       "snow_elev_ft": [
         4003
       ],
-      "snow_in": [],
-      "stale": true,
+      "snow_in": [
+        14
+      ],
+      "stale": false,
       "temp_f": [],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-28T22:27:51.265168Z",
+      "as_of": "2026-12-29T19:47:36.507250Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -91,13 +93,15 @@
       "snow_elev_ft": [
         3379
       ],
-      "snow_in": [],
-      "stale": true,
+      "snow_in": [
+        5
+      ],
+      "stale": false,
       "temp_f": [],
       "wind": []
     },
     {
-      "as_of": "2026-12-28T22:12:19.195541Z",
+      "as_of": "2026-12-29T19:42:06.989124Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -105,11 +109,24 @@
       "ground_temp_f": [],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        35
+      ]
     }
   ],
-  "snow_bands": [],
+  "snow_bands": [
+    {
+      "band_ft": 3000,
+      "observed_at": "2026-12-29T19:47:36.507250Z",
+      "snow_in": 4.5
+    },
+    {
+      "band_ft": 4000,
+      "observed_at": "2026-12-29T19:46:27.782264Z",
+      "snow_in": 13.6
+    }
+  ],
   "snow_sensors": [
     {
       "elev_ft": 4888,
