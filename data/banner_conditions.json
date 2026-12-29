@@ -1,6 +1,6 @@
 {
-  "event_id": "1fee02fc-17b6-5782-83aa-c74ba6064317",
-  "last_updated": "2026-12-29T10:08:00Z",
+  "event_id": "7af6f7c1-018a-5014-a55b-647dbe218141",
+  "last_updated": "2026-12-29T10:20:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,10 +16,9 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-29T09:45:49.573419Z",
+      "as_of": "2026-12-29T10:06:46.906798Z",
       "dropped": [],
       "elev_ft": [
-        4721,
         4764
       ],
       "id": "n_twin_west_ridge",
@@ -27,9 +26,7 @@
       "snow_elev_ft": [
         4888
       ],
-      "snow_in": [
-        9
-      ],
+      "snow_in": [],
       "stale": false,
       "temp_f": [
         31
@@ -112,13 +109,7 @@
       "temp_f": []
     }
   ],
-  "snow_bands": [
-    {
-      "band_ft": 5000,
-      "observed_at": "2026-12-29T09:19:08.194888Z",
-      "snow_in": 8.7
-    }
-  ],
+  "snow_bands": [],
   "snow_sensors": [
     {
       "elev_ft": 4888,
