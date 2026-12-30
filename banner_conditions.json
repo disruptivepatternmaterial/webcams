@@ -1,6 +1,6 @@
 {
-  "event_id": "384839ae-6029-56bf-ae3f-ecbcd72228e5",
-  "last_updated": "2026-12-30T20:46:00Z",
+  "event_id": "b97ce2ee-5c1e-5538-a3cb-70aa72ddbb04",
+  "last_updated": "2026-12-30T20:56:00Z",
   "sites": [
     {
       "aqi": [],
@@ -18,7 +18,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-30T20:36:22.256706Z",
+      "as_of": "2026-12-30T20:46:45.365212Z",
       "dropped": [
         {
           "measurement": "air_temperature_f",
@@ -26,6 +26,7 @@
         }
       ],
       "elev_ft": [
+        4721,
         4764
       ],
       "id": "n_twin_west_ridge",
@@ -38,7 +39,7 @@
       ],
       "stale": false,
       "temp_f": [
-        38
+        36
       ],
       "wind": []
     },
@@ -84,7 +85,7 @@
         4003
       ],
       "snow_in": [
-        14
+        15
       ],
       "stale": false,
       "temp_f": [],
@@ -124,7 +125,7 @@
     {
       "band_ft": 4000,
       "observed_at": "2026-12-30T20:16:12.668128Z",
-      "snow_in": 14.2
+      "snow_in": 14.6
     },
     {
       "band_ft": 5000,
