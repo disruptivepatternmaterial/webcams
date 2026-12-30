@@ -1,6 +1,6 @@
 {
-  "event_id": "7946e7bf-cd14-5ddc-b4ca-6845e4fd3be6",
-  "last_updated": "2026-12-30T01:40:00Z",
+  "event_id": "21e1042e-a86a-556d-92d7-4d923b361c40",
+  "last_updated": "2026-12-30T01:50:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-30T01:18:56.281556Z",
+      "as_of": "2026-12-30T01:38:55.972856Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -39,7 +39,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-30T01:29:49.442862Z",
+      "as_of": "2026-12-30T01:30:21.686211Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -49,7 +49,9 @@
       "snow_elev_ft": [
         4163
       ],
-      "snow_in": [],
+      "snow_in": [
+        37
+      ],
       "stale": false,
       "temp_f": [
         33
@@ -57,15 +59,17 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-30T00:10:36.124209Z",
+      "as_of": "2026-12-30T01:30:35.451632Z",
       "dropped": [],
       "elev_ft": [
         3750
       ],
       "id": "s_twin_approach",
       "label": "S Twin Approach",
-      "stale": true,
-      "temp_f": []
+      "stale": false,
+      "temp_f": [
+        34
+      ]
     },
     {
       "as_of": "2026-12-30T01:16:24.278405Z",
@@ -131,12 +135,12 @@
     },
     {
       "band_ft": 4000,
-      "observed_at": "2026-12-30T01:16:24.278405Z",
-      "snow_in": 13.4
+      "observed_at": "2026-12-30T01:30:21.686211Z",
+      "snow_in": 25.2
     },
     {
       "band_ft": 5000,
-      "observed_at": "2026-12-30T01:18:56.281556Z",
+      "observed_at": "2026-12-30T01:38:55.972856Z",
       "snow_in": 9.8
     }
   ],
