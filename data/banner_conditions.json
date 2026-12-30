@@ -1,6 +1,6 @@
 {
-  "event_id": "b40c50a9-2354-5fcb-ab43-18482dbe8397",
-  "last_updated": "2026-12-30T00:46:00Z",
+  "event_id": "c7dfc41b-5616-5830-bff9-e0c67244bf03",
+  "last_updated": "2026-12-30T00:56:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-30T00:38:56.770965Z",
+      "as_of": "2026-12-30T00:46:59.222139Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -53,9 +53,7 @@
         37
       ],
       "stale": false,
-      "temp_f": [
-        34
-      ],
+      "temp_f": [],
       "wind": []
     },
     {
@@ -66,10 +64,8 @@
       ],
       "id": "s_twin_approach",
       "label": "S Twin Approach",
-      "stale": false,
-      "temp_f": [
-        35
-      ]
+      "stale": true,
+      "temp_f": []
     },
     {
       "as_of": "2026-12-29T23:16:25.550968Z",
@@ -84,16 +80,14 @@
       "snow_elev_ft": [
         4003
       ],
-      "snow_in": [
-        14
-      ],
-      "stale": false,
+      "snow_in": [],
+      "stale": true,
       "temp_f": [],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-30T00:27:33.030571Z",
+      "as_of": "2026-12-30T00:47:33.246993Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -111,7 +105,7 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-30T00:12:00.925637Z",
+      "as_of": "2026-12-30T00:41:55.359085Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -123,20 +117,20 @@
       "label": "Dailey Prairie",
       "stale": false,
       "temp_f": [
-        36
+        35
       ]
     }
   ],
   "snow_bands": [
     {
       "band_ft": 3000,
-      "observed_at": "2026-12-30T00:27:33.030571Z",
-      "snow_in": 3.7
+      "observed_at": "2026-12-30T00:47:33.246993Z",
+      "snow_in": 3.5
     },
     {
       "band_ft": 4000,
       "observed_at": "2026-12-30T00:00:22.710165Z",
-      "snow_in": 25.3
+      "snow_in": 37.0
     },
     {
       "band_ft": 5000,
