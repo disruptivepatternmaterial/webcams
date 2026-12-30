@@ -1,6 +1,6 @@
 {
-  "event_id": "88ac2dd7-8f79-5f91-992c-ff611a8d1759",
-  "last_updated": "2026-12-30T07:32:00Z",
+  "event_id": "a9a9f2cf-a158-5db9-9e24-e5e988b7cafb",
+  "last_updated": "2026-12-30T07:42:00Z",
   "sites": [
     {
       "aqi": [],
@@ -16,7 +16,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-30T07:16:54.751335Z",
+      "as_of": "2026-12-30T07:38:10.756442Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -66,10 +66,8 @@
       ],
       "id": "s_twin_approach",
       "label": "S Twin Approach",
-      "stale": false,
-      "temp_f": [
-        33
-      ]
+      "stale": true,
+      "temp_f": []
     },
     {
       "as_of": "2026-12-30T07:16:20.416207Z",
