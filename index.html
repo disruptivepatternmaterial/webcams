@@ -1108,8 +1108,13 @@
             text-align: left;
             z-index: 2;
         }
-        .camera-viewport:hover .camera-hover-overlay {
+        .camera-viewport.open .camera-hover-overlay {
             opacity: 1;
+        }
+        @media (hover: hover) {
+            .camera-viewport:hover .camera-hover-overlay {
+                opacity: 1;
+            }
         }
         .camera-hover-desc {
             font-size: 0.72em;
@@ -2354,6 +2359,14 @@
 
                     const viewport = document.createElement("div");
                     viewport.className = "camera-viewport";
+                    // Touch screens can't hover: the first tap shows the details, the next opens the picture.
+                    viewport.addEventListener("click", function(e) {
+                        if (window.matchMedia("(hover: hover)").matches || viewport.classList.contains("open")) return;
+                        e.preventDefault();
+                        e.stopImmediatePropagation();
+                        camerasContainer.querySelectorAll(".camera-viewport.open").forEach(function(v) { v.classList.remove("open"); });
+                        viewport.classList.add("open");
+                    }, true);
 
                     if (actualImages.length > 0) {
                         const latestImage = actualImages[0];
