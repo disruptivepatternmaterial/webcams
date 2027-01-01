@@ -1268,10 +1268,6 @@
 
         let bannerSensorsUpdatedIso = null;
         let bannerForecastUpdatedIso = null;
-        // Either file loading redraws the forecast table, so today's measured cells
-        // follow the boxes between forecast runs (renderForecastTable).
-        let forecastShown = null;
-        let bannerSnowBands = null;
 
         function renderBannerUpdatedLine() {
             const timeEl = document.getElementById("banner-conditions-time");
@@ -1791,23 +1787,9 @@
                 + " " + d.toLocaleString("en-US", { timeZone: "America/Los_Angeles", month: "short", day: "numeric" });
         }
 
-        // Today's snow on the ground is the depth the cell's scores were computed
-        // from, so the score and the depth always agree. Where the job scored the
-        // band on its sensors (`measured`; `sensor_withheld` in files from before the
-        // job stopped outvoting sensors, which still scored on the sensor), the
-        // depth is the band's sensors as the boxes show them now; with no current
-        // sensor reading it is left blank.
-        function todaySnowOnGround(band, snowBands, snodas) {
-            const withheld = Array.isArray(band.snow_check) && band.snow_check.indexOf("sensor_withheld") !== -1;
-            if (band.snow_source === "measured" || withheld) {
-                const measured = (Array.isArray(snowBands) ? snowBands : []).find(function(entry) {
-                    return entry && entry.band_ft === band.elev_ft && bannerNumeric(entry.snow_in) !== null;
-                });
-                return measured
-                    ? { snow_in: measured.snow_in, snow_source: "measured",
-                        snow_note: "24-hour median to " + formatPacificTime(measured.observed_at) }
-                    : { snow_in: null, snow_source: null, snow_note: "" };
-            }
+        // Today's snow on the ground is the forecast file's own depth, the one the
+        // cell's scores were computed from, so the score and the depth always agree.
+        function todaySnowOnGround(band, snodas) {
             const note = band.snow_source === "snodas" && snodas
                 ? (snodas.valid_at ? "SNODAS, " + formatSnodasTime(snodas.valid_at) : "SNODAS analysis of " + snodas.date)
                 : "";
@@ -1918,16 +1900,7 @@
             el.hidden = !text;
         }
 
-        function renderForecastTable() {
-            if (!forecastShown) return;
-            const shown = forecastShown;
-            renderElevationForecast(shown.todayDay, shown.tomDay, function(band) {
-                return todaySnowOnGround(band, bannerSnowBands, shown.snodas);
-            });
-        }
-
         function renderForecastEmpty(staleText) {
-            forecastShown = null;
             renderAvalanche(null, null);
             renderElevationForecast(null, null);
             renderForecastSummary(null);
@@ -1987,8 +1960,9 @@
                     if (tomSyn) tomSyn.textContent = "";
                 }
                 renderAvalanche(todayDay, tomDay);
-                forecastShown = { todayDay: todayDay, tomDay: tomDay, snodas: data.snodas };
-                renderForecastTable();
+                renderElevationForecast(todayDay, tomDay, function(band) {
+                    return todaySnowOnGround(band, data.snodas);
+                });
                 renderForecastSummary(data.summary);
                 bannerForecastUpdatedIso = data.generated_at || null;
                 renderBannerUpdatedLine();
@@ -2172,8 +2146,6 @@
                 if (wrap) wrap.innerHTML = "";
                 bannerSensorsUpdatedIso = null;
                 renderBannerUpdatedLine();
-                bannerSnowBands = null;
-                renderForecastTable();
             };
             try {
                 const response = await fetch(assetUrl("banner_conditions.json?t=" + Date.now()), { cache: "no-store" });
@@ -2189,8 +2161,6 @@
                 renderBannerSites(sites);
                 bannerSensorsUpdatedIso = data.last_updated || null;
                 renderBannerUpdatedLine();
-                bannerSnowBands = fileCurrent && Array.isArray(data.snow_bands) ? data.snow_bands : null;
-                renderForecastTable();
 
                 const byId = {};
                 sites.forEach(function(s) { byId[s.id] = s; });
