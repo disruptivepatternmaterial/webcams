@@ -1,6 +1,6 @@
 {
-  "event_id": "8f375833-402f-59af-a44b-7ae86c95b470",
-  "last_updated": "2027-01-01T20:42:00Z",
+  "event_id": "36f8a5fc-da89-561a-8d20-e8d1fdbdcf4c",
+  "last_updated": "2027-01-01T20:54:00Z",
   "sites": [
     {
       "aqi": [
@@ -20,11 +20,10 @@
     },
     {
       "aqi": [],
-      "as_of": "2027-01-01T20:38:42.462890Z",
+      "as_of": "2027-01-01T20:46:12.599131Z",
       "dropped": [],
       "elev_ft": [
-        4721,
-        4888
+        4721
       ],
       "id": "n_twin_west_ridge",
       "label": "N Twin West Ridge",
@@ -36,13 +35,13 @@
       ],
       "stale": false,
       "temp_f": [
-        28
+        31
       ],
       "wind": []
     },
     {
       "aqi": [],
-      "as_of": "2026-12-31T09:00:00.423498Z",
+      "as_of": "2027-01-01T20:45:31.491243Z",
       "dropped": [],
       "elev_ft": [
         4163
@@ -52,8 +51,10 @@
       "snow_elev_ft": [
         4163
       ],
-      "snow_in": [],
-      "stale": true,
+      "snow_in": [
+        37
+      ],
+      "stale": false,
       "temp_f": [],
       "wind": []
     },
@@ -69,7 +70,7 @@
       "temp_f": []
     },
     {
-      "as_of": "2027-01-01T20:16:03.426325Z",
+      "as_of": "2027-01-01T20:46:03.147500Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -106,23 +107,25 @@
       "wind": []
     },
     {
-      "as_of": "2026-12-30T07:11:57.428688Z",
+      "as_of": "2027-01-01T20:46:15.767541Z",
       "dropped": [],
       "elev_ft": [
         3166
       ],
-      "ground_temp_f": [],
+      "ground_temp_f": [
+        38
+      ],
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
-      "stale": true,
+      "stale": false,
       "temp_f": []
     }
   ],
   "snow_bands": [
     {
       "band_ft": 4000,
-      "observed_at": "2027-01-01T20:16:03.426325Z",
-      "snow_in": 18.1
+      "observed_at": "2027-01-01T20:46:03.147500Z",
+      "snow_in": 27.4
     },
     {
       "band_ft": 5000,
