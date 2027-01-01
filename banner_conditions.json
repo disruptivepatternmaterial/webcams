@@ -1,6 +1,6 @@
 {
-  "event_id": "36f8a5fc-da89-561a-8d20-e8d1fdbdcf4c",
-  "last_updated": "2027-01-01T20:54:00Z",
+  "event_id": "a477aa2b-256a-5ba0-828c-cc11c63a08a9",
+  "last_updated": "2027-01-01T21:04:00Z",
   "sites": [
     {
       "aqi": [
@@ -20,7 +20,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2027-01-01T20:46:12.599131Z",
+      "as_of": "2027-01-01T20:58:42.237625Z",
       "dropped": [],
       "elev_ft": [
         4721
@@ -91,7 +91,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2026-12-30T07:07:28.439612Z",
+      "as_of": "2027-01-01T20:53:36.883872Z",
       "dropped": [],
       "elev_ft": [
         3379
@@ -101,13 +101,15 @@
       "snow_elev_ft": [
         3379
       ],
-      "snow_in": [],
-      "stale": true,
+      "snow_in": [
+        3
+      ],
+      "stale": false,
       "temp_f": [],
       "wind": []
     },
     {
-      "as_of": "2027-01-01T20:46:15.767541Z",
+      "as_of": "2027-01-01T20:56:48.167976Z",
       "dropped": [],
       "elev_ft": [
         3166
@@ -118,10 +120,17 @@
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
-      "temp_f": []
+      "temp_f": [
+        34
+      ]
     }
   ],
   "snow_bands": [
+    {
+      "band_ft": 3000,
+      "observed_at": "2027-01-01T20:53:36.883872Z",
+      "snow_in": 2.6
+    },
     {
       "band_ft": 4000,
       "observed_at": "2027-01-01T20:46:03.147500Z",
@@ -129,7 +138,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2027-01-01T20:38:42.462890Z",
+      "observed_at": "2027-01-01T20:58:42.237625Z",
       "snow_in": 9.4
     }
   ],
