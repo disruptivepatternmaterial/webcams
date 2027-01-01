@@ -1,12 +1,12 @@
 {
-  "event_id": "cc39e845-1f26-5a5d-b932-2b383c70772f",
-  "last_updated": "2027-01-01T23:06:00Z",
+  "event_id": "231c1e2e-1b27-5973-90ff-a9b0ce9797e8",
+  "last_updated": "2027-01-01T23:16:00Z",
   "sites": [
     {
       "aqi": [
-        0
+        1
       ],
-      "as_of": "2027-01-01T22:00:54Z",
+      "as_of": "2027-01-01T23:13:06Z",
       "dropped": [
         {
           "measurement": "aqi",
@@ -24,7 +24,7 @@
       "label": "Bowman Mtn",
       "stale": false,
       "temp_f": [
-        36
+        35
       ]
     },
     {
@@ -131,9 +131,7 @@
       "id": "dailey_prairie",
       "label": "Dailey Prairie",
       "stale": false,
-      "temp_f": [
-        34
-      ]
+      "temp_f": []
     }
   ],
   "snow_bands": [
