@@ -1,11 +1,4 @@
 {
-  "reconyx-bowman-mtn_20270101_063000.jpg": {
-    "content_sha256": "014b57f14c6f4f610c4b26fb823847683ef06ef20b9510babf04e514b9ca3334",
-    "run_id": "01a2d164-b835-748c-8242-480d8f33ae90",
-    "source_path": "reconyx-bowman-mtn/2027-01-01/20270101_063000_trailcam.jpg",
-    "temperature_c": null,
-    "timestamp": "2027-01-01T14:30:00Z"
-  },
   "reconyx-bowman-mtn_20270101_070000.jpg": {
     "content_sha256": "81a389708de9685c39c8c8a5276c98a8433f76f1ac82d19d2856c516361b223d",
     "run_id": "01a2d180-43fc-730a-b19d-4d18cad59743",
@@ -90,11 +83,18 @@
     "temperature_c": null,
     "timestamp": "2027-01-01T20:02:49Z"
   },
-  "reconyx-bowman-mtn_latest.jpg": {
-    "content_sha256": "05a325114653a14f68d9c66404f8c433dc83b1a9f1379170d95a4cdb5fbd49b8",
-    "run_id": "01a2d2a1-52b3-7fdb-9b9b-56d6f4608622",
-    "source_path": "reconyx-bowman-mtn/2027-01-01/20270101_120249_trailcam.jpg",
+  "reconyx-bowman-mtn_20270101_123000.jpg": {
+    "content_sha256": "8cc0f4fc136f17cf6f4aaa02acb3e663d359d00d4a5f09c64687879319e4879f",
+    "run_id": "01a2d2af-1790-74c6-8610-388107ef6bfc",
+    "source_path": "reconyx-bowman-mtn/2027-01-01/20270101_123000_trailcam.jpg",
     "temperature_c": null,
-    "timestamp": "2027-01-01T20:02:49Z"
+    "timestamp": "2027-01-01T20:30:00Z"
+  },
+  "reconyx-bowman-mtn_latest.jpg": {
+    "content_sha256": "8cc0f4fc136f17cf6f4aaa02acb3e663d359d00d4a5f09c64687879319e4879f",
+    "run_id": "01a2d2af-1790-74c6-8610-388107ef6bfc",
+    "source_path": "reconyx-bowman-mtn/2027-01-01/20270101_123000_trailcam.jpg",
+    "temperature_c": null,
+    "timestamp": "2027-01-01T20:30:00Z"
   }
 }
