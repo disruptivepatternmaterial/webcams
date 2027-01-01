@@ -1,13 +1,22 @@
 {
-  "event_id": "53d7a444-5b5f-5827-ac83-bab312898d86",
-  "last_updated": "2027-01-01T03:50:00Z",
+  "event_id": "fa50d6cc-5e3c-523f-aa50-ae73a49ee130",
+  "last_updated": "2027-01-01T04:02:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2027-01-01T03:04:02.548529Z",
-      "dropped": [],
+      "as_of": "2027-01-01T04:01:43Z",
+      "dropped": [
+        {
+          "measurement": "aqi",
+          "reason": "another device of the same unit is counted instead"
+        },
+        {
+          "measurement": "fog",
+          "reason": "another device of the same unit is counted instead"
+        }
+      ],
       "elev_ft": [
         3346
       ],
@@ -20,7 +29,7 @@
     },
     {
       "aqi": [],
-      "as_of": "2027-01-01T03:38:19.103985Z",
+      "as_of": "2027-01-01T03:57:04.873275Z",
       "dropped": [],
       "elev_ft": [
         4721,
@@ -70,7 +79,7 @@
       "temp_f": []
     },
     {
-      "as_of": "2027-01-01T02:45:54.351904Z",
+      "as_of": "2027-01-01T03:45:53.747744Z",
       "dropped": [],
       "elev_ft": [
         3980,
@@ -122,8 +131,8 @@
   "snow_bands": [
     {
       "band_ft": 4000,
-      "observed_at": "2027-01-01T02:45:54.351904Z",
-      "snow_in": 18.1
+      "observed_at": "2027-01-01T03:45:53.747744Z",
+      "snow_in": 17.7
     },
     {
       "band_ft": 5000,
