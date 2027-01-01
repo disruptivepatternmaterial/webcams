@@ -1,6 +1,6 @@
 {
-  "event_id": "5806be32-00ca-5344-93d4-c70e40be40b0",
-  "last_updated": "2027-01-01T17:06:00Z",
+  "event_id": "25f3de17-417c-5a05-894c-48c80ae2e296",
+  "last_updated": "2027-01-01T17:18:00Z",
   "sites": [
     {
       "aqi": [
@@ -81,10 +81,8 @@
       "snow_elev_ft": [
         4003
       ],
-      "snow_in": [
-        18
-      ],
-      "stale": false,
+      "snow_in": [],
+      "stale": true,
       "temp_f": [],
       "wind": []
     },
@@ -119,11 +117,6 @@
     }
   ],
   "snow_bands": [
-    {
-      "band_ft": 4000,
-      "observed_at": "2027-01-01T15:46:06.208149Z",
-      "snow_in": 18.1
-    },
     {
       "band_ft": 5000,
       "observed_at": "2027-01-01T16:58:45.212280Z",
