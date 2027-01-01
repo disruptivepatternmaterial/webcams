@@ -1,9 +1,9 @@
 name: issue-link
 
-# Runs the default-branch copy of this file on pull_request_target and never checks
-# out PR code, so a PR cannot edit its own check. Tracking: bowmanmtn-platform#400.
+# Runs on pull_request, not pull_request_target as in the private repos: GitHub blocks
+# that trigger in public repos by default (#28). Tracking: bowmanmtn-platform#400.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, synchronize, reopened, labeled, unlabeled]
 
 permissions:
