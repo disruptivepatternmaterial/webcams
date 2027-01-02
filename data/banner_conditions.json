@@ -1,22 +1,13 @@
 {
-  "event_id": "84e1ecbf-0f3f-5d55-b357-1a6282e33ad3",
-  "last_updated": "2027-01-02T08:52:00Z",
+  "event_id": "d816d243-72f1-5fa5-977d-19fae0cd7b0a",
+  "last_updated": "2027-01-02T09:04:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
       "as_of": "2027-01-02T08:02:54.903734Z",
-      "dropped": [
-        {
-          "measurement": "aqi",
-          "reason": "another device of the same unit is counted instead"
-        },
-        {
-          "measurement": "fog",
-          "reason": "another device of the same unit is counted instead"
-        }
-      ],
+      "dropped": [],
       "elev_ft": [
         3346
       ],
