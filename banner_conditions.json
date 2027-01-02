@@ -1,13 +1,22 @@
 {
-  "event_id": "439d272d-4705-5859-9e2f-cabb75a9a85e",
-  "last_updated": "2027-01-02T05:00:00Z",
+  "event_id": "7eb911f8-d423-5f0d-92bf-07cbafd430c1",
+  "last_updated": "2027-01-02T05:12:00Z",
   "sites": [
     {
       "aqi": [
-        0
+        1
       ],
-      "as_of": "2027-01-02T04:04:26.736622Z",
-      "dropped": [],
+      "as_of": "2027-01-02T05:00:53.732071Z",
+      "dropped": [
+        {
+          "measurement": "aqi",
+          "reason": "another device of the same unit is counted instead"
+        },
+        {
+          "measurement": "fog",
+          "reason": "another device of the same unit is counted instead"
+        }
+      ],
       "elev_ft": [
         3346
       ],
@@ -20,10 +29,11 @@
     },
     {
       "aqi": [],
-      "as_of": "2027-01-02T04:46:07.028456Z",
+      "as_of": "2027-01-02T05:05:42.402157Z",
       "dropped": [],
       "elev_ft": [
         4721,
+        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
@@ -126,7 +136,7 @@
     },
     {
       "band_ft": 5000,
-      "observed_at": "2027-01-02T04:18:36.576717Z",
+      "observed_at": "2027-01-02T04:58:35.997104Z",
       "snow_in": 9.4
     }
   ],
