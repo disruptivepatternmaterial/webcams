@@ -1,13 +1,22 @@
 {
-  "event_id": "7f9506b0-5740-5fa0-a91d-3c05b8ef888c",
-  "last_updated": "2027-01-02T10:00:00Z",
+  "event_id": "6947bd01-59e5-57dd-bae1-8352cc6ca3bd",
+  "last_updated": "2027-01-02T10:12:00Z",
   "sites": [
     {
       "aqi": [
         0
       ],
-      "as_of": "2027-01-02T09:02:54.576478Z",
-      "dropped": [],
+      "as_of": "2027-01-02T10:00:52Z",
+      "dropped": [
+        {
+          "measurement": "aqi",
+          "reason": "another device of the same unit is counted instead"
+        },
+        {
+          "measurement": "fog",
+          "reason": "another device of the same unit is counted instead"
+        }
+      ],
       "elev_ft": [
         3346
       ],
@@ -24,7 +33,6 @@
       "dropped": [],
       "elev_ft": [
         4721,
-        4764,
         4888
       ],
       "id": "n_twin_west_ridge",
